@@ -1043,3 +1043,15 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 |---|---|
 | /blog/buy-dji-lito-x1-vs-lito-1-australia-price-fly-more-combos-rc-n3-rc-2-batteries | dji lito x1 (3,600); dji lito (1,000); dji lito 1 (720); dji lito x1 fly more combo (590); dji lito x1 price (140); dji lito x1 vs mini 4 pro (90) |
 | /blog/buy-dji-flycart-100-vs-flycart-30-australia-price-delivery-drone-payload-150-kg-limit | dji flycart 100 (320); dji flycart 30 (210); dji flycart 30 price (20); delivery drone (720, KD 21); heavy lift drone (170); flycart 100 australia |
+
+
+## DJI Avata 2 and survey drone transactional guides (30 Nov 2026)
+
+Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), both `intent: transactional` with the enquiry panel, quote and cart buttons, a cover and three inline images. Figures come from DJI's Avata 2, Mavic 3 Enterprise, Matrice 4, Zenmuse P1 and Matrice 400 specification pages; ground sample distances and setup totals are calculated and labelled.
+
+**Keyword ownership change:** "dji avata 2" (4,400 a month) was a supporting keyword of the Avata 2 vs Avata 360 guide. It now belongs to the new Avata 2 price guide, and the older guide keeps "dji avata 360", "dji goggles 3" and "fpv drone kit". The older guide links to the new one.
+
+| Post | Primary / supporting keywords (monthly AU volume where measured) |
+|---|---|
+| /blog/buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3 | dji avata 2 (4,400); dji avata 2 price; dji avata 2 fly more combo; dji avata 2 fly smart combo; dji avata 2 goggles; dji avata 2 australia |
+| /blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices | survey drone (480, CPC 5.57); photogrammetry drone (90, CPC 7.45); mapping drone (50); drone for surveying; rtk survey drone; survey drone price australia |

@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-57",
+    "slug": "buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3",
+    "intent": "transactional",
+    "title": "Buy a DJI Avata 2 in Australia: Prices, Fly Smart vs Fly More Combos and Which Goggles to Choose",
+    "metaTitle": "DJI Avata 2 Price Australia: Fly Smart vs Fly More Combo",
+    "metaDescription": "DJI Avata 2 price in Australia from $649. Compare the Fly Smart and Fly More Combos, Goggles N3 vs Goggles 3, spare battery sums and what each package costs.",
+    "subtitle": "What each Avata 2 package costs, what the goggles and spare batteries add, and how to choose between the Fly Smart and Fly More Combos.",
+    "date": "November 2026",
+    "dateISO": "2026-11-29",
+    "modifiedISO": "2026-11-29",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "FPV Drones",
+      "Buying Guide",
+      "DJI Avata"
+    ],
+    "excerpt": "The DJI Avata 2 starts at $649 for the drone alone and $1,049 with goggles and a controller. We set out all five packages, the goggles and battery sums and DJI's published specifications.",
+    "image": "/images/blog-avata-2-guide.webp",
+    "imageAlt": "DJI Avata 2 Fly Smart Combo with goggles, motion controller and batteries, the Avata 2 drone and DJI Goggles 3",
+    "relatedProducts": [
+      "dji-avata-2-fly-smart-combo-single-battery",
+      "dji-avata-2-fly-more-combo-single-battery",
+      "dji-avata-2-drone-only",
+      "dji-avata-2-intelligent-flight-battery"
+    ],
+    "targetKeywords": [
+      "dji avata 2",
+      "dji avata 2 price",
+      "dji avata 2 fly more combo",
+      "dji avata 2 fly smart combo",
+      "dji avata 2 goggles",
+      "dji avata 2 australia"
+    ],
+    "wordCount": 1371,
+    "faq": [
+      {
+        "q": "How much is the DJI Avata 2 in Australia?",
+        "a": "The drone alone is $649. The Fly Smart Combo is $1,049, the Fly More Combo is $1,269, and the three-battery versions are $1,279 and $1,559. Shipping is free."
+      },
+      {
+        "q": "What is the difference between the Avata 2 Fly Smart and Fly More Combos?",
+        "a": "The Fly Smart Combo includes the Goggles N3 and RC Motion 3, and the Fly More Combo includes the Goggles 3 and RC Motion 3. Inside the combos the Goggles 3 add $220, although they are $510 more than the N3 on their own."
+      },
+      {
+        "q": "How long does the DJI Avata 2 fly?",
+        "a": "DJI lists about 23 minutes of flight and 21 minutes of hover in test conditions. A spare battery is $119."
+      },
+      {
+        "q": "Does the DJI Avata 2 avoid obstacles?",
+        "a": "DJI lists downward and backward visual positioning and no forward obstacle sensing, so it does not detect obstacles ahead."
+      },
+      {
+        "q": "Is the DJI Avata 2 good for beginners?",
+        "a": "It is easy to start with in Normal mode at 8 m/s, but it has no forward sensing and FPV flying has extra rules, so practise in open space and read the CASA guidance first."
+      }
+    ]
+  },
+  {
+    "id": "post-58",
+    "slug": "buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices",
+    "intent": "transactional",
+    "title": "Buy a Survey Drone in Australia: Mavic 3 Enterprise, Matrice 4E or Zenmuse P1 Compared by Price",
+    "metaTitle": "Survey Drone Australia: Prices and Photogrammetry Setups",
+    "metaDescription": "Survey drone prices in Australia from $6,049. Compare the Mavic 3 Enterprise, Matrice 4E and Zenmuse P1 on Matrice 400, with RTK base costs and free quotes.",
+    "subtitle": "Which photogrammetry drone to buy for surveying and mapping, what each setup costs with an RTK base station and how the three options compare.",
+    "date": "November 2026",
+    "dateISO": "2026-11-29",
+    "modifiedISO": "2026-11-29",
+    "readTime": "11 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Enterprise Drones",
+      "Buying Guide",
+      "Surveying"
+    ],
+    "excerpt": "A survey drone setup costs from $6,049 for the aircraft and $29,950 for a full-frame Zenmuse P1 on a Matrice 400. We compare three DJI options by camera, positioning and price, with the RTK base costs.",
+    "image": "/images/blog-survey-drone-guide.webp",
+    "imageAlt": "DJI Mavic 3 Enterprise, DJI Matrice 4E and DJI Zenmuse P1 photogrammetry camera",
+    "relatedProducts": [
+      "dji-mavic-3-enterprise",
+      "dji-matrice-4-enterprise",
+      "dji-zenmuse-p1",
+      "d-rtk-3-multifunctional-station"
+    ],
+    "targetKeywords": [
+      "survey drone",
+      "photogrammetry drone",
+      "mapping drone",
+      "drone for surveying",
+      "rtk survey drone",
+      "survey drone price australia"
+    ],
+    "wordCount": 1583,
+    "faq": [
+      {
+        "q": "How much does a survey drone cost in Australia?",
+        "a": "The Mavic 3 Enterprise is $6,049 and the Matrice 4E is $7,395. A Zenmuse P1 on a Matrice 400 is $29,950 (calculated), and an RTK base station and tripod add $2,780."
+      },
+      {
+        "q": "What is the best drone for photogrammetry?",
+        "a": "It depends on the accuracy you need. The Mavic 3 Enterprise and Matrice 4E carry a 20 MP four-thirds camera with a mechanical shutter. The Zenmuse P1 has a full-frame 45 MP sensor, and DJI lists 3 cm horizontal and 5 cm vertical absolute accuracy for it under stated conditions."
+      },
+      {
+        "q": "Do I need an RTK base station?",
+        "a": "RTK positioning improves accuracy and cuts reliance on ground control points. A D-RTK 3 station is $2,320 and the pole and tripod kit is $460."
+      },
+      {
+        "q": "What ground sample distance does the Zenmuse P1 give?",
+        "a": "With the 35 mm lens it is about 1.26 cm at 100 m and 1.51 cm at 120 m (calculated from the 4.4 µm pixel size)."
+      },
+      {
+        "q": "Should I buy a LiDAR drone instead?",
+        "a": "LiDAR maps the ground through vegetation and costs more: our guide prices a complete DJI LiDAR setup from $44,420. For open ground, photogrammetry is the lower-cost route."
+      }
+    ]
+  },
+  {
     "id": "post-55",
     "slug": "buy-dji-lito-x1-vs-lito-1-australia-price-fly-more-combos-rc-n3-rc-2-batteries",
     "intent": "transactional",
@@ -450,7 +568,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 4t thermal drone",
       "matrice 4t vs 4e"
     ],
-    "wordCount": 1757,
+    "wordCount": 1765,
     "faq": [
       {
         "q": "How much does a DJI Matrice 4T cost in Australia?",
@@ -1158,7 +1276,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji zenmuse l2",
       "livox lidar"
     ],
-    "wordCount": 1811,
+    "wordCount": 1821,
     "faq": [
       {
         "q": "How much does a LiDAR drone cost in Australia?",
@@ -3035,11 +3153,10 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     ],
     "targetKeywords": [
       "dji avata 360",
-      "dji avata 2",
       "dji goggles 3",
       "fpv drone kit"
     ],
-    "wordCount": 1450,
+    "wordCount": 1463,
     "faq": [
       {
         "q": "Is the DJI Avata 360 better than the DJI Avata 2?",
@@ -3289,7 +3406,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "commercial drones for sale",
       "drone mapping near me"
     ],
-    "wordCount": 1726,
+    "wordCount": 1736,
     "faq": [
       {
         "q": "What is the best DJI enterprise drone for inspection?",
