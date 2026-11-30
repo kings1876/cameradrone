@@ -1055,3 +1055,15 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 |---|---|
 | /blog/buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3 | dji avata 2 (4,400); dji avata 2 price; dji avata 2 fly more combo; dji avata 2 fly smart combo; dji avata 2 goggles; dji avata 2 australia |
 | /blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices | survey drone (480, CPC 5.57); photogrammetry drone (90, CPC 7.45); mapping drone (50); drone for surveying; rtk survey drone; survey drone price australia |
+
+
+## DJI Mavic 3 Pro and Mavic 3 Enterprise transactional guides (30 Nov 2026)
+
+Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), both `intent: transactional` with the enquiry panel, quote and cart buttons, a cover and three inline images. Figures come from DJI's Mavic 3 Pro and Mavic 3 Enterprise specification pages; package sums are calculated and labelled.
+
+**Keyword ownership change:** "dji mavic 3 pro" (1,300 a month) was a supporting keyword of the broad best-drone-for-sale buyers guide. It now belongs to the new Mavic 3 Pro price guide and is removed from the buyers guide. The Mavic 3 Enterprise guide takes "dji mavic 3 enterprise" and "dji mavic 3e"; the Mavic 3T guide keeps "dji mavic 3 thermal".
+
+| Post | Primary / supporting keywords (monthly AU volume where measured) |
+|---|---|
+| /blog/buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro | dji mavic 3 pro (1,300); dji mavic 3 pro price; dji mavic 3 pro fly more combo; dji mavic 3 pro cine; mavic 3 pro vs mavic 4 pro; mavic 3 pro australia |
+| /blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m | dji mavic 3 enterprise (260); dji mavic 3e (90); mavic 3e price; mavic 3 enterprise rtk; mavic 3e worry free combo; mavic 3 enterprise vs mavic 3t |

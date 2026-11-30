@@ -1493,7 +1493,7 @@ export const BLOG_POSTS: BlogPost[] = [
         { q: 'Does the Mini 5 Pro stay under 250 g?', a: 'DJI lists its takeoff weight as 249.9 g with a tolerance of 4 g, so it sits right at the limit. Check the weight rules for where you fly.' }
       ] }
     ],
-    targetKeywords: ['drone for sale', 'drone sales', 'dji drones for sale', 'dji drone for sale', 'dji mini 4 pro', 'dji mavic 3 pro']
+    targetKeywords: ['drone for sale', 'drone sales', 'dji drones for sale', 'dji drone for sale', 'dji mini 4 pro']
   },
   {
     id: 'post-2',
@@ -1871,7 +1871,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: `DJI Mavic 4 Pro: the flagship` },
       `The [DJI Mavic 4 Pro with the DJI RC 2](/product/dji-mavic-4-pro-dji-rc-2) is DJI's flagship triple-camera drone, priced at $3,099. It is built around a 100 MP Hasselblad main camera with a 4/3 sensor, plus a 48 MP 70 mm medium tele and a 50 MP 168 mm tele, and it mounts them on a 360-degree rotating Infinity Gimbal. Omnidirectional obstacle sensing is joined by front-facing LiDAR for low-light work, flight time reaches 51 minutes and the transmission range is up to 30 km. It is often searched for as the DJI Mavic Pro 4. Choose it if you are a professional creator, filmmaker or real estate and tourism shooter who needs cinema-grade imaging from a folding drone and wants the longest flight time in the range.`,
       { h2: `DJI Mavic 3 Pro: the proven triple-camera workhorse` },
-      `The [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789 is the aircraft to buy if the Mavic 4 Pro is more than you need or more than you want to spend. It carries a Hasselblad 4/3 main camera with 20 MP, a 48 MP medium tele at 70 mm equivalent and a 12 MP tele at 166 mm equivalent, so you get three focal lengths without changing payloads. It records 5.1K video up to 50 fps and 4K up to 120 fps, flies for up to 43 minutes, weighs 958 g and has omnidirectional obstacle sensing. For film-makers, property photographers and commercial shooters it remains a very capable tool, and it costs $310 less than the Mavic 4 Pro.`,
+      `The [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789 is the aircraft to buy if the Mavic 4 Pro is more than you need or more than you want to spend. It carries a Hasselblad 4/3 main camera with 20 MP, a 48 MP medium tele at 70 mm equivalent and a 12 MP tele at 166 mm equivalent, so you get three focal lengths without changing payloads. It records 5.1K video up to 50 fps and 4K up to 120 fps, flies for up to 43 minutes, weighs 958 g and has omnidirectional obstacle sensing. For film-makers, property photographers and commercial shooters it remains a very capable tool, and it costs $310 less than the Mavic 4 Pro. For the Mavic 3 Pro on its own, see our [DJI Mavic 3 Pro price guide](/blog/buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro).`,
       { h2: `DJI Mavic 3 Enterprise: the mapping and inspection model` },
       `The [DJI Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049 is a different kind of drone. It is built for mapping, surveying and inspection, and it pairs a 4/3 CMOS wide camera with a mechanical shutter and a 56x hybrid zoom camera. The mechanical shutter gives distortion-free images for mapping, flight time reaches 45 minutes, it weighs 915 g and it supports an optional RTK module. Small survey firms, councils and inspection contractors choose it for fast set-up and strong mapping accuracy. If you want protection included, the [Mavic 3E Worry-Free Plus Combo](/product/dji-mavic-3e-worry-free-plus-combo) at $8,279 adds DJI Care Enterprise Plus, and the [DJI Mavic 3 Thermal](/product/dji-mavic-3-thermal) at $8,249 adds a 640×512 thermal camera for roof, solar, fire and rescue work. Our [enterprise drones guide](/blog/enterprise-drones-matrice-mavic-3-enterprise-guide) covers the commercial options in more depth.`,
       { h2: `DJI Mavic Fly More combos explained` },
@@ -4287,7 +4287,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The Mavic 3T and Matrice 4T save radiometric R-JPEG thermal photos, which carry temperature data so you can measure an area after the flight and not only see it. A useful report pairs each thermal image with a visual photo of the same spot and notes the time, the sky, the wind and the air temperature. DJI lists RTK Fix accuracy of 1 cm plus 1 ppm horizontal on both families, so check whether your kit includes the RTK module if you want to return to the same positions on a repeat inspection.`,
       { h2: `Which roof inspection drone should you buy?` },
       { ul: [
-        `**Visual roof checks and photo records:** the [Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049, or the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 for the 168 mm tele camera.`,
+        `**Visual roof checks and photo records:** the [Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049, or the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 for the 168 mm tele camera. Our [DJI Mavic 3 Enterprise price guide](/blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m) covers the Mavic 3E in detail.`,
         `**Thermal reports on a budget:** the [Mavic 3T Worry-Free Basic Combo](/product/dji-mavic-3t-worry-free-basic-combo) at $8,249.`,
         `**Thermal reports with long zoom and longer flights:** the [Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo) at $11,248.`,
         `**Wet, dusty or exposed sites:** the [Matrice 30T Worry-Free Basic Combo](/product/matrice-30t-worry-free-basic-combo) at $14,917 for the IP55 rating.`
@@ -4577,7 +4577,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt: `DJI Mavic 3 Thermal drone shown three ways, the portable thermal drone from DJI Enterprise`,
     relatedProducts: ['dji-mavic-3t-worry-free-basic-combo', 'dji-mavic-3t-worry-free-plus-combo', 'dji-mavic-3-enterprise-battery-kit', 'dji-matrice-4t-plus-combo'],
     content: [
-      `The DJI Mavic 3T is the portable thermal drone in the DJI Enterprise range: a folding aircraft of 920 g that carries a thermal camera, a wide camera and a zoom camera. If you have searched for a DJI Mavic 3T price in Australia, the useful answer is more than the sticker price. It is which combo to buy, what the thermal camera adds over the visual Mavic 3 Enterprise, how it compares with the Matrice 4T and what a working kit costs. You can check the figures on DJI's [Mavic 3 Enterprise series specification page](https://enterprise.dji.com/mavic-3-enterprise/specs).`,
+      `The DJI Mavic 3T is the portable thermal drone in the DJI Enterprise range: a folding aircraft of 920 g that carries a thermal camera, a wide camera and a zoom camera. If you have searched for a DJI Mavic 3T price in Australia, the useful answer is more than the sticker price. It is which combo to buy, what the thermal camera adds over the visual Mavic 3 Enterprise, how it compares with the Matrice 4T and what a working kit costs. You can check the figures on DJI's [Mavic 3 Enterprise series specification page](https://enterprise.dji.com/mavic-3-enterprise/specs). For the visual Mavic 3E, see our [DJI Mavic 3 Enterprise price guide](/blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m).`,
       { h2: `DJI Mavic 3T at a glance` },
       `The Mavic 3T Worry-Free Basic Combo is $8,249 in Australian dollars. These are the figures DJI publishes.`,
       { table: {
@@ -6133,5 +6133,214 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['survey drone', 'photogrammetry drone', 'mapping drone', 'drone for surveying', 'rtk survey drone', 'survey drone price australia']
+  },
+  {
+    id: 'post-59',
+    slug: 'buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro',
+    intent: 'transactional',
+    title: `Buy a DJI Mavic 3 Pro in Australia: Prices, Fly More Combos, Cine Premium and Mavic 4 Pro Compared`,
+    metaTitle: `DJI Mavic 3 Pro Price Australia: Combos and Cine Premium`,
+    metaDescription: `DJI Mavic 3 Pro price in Australia from $2,789. Compare the Fly More Combos, Cine Premium, spare battery and filter costs and the Mavic 4 Pro.`,
+    subtitle: `What each Mavic 3 Pro package costs, what the Cine Premium adds, how the spare batteries and filters add up and how it compares with the Mavic 4 Pro.`,
+    date: 'November 2026',
+    dateISO: '2026-11-30',
+    modifiedISO: '2026-11-30',
+    readTime: '10 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'DJI Mavic'],
+    excerpt: `The DJI Mavic 3 Pro starts at $2,789, with Fly More Combos at $3,779 and $4,799 and the Cine Premium at $6,239. We set out every package, DJI's published specifications and how it compares with the Mavic 4 Pro.`,
+    image: '/images/blog-mavic-3-pro-guide.webp',
+    imageAlt: `DJI Mavic 3 Pro, DJI Mavic 3 Pro Fly More Combo with RC Pro and DJI Mavic 3 Pro Cine Premium Combo`,
+    relatedProducts: ['dji-mavic-3-pro', 'dji-mavic-3-pro-fly-more-combo-dji-rc', 'dji-mavic-3-pro-cine-premium-combo-dji-rc-pro', 'dji-mavic-3-pro-nd-filter-set-nd8-16-32-64'],
+    content: [
+      `The DJI Mavic 3 Pro is listed from $2,789 in Australian dollars, with free express shipping to any Australian address. It is the three-camera Mavic that sits below the Mavic 4 Pro, and it is still the aircraft many photographers and film-makers choose on price. If you have searched for a DJI Mavic 3 Pro price in Australia, the useful answer is which of the four packages to buy, what the Cine Premium adds and whether the newer Mavic 4 Pro is worth the difference. This guide sets out the prices, DJI's published specifications and the sums.`,
+      { h2: `DJI Mavic 3 Pro at a glance` },
+      `These are the figures DJI publishes on its [Mavic 3 Pro specification page](https://www.dji.com/global/mavic-3-pro/specs).`,
+      { table: {
+        head: ['Specification', 'DJI figure'],
+        rows: [
+          ['Takeoff weight', '958 g (Mavic 3 Pro Cine: 963 g)'],
+          ['Flight time', 'Up to 43 min flying, 37 min hovering (wind tunnel and laboratory figures)'],
+          ['Main camera', 'Hasselblad 4/3 CMOS, 20 MP, 24 mm equivalent, f/2.8 to f/11, 84° field of view'],
+          ['Medium tele camera', '1/1.3-inch CMOS, 48 MP, 70 mm equivalent, f/2.8'],
+          ['Tele camera', '1/2-inch CMOS, 12 MP, 166 mm equivalent, f/3.4'],
+          ['Video', '5.1K up to 50 fps; DCI 4K up to 60 fps (120 fps slow motion); Apple ProRes 422 HQ, 422 and 422 LT listed'],
+          ['Speed and wind', '21 m/s maximum; wind resistance 12 m/s'],
+          ['Obstacle sensing', 'Omnidirectional binocular vision plus a bottom infrared sensor'],
+          ['Storage', '8 GB internal (Cine version: 1 TB)'],
+          ['Video link', 'O3+, up to 15 km (FCC) or 8 km (CE, SRRC, MIC)'],
+          ['Battery', '5,000 mAh, 77 Wh, about 335.5 g; about 96 min to charge on the 65 W charger cable, about 70 min with the 100 W adapter and hub']
+        ]
+      } },
+      { img: { src: '/images/blog-mavic-3-pro-guide-inline-1.webp', alt: `DJI Mavic 3 Pro Fly More Combo with the DJI RC screen controller and spare batteries`, caption: `The Mavic 3 Pro Fly More Combo pictured with the DJI RC and spare batteries.` } },
+      { h2: `DJI Mavic 3 Pro prices and packages` },
+      `These are the listed prices.`,
+      { table: {
+        head: ['Package', 'Price (AUD)', 'What is in it'],
+        rows: [
+          ['[DJI Mavic 3 Pro](/product/dji-mavic-3-pro)', '$2,789', 'The aircraft package'],
+          ['[Fly More Combo (DJI RC)](/product/dji-mavic-3-pro-fly-more-combo-dji-rc)', '$3,779', 'DJI RC with a built-in screen, three batteries, charging hub and shoulder bag'],
+          ['[Fly More Combo (DJI RC Pro)](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro)', '$4,799', 'DJI RC Pro with a high-bright screen, three batteries, charging hub and shoulder bag'],
+          ['[Cine Premium Combo (DJI RC Pro)](/product/dji-mavic-3-pro-cine-premium-combo-dji-rc-pro)', '$6,239', 'The Fly More kit with fast internal storage for Apple ProRes recording']
+        ]
+      } },
+      `The Fly More Combo with the DJI RC is $990 more than the aircraft package, and the RC Pro version is a further $1,020 (both calculated). The Cine Premium is $1,440 more than the RC Pro Fly More Combo and $3,450 more than the aircraft package (both calculated). We confirm the exact contents of each package when you ask for a quote.`,
+      { h2: `What the Cine Premium adds` },
+      `The Cine Premium is for film-makers. DJI lists 1 TB of internal storage for the Mavic 3 Pro Cine against 8 GB for the standard aircraft, and it lists Apple ProRes recording, which produces large files that the standard aircraft's storage cannot hold for long. If you shoot for clients and edit in ProRes, the Cine Premium saves buying fast cards and accessories separately. If you shoot H.264 or H.265 for social or property work, the Fly More Combo is the better value, and the extra $1,440 buys features you will not use.`,
+      { h2: `Spare batteries and accessories` },
+      `A spare [battery](/product/dji-mavic-3-series-intelligent-flight-battery) is $219 for a rated 43 minutes, about $5.09 per rated minute (calculated), and the 100 W [charging hub](/product/dji-mavic-3-series-100w-battery-charging-hub) is $119. Two extra batteries and the hub bought separately would be $557 (calculated), so the three-battery Fly More Combos are worth it if you fly more than one pack a day.`,
+      { img: { src: '/images/blog-mavic-3-pro-guide-inline-3.webp', alt: `DJI Mavic 3 series battery and charging hub`, caption: `A spare battery and the charging hub are the first accessories to add.` } },
+      `For photography and video, the [Mavic 3 Pro ND filter set](/product/dji-mavic-3-pro-nd-filter-set-nd8-16-32-64) (ND8, ND16, ND32 and ND64) is $229 and the [wide-angle lens](/product/dji-mavic-3-pro-wide-angle-lens) is $229. [Low-noise propellers](/product/dji-mavic-3-series-low-noise-propellers) are $29 and the [storage cover](/product/dji-mavic-3-pro-storage-cover) is $49.`,
+      { img: { src: '/images/blog-mavic-3-pro-guide-inline-2.webp', alt: `DJI Mavic 3 Pro ND filter set and DJI Mavic 3 Pro wide-angle lens`, caption: `The ND filter set and the wide-angle lens extend the Hasselblad camera.` } },
+      { h2: `Mavic 3 Pro or Mavic 4 Pro?` },
+      `The Mavic 4 Pro is the newer aircraft, and our [Mavic 4 Pro vs Mavic 3 Pro guide](/blog/buy-dji-mavic-australia-mavic-4-pro-vs-mavic-3-pro) compares them in full. This table uses the prices we list and the figures from that guide and DJI's pages.`,
+      { table: {
+        head: ['', 'Mavic 3 Pro', 'Mavic 4 Pro'],
+        rows: [
+          ['Aircraft price (AUD)', '[$2,789](/product/dji-mavic-3-pro)', '[$3,099](/product/dji-mavic-4-pro-dji-rc-2) with the RC 2'],
+          ['Fly More Combo (AUD)', '[$3,779 (DJI RC)](/product/dji-mavic-3-pro-fly-more-combo-dji-rc) or [$4,799 (RC Pro)](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro)', '[$4,039](/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2) with the RC 2'],
+          ['Main camera', '20 MP 4/3 Hasselblad', '100 MP 4/3 Hasselblad'],
+          ['Tele cameras', '70 mm (48 MP) and 166 mm (12 MP)', '70 mm (48 MP) and 168 mm (50 MP)'],
+          ['Flight time', 'Up to 43 min', 'Up to 51 min']
+        ]
+      } },
+      `The Mavic 3 Pro aircraft is $310 less than the Mavic 4 Pro. In the Fly More Combos the picture reverses: the Mavic 4 Pro combo is $260 more than the Mavic 3 Pro combo with the DJI RC but $760 less than the one with the RC Pro (both calculated), although the controllers differ. Choose the Mavic 3 Pro if the lower aircraft price matters and 20 MP is enough. Choose the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2) if you want the higher-resolution camera and longer flight time. Our [best drones for real estate guide](/blog/best-drones-for-real-estate-and-aerial-photography) and [best DJI drone buyers guide](/blog/best-drone-for-sale-australia-2026-buyers-guide) compare the whole range.`,
+      { h2: `Limits to know before you buy` },
+      { ul: [
+        `**Weight:** at 958 g it is well above 250 g, so check the CASA rules for your flying.`,
+        `**Storage:** the standard aircraft has 8 GB of internal storage, so buy a fast microSD card or choose the Cine version.`,
+        `**Wind:** DJI lists 12 m/s as the maximum wind resistance. Check the forecast before long shoots.`,
+        `**Rated flight time:** 43 minutes is a wind tunnel figure and real flights are shorter.`
+      ] },
+      { h2: `Rules, registration and where to fly` },
+      `The standard CASA conditions are flying in daylight, within visual line of sight, below 120 m and at least 30 m from people. Commercial filming has extra requirements. Check what applies to you on [the CASA website](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), read our guide to [whether you need to register a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Which Mavic 3 Pro package should you buy?` },
+      { ul: [
+        `**The lowest price:** the [Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789.`,
+        `**Travel and full-day shooting:** the [Fly More Combo with the DJI RC](/product/dji-mavic-3-pro-fly-more-combo-dji-rc) at $3,779.`,
+        `**A bright screen in sunlight:** the [Fly More Combo with the RC Pro](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro) at $4,799.`,
+        `**ProRes and film work:** the [Cine Premium Combo](/product/dji-mavic-3-pro-cine-premium-combo-dji-rc-pro) at $6,239.`,
+        `**The newer camera:** the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2).`
+      ] },
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Mavic 3 aircraft](/category/camera-drones/dji-mavic-3) we supply, plus [batteries](/category/batteries), [filters and lenses](/category/batteries/filters-and-lenses) and [propellers](/product/dji-mavic-3-series-low-noise-propellers). Our [batteries, chargers and propellers guide](/blog/dji-drone-battery-charger-propeller-guide) explains how to plan a day of flying.`,
+      { h2: `Get a free quote on a DJI Mavic 3 Pro` },
+      `Tell us which package you want, whether you need filters or extra batteries and where you live, and we will send a written quote and confirm the contents, availability and delivery before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI Mavic 3 Pro in Australia?`, a: `The aircraft package is $2,789. The Fly More Combo with the DJI RC is $3,779, with the RC Pro it is $4,799 and the Cine Premium Combo is $6,239. Shipping is free.` },
+        { q: `What does the Mavic 3 Pro Cine Premium add?`, a: `DJI lists 1 TB of internal storage for the Cine version against 8 GB for the standard aircraft, and Apple ProRes recording. The Cine Premium Combo is $1,440 more than the RC Pro Fly More Combo.` },
+        { q: `How long does the Mavic 3 Pro fly?`, a: `DJI rates it at up to 43 minutes flying and 37 minutes hovering in test conditions. A spare battery is $219.` },
+        { q: `Is the Mavic 3 Pro better than the Mavic 4 Pro?`, a: `The Mavic 4 Pro is newer, with a 100 MP main camera and up to 51 minutes of flight. The Mavic 3 Pro aircraft is $310 less and has a 20 MP camera and up to 43 minutes of flight.` },
+        { q: `Do I need a licence to fly a Mavic 3 Pro?`, a: `At 958 g it is above 250 g, so check the CASA rules for your flying and whether you need to register it. Commercial filming has extra requirements.` }
+      ] }
+    ],
+    targetKeywords: ['dji mavic 3 pro', 'dji mavic 3 pro price', 'dji mavic 3 pro fly more combo', 'dji mavic 3 pro cine', 'mavic 3 pro vs mavic 4 pro', 'mavic 3 pro australia']
+  },
+  {
+    id: 'post-60',
+    slug: 'buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m',
+    intent: 'transactional',
+    title: `Buy a DJI Mavic 3 Enterprise in Australia: Price, Worry-Free Combos, RTK and Mavic 3E vs 3T vs 3M`,
+    metaTitle: `DJI Mavic 3 Enterprise Price Australia: Combos and Kit`,
+    metaDescription: `DJI Mavic 3 Enterprise price in Australia: $6,049, or $8,279 as the Plus Combo. Compare the 3E, 3T and 3M, RTK and speaker add-ons and what a working kit costs.`,
+    subtitle: `What the Mavic 3E costs, how the Basic and Plus combos differ, what the RTK module and speaker add and how it compares with the Mavic 3T and 3M.`,
+    date: 'November 2026',
+    dateISO: '2026-11-30',
+    modifiedISO: '2026-11-30',
+    readTime: '10 min read',
+    author: 'Flight Operations Team',
+    tags: ['Enterprise Drones', 'Buying Guide', 'Mapping'],
+    excerpt: `The DJI Mavic 3 Enterprise is $6,049 with a 20 MP four-thirds camera, a mechanical shutter and a 45-minute flight time. We set out DJI's published specifications, the combos and how it compares with the Mavic 3T and 3M.`,
+    image: '/images/blog-mavic-3-enterprise-guide.webp',
+    imageAlt: `DJI Mavic 3 Enterprise, DJI Mavic 3 Thermal and DJI Mavic 3 Multispectral`,
+    relatedProducts: ['dji-mavic-3-enterprise', 'dji-mavic-3e-worry-free-plus-combo', 'dji-mavic-3-enterprise-battery-kit', 'dji-mavic-3-thermal'],
+    content: [
+      `The DJI Mavic 3 Enterprise, often called the Mavic 3E, is the visual aircraft in DJI's portable enterprise family. It is listed at $6,049 in Australian dollars, with a 20 MP four-thirds camera, a mechanical shutter and a flight time of up to 45 minutes. If you have searched for a DJI Mavic 3 Enterprise price in Australia, the useful answer is what the combos add, what the RTK module and speaker are for and how the 3E compares with the thermal Mavic 3T and the Mavic 3M. This guide sets out the prices, DJI's published specifications and the sums.`,
+      { h2: `DJI Mavic 3 Enterprise at a glance` },
+      `These are the figures DJI publishes on its [Mavic 3 Enterprise specification page](https://enterprise.dji.com/mavic-3-enterprise/specs).`,
+      { table: {
+        head: ['Specification', 'DJI figure'],
+        rows: [
+          ['Weight', '915 g (Mavic 3T: 920 g); maximum takeoff weight 1,050 g'],
+          ['Flight time', 'Up to 45 min with the Mavic 3 Series battery; DJI lists 36 min with the EU C1 battery and low-noise propellers'],
+          ['Wide camera', '4/3 CMOS, 20 MP, 24 mm equivalent, f/2.8 to f/11, mechanical shutter 8 to 1/2000 s, 5280 × 3956 photos'],
+          ['Tele camera', '1/2-inch CMOS, 12 MP, 162 mm equivalent, f/4.4, 56× hybrid zoom'],
+          ['Video', '4K at 30 fps up to 130 Mbps (H.264)'],
+          ['Photo interval', 'As short as 0.7 s'],
+          ['Speed and wind', '15 m/s Normal, 21 m/s forward in Sport mode; wind resistance 12 m/s'],
+          ['Obstacle sensing', 'Omnidirectional binocular vision plus a bottom infrared sensor; forward detection up to 200 m'],
+          ['Positioning', 'With the RTK module: RTK fix 1 cm + 1 ppm horizontal and 1.5 cm + 1 ppm vertical'],
+          ['Video link', 'O3 Enterprise, up to 15 km (FCC) or 8 km (CE, SRRC, MIC)'],
+          ['Controller', 'DJI RC Pro Enterprise: 5.5-inch 1,000 nit screen, 64 GB, about 3 hours of operation'],
+          ['Battery', '5,000 mAh, 77 Wh, about 335.5 g; the hub charges three batteries in sequence']
+        ]
+      } },
+      { img: { src: '/images/blog-mavic-3-enterprise-guide-inline-1.webp', alt: `DJI Mavic 3E Worry-Free Plus Combo`, caption: `The Mavic 3E carries a wide mapping camera and a 162 mm tele camera.` } },
+      { h2: `DJI Mavic 3 Enterprise prices and combos` },
+      `These are the listed prices.`,
+      { table: {
+        head: ['Item', 'Price (AUD)', 'Note'],
+        rows: [
+          ['[DJI Mavic 3 Enterprise](/product/dji-mavic-3-enterprise)', '$6,049', 'The aircraft'],
+          ['[Mavic 3E Worry-Free Basic Combo](/product/dji-mavic-3e-worry-free-basic-combo)', '$6,049', 'Listed at the same price as the aircraft; ask what Care coverage it includes'],
+          ['[Mavic 3E Worry-Free Plus Combo](/product/dji-mavic-3e-worry-free-plus-combo)', '$8,279', 'Plus bundle; ask what it includes'],
+          ['[Mavic 3 Enterprise Battery Kit](/product/dji-mavic-3-enterprise-battery-kit)', '$990', 'Spare batteries; ask how many are in the kit'],
+          ['[DJI Mavic 3 Thermal](/product/dji-mavic-3-thermal)', '$8,249', 'The thermal aircraft'],
+          ['[DJI Mavic 3 Multispectral](/product/dji-mavic-3-multispectral)', '$7,919', 'The multispectral aircraft']
+        ]
+      } },
+      `The Plus Combo is $2,230 more than the Basic Combo (calculated), so ask us what the extra money buys before you choose. The thermal Mavic 3T is $2,200 more than the 3E and the Mavic 3M is $1,870 more (both calculated).`,
+      { img: { src: '/images/blog-mavic-3-enterprise-guide-inline-2.webp', alt: `DJI Mavic 3E Worry-Free Basic Combo and DJI Mavic 3 Enterprise Battery Kit`, caption: `The Basic Combo and the Battery Kit are the two starting points for a working kit.` } },
+      { h2: `RTK module and speaker` },
+      `Two accessories turn the 3E into a mapping or public-safety tool. The RTK module weighs 24 g and gives an RTK fix of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically, which is what you need for survey work with a base station. The speaker weighs 85 g, produces up to 110 dB at 1 m and broadcasts messages over about 100 m at 70 dB. Together they weigh 109 g, which fits within the 135 g between the aircraft's 915 g and DJI's 1,050 g maximum takeoff weight (calculated). We do not list the RTK module and speaker as separate items, so ask us for them when you quote. For the base station, see our [survey drone buying guide](/blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices), which prices a [D-RTK 3 station](/product/d-rtk-3-multifunctional-station) and [pole kit](/product/d-rtk-3-survey-pole-and-tripod-kit).`,
+      { h2: `Mavic 3E, Mavic 3T or Mavic 3M?` },
+      `The payload decides the job. This table compares the three aircraft on DJI's figures and our prices.`,
+      { table: {
+        head: ['', 'Mavic 3E', 'Mavic 3T', 'Mavic 3M'],
+        rows: [
+          ['Price (AUD)', '[$6,049](/product/dji-mavic-3-enterprise)', '[$8,249](/product/dji-mavic-3-thermal)', '[$7,919](/product/dji-mavic-3-multispectral)'],
+          ['Main job', 'Mapping, inspection and surveying', 'Thermal inspection and search', 'Crop health mapping'],
+          ['Wide camera', '4/3 CMOS, 20 MP, mechanical shutter', '1/2-inch CMOS, 48 MP', 'See our multispectral guide'],
+          ['Thermal camera', 'No', '640 × 512, 12 µm, 61° field of view', 'No'],
+          ['Tele camera', '162 mm equivalent', '162 mm equivalent', 'See our multispectral guide']
+        ]
+      } },
+      { img: { src: '/images/blog-mavic-3-enterprise-guide-inline-3.webp', alt: `DJI Mavic 3 Thermal and DJI Mavic 3 Multispectral`, caption: `The Mavic 3T adds a thermal camera and the Mavic 3M a multispectral camera.` } },
+      `Choose the [Mavic 3E](/product/dji-mavic-3-enterprise) for visual inspection and mapping, the [Mavic 3T](/product/dji-mavic-3-thermal) if you will sell thermal reports (see our [Mavic 3T price guide](/blog/buy-dji-mavic-3t-australia-price-worry-free-combos-thermal-drone-setup-cost)) and the [Mavic 3M](/product/dji-mavic-3-multispectral) for crop work (see our [multispectral guide](/blog/buy-multispectral-drone-camera-australia-mavic-3m-phantom-4-micasense-prices)). For more flight time and a 0.5 s photo interval, compare the [Matrice 4E](/product/dji-matrice-4-enterprise) in our [Matrice 4T guide](/blog/buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost) and [Matrice range guide](/blog/buy-dji-matrice-australia-matrice-4-30-400-compared-by-price).`,
+      { h2: `Where the Mavic 3 Enterprise is used` },
+      `The 3E is used for [roof and building inspection](/blog/buy-roof-and-building-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-prices), mapping and surveying, construction progress, and public-safety work with the speaker. Our [enterprise drones guide](/blog/enterprise-drones-matrice-mavic-3-enterprise-guide) explains how the range fits together.`,
+      { h2: `Limits to know before you buy` },
+      { ul: [
+        `**Weather:** DJI's specification page lists no ingress protection rating for the Mavic 3 Enterprise, so do not plan to fly in rain.`,
+        `**Battery version:** DJI lists 45 minutes with the Mavic 3 Series battery and 36 minutes with the EU C1 battery, so ask which battery your package includes.`,
+        `**Wind and temperature:** DJI lists 12 m/s wind resistance and -10 °C to 40 °C.`,
+        `**Mapping accuracy:** RTK positioning accuracy is not the same as finished map accuracy, which also depends on the flight plan and processing.`
+      ] },
+      { h2: `Rules, licences and training` },
+      `Commercial inspection and mapping have requirements beyond the standard rules, which are daylight, visual line of sight, 120 m maximum height and at least 30 m from people. Check what applies to you on [the CASA website](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), read our guide to [whether you need to register a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq). We can discuss set-up when you ask for a quote.`,
+      { h2: `Which setup should you buy?` },
+      { ul: [
+        `**A visual inspection and mapping aircraft:** the [Mavic 3E Basic Combo](/product/dji-mavic-3e-worry-free-basic-combo) at $6,049.`,
+        `**The Plus coverage and extras:** the [Plus Combo](/product/dji-mavic-3e-worry-free-plus-combo) at $8,279, once you know what it includes.`,
+        `**Spare flight time:** the [Battery Kit](/product/dji-mavic-3-enterprise-battery-kit) at $990.`,
+        `**Thermal as well:** the [Mavic 3T](/product/dji-mavic-3-thermal) at $8,249.`
+      ] },
+      { h2: `Spares and related equipment` },
+      `Browse every [Mavic 3 Enterprise aircraft](/category/enterprise-drones/dji-mavic-3-enterprise), [enterprise accessory](/category/enterprise-drones/enterprise-accessories) and [battery](/category/batteries) we supply.`,
+      { h2: `Get a free quote on a DJI Mavic 3 Enterprise` },
+      `Tell us what you inspect or map, whether you need RTK or the speaker, and how many flights a day you plan, and we will recommend a setup with the right batteries and send a written quote. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below, and we will confirm what is in the package and the freight before you pay.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. For an enterprise aircraft we recommend a written quote so we confirm the package, batteries and freight together: use the [quote form](/quote). You can also place an order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much does a DJI Mavic 3 Enterprise cost in Australia?`, a: `The aircraft is $6,049 and the Worry-Free Basic Combo is listed at the same price. The Plus Combo is $8,279. Ask us what each package includes.` },
+        { q: `What is the difference between the Mavic 3E, 3T and 3M?`, a: `The 3E has a 20 MP four-thirds camera with a mechanical shutter, the 3T adds a 640 × 512 thermal camera and costs $2,200 more, and the 3M is a multispectral aircraft that costs $1,870 more than the 3E.` },
+        { q: `Does the Mavic 3 Enterprise have RTK?`, a: `RTK comes from the optional RTK module, which gives a 1 cm + 1 ppm horizontal and 1.5 cm + 1 ppm vertical RTK fix. Ask us for the module when you quote.` },
+        { q: `How long does the Mavic 3 Enterprise fly?`, a: `DJI lists up to 45 minutes with the Mavic 3 Series battery and 36 minutes with the EU C1 battery, in test conditions. Real flights are shorter.` },
+        { q: `Is the Mavic 3 Enterprise waterproof?`, a: `DJI's specification page lists no ingress protection rating, so avoid rain.` }
+      ] }
+    ],
+    targetKeywords: ['dji mavic 3 enterprise', 'dji mavic 3e', 'mavic 3e price', 'mavic 3 enterprise rtk', 'mavic 3e worry free combo', 'mavic 3 enterprise vs mavic 3t']
   }
 ];
