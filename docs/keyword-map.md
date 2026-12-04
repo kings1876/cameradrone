@@ -1067,3 +1067,10 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 |---|---|
 | /blog/buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro | dji mavic 3 pro (1,300); dji mavic 3 pro price; dji mavic 3 pro fly more combo; dji mavic 3 pro cine; mavic 3 pro vs mavic 4 pro; mavic 3 pro australia |
 | /blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m | dji mavic 3 enterprise (260); dji mavic 3e (90); mavic 3e price; mavic 3 enterprise rtk; mavic 3e worry free combo; mavic 3 enterprise vs mavic 3t |
+
+## Quick wins round, 4 Dec 2026 (Semrush + Search Console analysis)
+- Title/description rewrites: home ("Drones for Sale Australia | DJI, Thermal & Spray Drones"), /shop ("Drones on Sale Australia: ..." for the drone sale / drones on sale cluster), Air 3S guide (price-led, A$1,699 and A$2,129), Mini 3 FMC guide, controllers guide, goggles guide.
+- Keyword ownership: "thermal imaging camera" now owned by the thermal imaging camera buying guide (removed from the thermal-drones guide); thermal-camera-vs-thermal-drone guide keeps only the camera-vs-drone angle plus "infrared drone" (removed thermal camera / infrared cameras / infrared thermal camera / thermal camera australia). Air 3S guide gains dji air 3s price / fly more combo; Mini 3 guide gains "dji mini 3 price in australia"; goggles guide gains dji goggles 3 / dji goggles.
+- Category pages now carry price-led buying notes built from live catalogue prices (spraying, enterprise thermal, thermal cameras, camera drones) in pageCopy.ts buyingNotes().
+- Black Friday links removed from three guides (the Black Friday guide itself stays).
+- New inbound links to the Air 3S, Mavic 3 Pro, Mini 3 FMC, goggles and thermal imaging camera guides.

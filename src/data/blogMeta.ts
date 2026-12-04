@@ -479,7 +479,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "slug": "buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro",
     "intent": "transactional",
     "title": "Buy a DJI Mini 3 Fly More Combo in Australia: Price, What You Get and Spare Battery Costs",
-    "metaTitle": "DJI Mini 3 Fly More Combo Australia: Price and Kit Guide",
+    "metaTitle": "DJI Mini 3 Price Australia: Fly More Combo $839 Guide",
     "metaDescription": "DJI Mini 3 Fly More Combo price in Australia: $839 with the DJI RC. See battery sums, flight time, what it adds over the $659 kit and Mini 3 vs Mini 4 Pro.",
     "subtitle": "What the Mini 3 Fly More Combo costs, what it adds over the single kit, how the spare batteries add up and how the Mini 3 compares with the Mini 4K and Mini 4 Pro.",
     "date": "November 2026",
@@ -507,7 +507,8 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 australia",
       "dji mini 3 dji rc",
       "mini 3 spare battery",
-      "dji mini 3 vs mini 4 pro"
+      "dji mini 3 vs mini 4 pro",
+      "dji mini 3 price in australia"
     ],
     "wordCount": 1563,
     "faq": [
@@ -804,7 +805,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 3t worry free combo",
       "portable thermal drone"
     ],
-    "wordCount": 1662,
+    "wordCount": 1674,
     "faq": [
       {
         "q": "How much does a DJI Mavic 3T cost in Australia?",
@@ -1926,7 +1927,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 4 pro fly more combo best price",
       "dji mini 3 pro vs mini 4 pro"
     ],
-    "wordCount": 1851,
+    "wordCount": 1870,
     "faq": [
       {
         "q": "How much does the DJI Mini 4 Pro cost in Australia?",
@@ -2098,7 +2099,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1704,
+    "wordCount": 1718,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -2241,8 +2242,8 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "slug": "buy-dji-air-3s-australia-combos-vs-air-3",
     "intent": "transactional",
     "title": "Buy the DJI Air 3S in Australia: Which Combo to Choose and How It Compares With the Air 3",
-    "metaTitle": "Buy DJI Air 3S Australia: Combos, Prices vs Air 3",
-    "metaDescription": "Buying the DJI Air 3S in Australia? Compare the RC-N3 and RC 2 combos with the Air 3, AUD prices, spare batteries, filters and free express shipping.",
+    "metaTitle": "DJI Air 3S Price Australia: From $1,699, Fly More Combo",
+    "metaDescription": "DJI Air 3S price in Australia: $1,699 with RC-N3, Fly More Combo from $2,129. Compare the RC 2 combo, the Air 3, spare batteries and filters. Free shipping.",
     "subtitle": "Three ways to buy the dual-camera Air 3S, how it differs from the Air 3, and the spares worth ordering with it.",
     "date": "October 2026",
     "dateISO": "2026-10-29",
@@ -2267,7 +2268,10 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "air 3s",
       "dji air 3s",
       "dji air 3 drone",
-      "dji air 3s accessories"
+      "dji air 3s accessories",
+      "dji air 3s price",
+      "dji air 3s fly more combo",
+      "dji air 3s price in australia"
     ],
     "wordCount": 2031,
     "faq": [
@@ -2355,7 +2359,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "slug": "buy-fpv-goggles-australia-dji-goggles-3-vs-n3",
     "intent": "transactional",
     "title": "Buy FPV Goggles in Australia: DJI Goggles 3 vs Goggles N3, Controllers and Kits",
-    "metaTitle": "Buy FPV Goggles Australia: DJI Goggles 3 vs N3",
+    "metaTitle": "DJI Goggles 3 vs N3: Price in Australia and Which to Buy",
     "metaDescription": "Buying FPV goggles in Australia? Compare DJI Goggles 3 and Goggles N3 with controllers, Avata 2 combos and O4 Air Units, with AUD prices and free shipping.",
     "subtitle": "Which goggles, which controller and which kit to buy first, with the real price gap between the premium and entry-level headsets.",
     "date": "October 2026",
@@ -2381,7 +2385,9 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "fpv goggles",
       "dji fpv controller",
       "dji o4 air unit pro",
-      "dji goggles 3 vs n3"
+      "dji goggles 3 vs n3",
+      "dji goggles 3",
+      "dji goggles"
     ],
     "wordCount": 1823,
     "faq": [
@@ -2499,7 +2505,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mavic pro 4",
       "dji mavic"
     ],
-    "wordCount": 1562,
+    "wordCount": 1570,
     "faq": [
       {
         "q": "Which DJI Mavic is best to buy in Australia?",
@@ -2624,13 +2630,12 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji-mavic-3-thermal"
     ],
     "targetKeywords": [
-      "thermal camera",
-      "infrared cameras",
-      "infrared thermal camera",
-      "thermal camera australia",
       "industrial thermal imaging camera",
       "drone thermography",
-      "thermal imaging inspection"
+      "thermal imaging inspection",
+      "thermal camera vs thermal drone",
+      "infrared drone",
+      "thermal camera or thermal drone"
     ],
     "wordCount": 1321,
     "faq": [
@@ -2855,7 +2860,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "slug": "dji-controllers-explained-rc-n3-rc-2-rc-pro",
     "intent": "commercial",
     "title": "DJI Controller Types Explained: RC-N3, RC 2, RC Pro, RC Plus and Motion",
-    "metaTitle": "DJI Controller Types: RC-N3 vs RC 2 vs RC Pro Guide",
+    "metaTitle": "Best DJI Controllers: RC-N3 vs RC 2 vs RC Pro Compared",
     "metaDescription": "Which DJI controller fits your drone? RC-N3 ($165), RC 2 ($549), RC Pro ($1,529) and motion controllers compared, with the controller sold in each combo.",
     "subtitle": "Phone-based, screen, motion and FPV controllers: how they differ and how to choose the right one.",
     "date": "October 2026",
@@ -2885,7 +2890,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji fpv controller 3",
       "fpv controller"
     ],
-    "wordCount": 1680,
+    "wordCount": 1691,
     "faq": [
       {
         "q": "What is the difference between the DJI RC-N3 and the RC 2?",
@@ -3078,7 +3083,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "affordable drones",
       "beginner drone with camera"
     ],
-    "wordCount": 1500,
+    "wordCount": 1495,
     "faq": [
       {
         "q": "What is the best drone for a complete beginner in Australia?",
@@ -3199,7 +3204,6 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "thermal drones",
       "thermal drones australia",
       "drone thermal imaging",
-      "thermal imaging camera",
       "drone with thermal camera"
     ],
     "wordCount": 2065,
@@ -3460,7 +3464,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji drone for sale",
       "dji mini 4 pro"
     ],
-    "wordCount": 1420,
+    "wordCount": 1425,
     "faq": [
       {
         "q": "Which DJI drone is best for most people?",

@@ -70,9 +70,9 @@ export function metaFor(pathname: string, search: string): Meta {
 
   if (pathname === '/') {
     return {
-      title: 'Drones for Sale Australia | DJI, Enterprise & Spraying Drones',
+      title: 'Drones for Sale Australia | DJI, Thermal & Spray Drones',
       description:
-        'Buy DJI camera drones, enterprise and thermal drones, spray drones, cameras, sensors and accessories in Australia. AUD pricing, free shipping.',
+        'Drones for sale in Australia: DJI camera, thermal and spray drones from $249, plus sensors and accessories. AUD pricing, free shipping, quotes on request.',
       jsonLd: [
         {
           '@context': 'https://schema.org',
@@ -143,9 +143,9 @@ export function metaFor(pathname: string, search: string): Meta {
       };
     }
     return {
-      title: 'Drone Sales Australia: Shop Drones & Sensors | Drones for Sale',
+      title: 'Drones on Sale Australia: DJI, Thermal & Spray Drones',
       description:
-        'Drone sales in Australia: DJI camera drones, commercial drones, thermal and multispectral sensors, spray drones, batteries and accessories.',
+        'Drones on sale in Australia: DJI camera drones, thermal and spray drones, sensors, batteries and accessories with AUD prices and free shipping.',
       canonical: '/shop',
       h1: 'Drones for Sale in Australia',
       jsonLd: [crumbs([{ name: 'Home', path: '/' }, { name: 'Shop', path: '/shop' }])]

@@ -7,7 +7,7 @@ export const PAGE_COPY: Record<'home' | 'shop' | 'blog' | 'faq' | 'about' | 'con
   home:
     'Looking for a drone for sale in Australia? Drones for Sale lists DJI drone sales from the Mini 5 Pro to the Matrice 4, with Australian pricing on every product. Browse drones on sale and each drone sale on popular models, commercial drones for sale for mapping and inspection, and UAV for sale Australia options such as thermal and spraying aircraft. Every drone camera, battery and accessory page lists specifications and what is in the box.',
   shop:
-    'Drone sales Australia-wide start here: browse drones on sale, find a drone for sale in every category, and compare commercial drones for sale with the camera drones Australia pilots use for filming. Pair any aircraft with the drone accessories Australia buyers need, from batteries and charging hubs to propellers and filters. Start with affordable drones or a foldable drone, and watch for each drones sale on popular models.',
+    'Drone sales Australia-wide start here: browse drones on sale, find a drone for sale in every category, and compare commercial drones for sale with the camera drones Australia pilots use for filming. Pair any aircraft with the drone accessories Australia buyers need, from batteries and charging hubs to propellers and filters. Start with affordable drones or a foldable drone, and watch for each drones sale on popular models. Drones for sale in Australia range from the DJI Neo 2 to thermal, survey and spray aircraft, all priced in AUD with free shipping.',
   blog:
     'Wondering what the best drones for beginners Australia buyers can choose are? These guides cover drones for beginners, top rated drones for beginners by budget, and plain-English CASA rules. Use them alongside DJI Mini 3 reviews, a DJI Neo review and a DJI Mini 5 Pro review from independent sources to compare models before you buy. Looking for affordable drones? Start with a DJI Mini 4 Pro review and the DJI Neo reviews, then compare prices here.',
   faq:
@@ -33,6 +33,34 @@ const CATEGORY_NOTES: Record<string, string> = {
     'How to choose: always match a battery, charging hub, propeller set or filter to the exact aircraft model named on the product page, because parts for one family are not always interchangeable. Genuine DJI parts keep flight time, balance and safety features intact.'
 };
 
+const priceOf = (name: string) => PRODUCTS.find(p => p.name === name)?.price;
+/** "Name at A$1,234" for every catalogue product that exists; names that are not in the catalogue are skipped. */
+const priced = (names: string[]) => names.flatMap(n => { const v = priceOf(n); return v === undefined ? [] : [`${n} at A$${v.toLocaleString('en-AU')}`]; });
+
+/** Price-led buying notes written from live catalogue prices, for the category pages that compete on price searches. */
+function buyingNotes(categoryId: string, sub?: string): string[] {
+  const out: string[] = [];
+  if (categoryId === 'spraying-drones' && (!sub || sub === 'Spraying Drones')) {
+    const drones = priced(['DJI Agras T25P', 'DJI Agras T70P', 'DJI Agras T50', 'DJI Agras T100', 'XAG P30 Spraying Drone', 'BROUAV D30L-8 Spraying Drone']);
+    if (drones.length) out.push(`Spray drone prices in Australia: ${list(drones)}. A drone sprayer price covers the aircraft only, so add batteries, a charger or power supply, and a nozzle or spreading package before you compare totals.`);
+    const kit = priced(['DJI Agras DB1560 Intelligent Flight Battery', 'DJI Agras DB2160 Intelligent Flight Battery', 'DJI C10000 Intelligent Power Supply', 'DJI Agras T100 Mist Nozzle Package', 'DJI Agras T50 Spreading System']);
+    if (kit.length) out.push(`Typical extras listed on this page: ${list(kit)}. Tell us your property size and crop and we will quote the aircraft with the extras you need.`);
+  }
+  if (categoryId === 'enterprise-drones' && (!sub || sub === 'DJI Matrice' || sub === 'DJI Mavic 3 Enterprise')) {
+    const thermal = priced(['DJI Mavic 3 Thermal', 'DJI Matrice 4T', 'DJI Matrice 4T Plus Combo', 'DJI Matrice 30T']);
+    if (thermal.length) out.push(`Thermal drones for sale: ${list(thermal)}. Thermal drones carry an infrared camera for roof, solar, power line, livestock and search-and-rescue work, and each listing shows what is in the box.`);
+  }
+  if (categoryId === 'cameras-sensors' && (!sub || sub === 'Thermal Cameras' || sub === 'DJI Zenmuse Cameras')) {
+    const thermal = priced(['DJI Zenmuse H30T', 'FLIR VUE TZ20', 'DJI Mavic Pro FLIR Boson Thermal Ninja']);
+    if (thermal.length) out.push(`Thermal imaging camera prices: ${list(thermal)}. Thermal resolution is the number of pixels on the infrared sensor, commonly 320x256, 640x512 or 1280x1024, and more pixels show smaller targets from further away.`);
+  }
+  if (categoryId === 'camera-drones' && !sub) {
+    const ladder = priced(['DJI Neo 2 (Drone Only)', 'DJI Mini 3 Fly More Combo (DJI RC)', 'DJI Mini 4 Pro', 'DJI Air 3S (DJI RC-N3)', 'DJI Mavic 3 Pro']);
+    if (ladder.length) out.push(`Drones for sale by budget: ${list(ladder)}. Every price is in Australian dollars with free shipping, and the Fly More Combo versions add extra batteries and a charging hub.`);
+  }
+  return out;
+}
+
 /** Keyword paragraphs for a category or subcategory page: keyword sentence, buying notes and a product summary. */
 export function seoParagraphs(categoryId?: string, sub?: string): string[] {
   const cat = CATEGORIES.find(c => c.id === categoryId);
@@ -44,6 +72,7 @@ export function seoParagraphs(categoryId?: string, sub?: string): string[] {
     out.push(`Shoppers searching for ${kw.primary} will find ${label} here with Australian pricing. Related searches include ${list(kw.supporting)}, and every product page lists specifications and compatible accessories.`);
   }
   if (CATEGORY_NOTES[cat.id]) out.push(CATEGORY_NOTES[cat.id]);
+  out.push(...buyingNotes(cat.id, sub));
   const items = PRODUCTS.filter(p => p.category === cat.id && (!sub || p.subcategory === sub));
   if (items.length) {
     const prices = items.map(p => p.price);
