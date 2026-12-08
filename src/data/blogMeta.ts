@@ -3,6 +3,65 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-61",
+    "slug": "buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip",
+    "intent": "transactional",
+    "title": "Cheap Drone with Camera in Australia: DJI Drones From $249, Compared by Price, Flight Time and Spare Battery Cost",
+    "metaTitle": "Cheap Drone with Camera Australia: DJI From $249",
+    "metaDescription": "Cheap drone with camera in Australia: DJI Neo from $249, Neo 2 $409, Mini 4K $449, Mini 3 $509. Compare flight time, spare battery cost and what to check first.",
+    "subtitle": "Six DJI camera drones under $600 compared on price, rated flight time, obstacle sensing and what a spare battery costs per minute.",
+    "date": "December 2026",
+    "dateISO": "2026-12-08",
+    "modifiedISO": "2026-12-08",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "Budget Drones"
+    ],
+    "excerpt": "The cheapest DJI camera drone we list is the DJI Neo at $249, and six aircraft sit under $600. We set out DJI's published figures, the price of a spare battery per rated minute and which cheap drone suits which buyer.",
+    "image": "/images/blog-cheap-drone-camera-guide.webp",
+    "imageAlt": "DJI Neo 2, DJI Mini 4K and DJI Mini 3, three of the cheapest DJI camera drones",
+    "relatedProducts": [
+      "dji-neo-drone-only",
+      "dji-neo-2-drone-only",
+      "dji-mini-4k",
+      "dji-mini-3-dji-rc-n1"
+    ],
+    "targetKeywords": [
+      "cheap drone with camera",
+      "cheap drone",
+      "cheap drones",
+      "cheap dji drone",
+      "cheap drone with camera australia",
+      "best cheap drone"
+    ],
+    "wordCount": 1769,
+    "faq": [
+      {
+        "q": "What is the cheapest drone with a camera in Australia?",
+        "a": "The cheapest DJI camera drone we list is the DJI Neo at $249 for the aircraft only. The DJI Neo 2 is $409, the Mini 4K is $449 and the Mini 3 is $509. Shipping is free."
+      },
+      {
+        "q": "Is a cheap drone worth it?",
+        "a": "It depends on the flight time and the spare battery cost. A Neo 2 spare battery costs about $6.79 per rated minute, while a Mini 3 battery costs about $2.61 (calculated), so a slightly dearer drone can be cheaper to fly."
+      },
+      {
+        "q": "Which cheap drone has the longest flight time?",
+        "a": "DJI rates the Mini 3 at up to 38 minutes and the Lito 1 at up to 36 minutes. The Flip is rated at up to 31 minutes and the Neo 2 at up to 19 minutes."
+      },
+      {
+        "q": "Which cheap drone has obstacle sensing?",
+        "a": "The Neo 2 senses obstacles in every direction with forward LiDAR, and the Lito 1 has omnidirectional monocular vision. The Flip has forward infrared and downward sensing, and the Mini 3 senses downward only."
+      },
+      {
+        "q": "Do I need to register a cheap drone?",
+        "a": "Check the current CASA registration rules for your drone and how you will fly it, because they depend on weight and use. Our guide to registering a drone in Australia explains the main points."
+      }
+    ]
+  },
+  {
     "id": "post-59",
     "slug": "buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro",
     "intent": "transactional",
@@ -2099,7 +2158,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1718,
+    "wordCount": 1735,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -2330,7 +2389,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 review",
       "dj1 mini 4k drone"
     ],
-    "wordCount": 2076,
+    "wordCount": 2089,
     "faq": [
       {
         "q": "How much does the DJI Mini 4K cost in Australia?",
@@ -2700,7 +2759,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo 2 digital transceiver",
       "dji neo 2 battery"
     ],
-    "wordCount": 1361,
+    "wordCount": 1378,
     "faq": [
       {
         "q": "Does the DJI Neo 2 come with a controller?",
@@ -3083,7 +3142,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "affordable drones",
       "beginner drone with camera"
     ],
-    "wordCount": 1495,
+    "wordCount": 1512,
     "faq": [
       {
         "q": "What is the best drone for a complete beginner in Australia?",
@@ -3464,7 +3523,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji drone for sale",
       "dji mini 4 pro"
     ],
-    "wordCount": 1425,
+    "wordCount": 1436,
     "faq": [
       {
         "q": "Which DJI drone is best for most people?",

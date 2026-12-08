@@ -1074,3 +1074,8 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 - Category pages now carry price-led buying notes built from live catalogue prices (spraying, enterprise thermal, thermal cameras, camera drones) in pageCopy.ts buyingNotes().
 - Black Friday links removed from three guides (the Black Friday guide itself stays).
 - New inbound links to the Air 3S, Mavic 3 Pro, Mini 3 FMC, goggles and thermal imaging camera guides.
+
+## Cheap drone with camera guide (8 Dec 2026)
+- post-61 `buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip` (transactional). Primary: cheap drone with camera (390/mo, KD 10, OpenSEO 8 Dec 2026). Supporting: cheap drone, cheap drones, cheap dji drone, cheap drone with camera australia, best cheap drone. Gift terms (drone gift, drone for christmas, best drone gift) measured at 10 a month or less, so no gift post.
+- Figures: DJI Neo from DJI's Australian spec page (135 g, about 18 min, 4K at 30 fps, 8 m/s wind); the Mini 4K row uses only what our Mini 4K guide already states because DJI's Mini 4K spec page could not be read; battery cost per rated minute is calculated from catalogue prices and DJI rated flight times.
+- Inbound links from the beginners, Neo 2, Mini 4K vs Mini 3, best drone for sale and Flip guides; wired into HOME, camera-drones, DJI Mini & Air and DJI Neo & FPV guide lists.

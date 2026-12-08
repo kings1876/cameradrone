@@ -141,7 +141,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Operating temperature', '-10 to 40°C']
         ]
       } },
-      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights.',
+      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600.',
       { h2: 'Drone only: the simplest start' },
       'The drone-only kit gives you the aircraft and its battery, with no controller included. It is the cheapest way in and suits people who will fly with the app on their phone and only need short sessions. Be aware that one battery means a single 19-minute flight at most, so most owners add a spare [Neo 2 battery](/product/dji-neo-2-intelligent-flight-battery) soon after.',
       { h2: 'Neo 2 Fly More Combo (drone only)' },
@@ -773,7 +773,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: 'Published specifications for the beginner picks' },
-      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro).',
+      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). Shopping on a tight budget? See our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) for DJI drones from $249.',
       { table: {
         head: ['Drone', 'Weight', 'Flight time', 'Maximum wind', 'Obstacle sensing', 'Price (AUD)'],
         rows: [
@@ -1447,7 +1447,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '12 m/s', '6,654 mAh', '51 min', '$3,099 with RC 2']
         ]
       } },
-      'All five list -10 to 40°C as the operating range, and 12 m/s is about 43 km/h. DJI lists the Mini 5 Pro takeoff weight as 249.9 g with a tolerance of 4 g, and the Mini 4 Pro as under 249 g, so check the weight rules for where you fly. The Plus batteries add flight time and weight: see our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) for the sums. For a step up from the Mini range, see the [DJI Air 3S price in Australia](/blog/buy-dji-air-3s-australia-combos-vs-air-3) and the [DJI Mini 3 Fly More Combo price](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro).',
+      'All five list -10 to 40°C as the operating range, and 12 m/s is about 43 km/h. DJI lists the Mini 5 Pro takeoff weight as 249.9 g with a tolerance of 4 g, and the Mini 4 Pro as under 249 g, so check the weight rules for where you fly. The Plus batteries add flight time and weight: see our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) for the sums. For a step up from the Mini range, see the [DJI Air 3S price in Australia](/blog/buy-dji-air-3s-australia-combos-vs-air-3) and the [DJI Mini 3 Fly More Combo price](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). On a smaller budget, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip).',
       { h2: 'What each step up buys' },
       { table: {
         head: ['Step', 'What changes', 'Listed price difference'],
@@ -2161,7 +2161,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Mini 4K: the cheapest way into 4K video` },
-      `At $449 the [DJI Mini 4K](/product/dji-mini-4k) is the lowest-priced aircraft in this guide, and it is aimed squarely at people who have never flown before. The 3-axis gimbal keeps footage steady even when your piloting is not, and the sub-250 g weight keeps the aircraft in the lightweight class that makes CASA compliance simple. There is little to configure and little to go wrong, which is exactly what a first drone should offer. It suits beginners, travellers, families and hobbyists who want 4K holiday video, simple aerial photos of the house or a way to learn the basics before they commit to something larger.`,
+      `At $449 the [DJI Mini 4K](/product/dji-mini-4k) is the lowest-priced aircraft in this guide, and it is aimed squarely at people who have never flown before. The 3-axis gimbal keeps footage steady even when your piloting is not, and the sub-250 g weight keeps the aircraft in the lightweight class that makes CASA compliance simple. There is little to configure and little to go wrong, which is exactly what a first drone should offer. It suits beginners, travellers, families and hobbyists who want 4K holiday video, simple aerial photos of the house or a way to learn the basics before they commit to something larger. For every DJI drone under $600, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip).`,
       { h2: `DJI Mini 4K Fly More Combo: the starter pick` },
       `If you can stretch the budget, the [DJI Mini 4K Fly More Combo](/product/dji-mini-4k-fly-more-combo) at $619 is the better way to buy. It is sold with extra batteries and a controller, for $170 more than the aircraft on its own. Batteries are the first thing a new pilot runs out of, and a single charge goes quickly when you are learning, so having spares ready is worth more than almost any other accessory. We list the Mini 4K as the aircraft and this combo, so if you want extra power on day one, this is the package to buy. It is the best-value starter drone for beginners and travellers who want 4K without the cost of a Mini 4 Pro.`,
       { h2: `DJI Mini 3 with the RC-N1: the capable all-rounder` },
@@ -2346,7 +2346,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a 5.5-inch screen built in.`
       ] },
       { h2: `Three ways to buy the DJI Flip` },
-      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3).`,
+      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones.`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -6342,5 +6342,103 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['dji mavic 3 enterprise', 'dji mavic 3e', 'mavic 3e price', 'mavic 3 enterprise rtk', 'mavic 3e worry free combo', 'mavic 3 enterprise vs mavic 3t']
+  },
+  {
+    id: 'post-61',
+    slug: 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip',
+    intent: 'transactional',
+    title: `Cheap Drone with Camera in Australia: DJI Drones From $249, Compared by Price, Flight Time and Spare Battery Cost`,
+    metaTitle: `Cheap Drone with Camera Australia: DJI From $249`,
+    metaDescription: `Cheap drone with camera in Australia: DJI Neo from $249, Neo 2 $409, Mini 4K $449, Mini 3 $509. Compare flight time, spare battery cost and what to check first.`,
+    subtitle: `Six DJI camera drones under $600 compared on price, rated flight time, obstacle sensing and what a spare battery costs per minute.`,
+    date: 'December 2026',
+    dateISO: '2026-12-08',
+    modifiedISO: '2026-12-08',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'Budget Drones'],
+    excerpt: `The cheapest DJI camera drone we list is the DJI Neo at $249, and six aircraft sit under $600. We set out DJI's published figures, the price of a spare battery per rated minute and which cheap drone suits which buyer.`,
+    image: '/images/blog-cheap-drone-camera-guide.webp',
+    imageAlt: `DJI Neo 2, DJI Mini 4K and DJI Mini 3, three of the cheapest DJI camera drones`,
+    relatedProducts: ['dji-neo-drone-only', 'dji-neo-2-drone-only', 'dji-mini-4k', 'dji-mini-3-dji-rc-n1'],
+    content: [
+      `If you are looking for a cheap drone with a camera in Australia, the lowest price we list on a genuine DJI is the [DJI Neo at $249](/product/dji-neo-drone-only). Five more DJI camera drones sit under $600: the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only), the [DJI Mini 4K at $449](/product/dji-mini-4k), the [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1), the [DJI Lito 1 at $539](/product/dji-lito-1) and the [DJI Flip at $559](/product/dji-flip-dji-rc-n3). All prices are in Australian dollars with free express shipping to any Australian address.`,
+      `The cheapest drone is not always the cheapest to own. A low sticker price can mean a short flight time, a single battery and no obstacle sensing, and a spare battery that costs far more per minute of flying than the one for a slightly dearer model. This guide sets out DJI's published figures for each aircraft, works out the cost of a spare battery per rated minute and tells you which model suits which buyer. For the wider choice of first drones, see our [best drones for beginners in Australia](/blog/best-drones-for-beginners-australia).`,
+      { h2: `Cheap DJI camera drones under $600: the price ladder` },
+      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order.`,
+      { table: {
+        head: ['Drone', 'Lowest package (AUD)', 'Step up (AUD)'],
+        rows: [
+          ['[DJI Neo](/product/dji-neo-drone-only)', '$249 drone only', '[Fly More Combo $459](/product/dji-neo-fly-more-combo)'],
+          ['[DJI Neo 2](/product/dji-neo-2-drone-only)', '$409 drone only', '[Fly More Combo $549](/product/dji-neo-2-fly-more-combo-drone-only), or [$709 with RC-N3](/product/dji-neo-2-fly-more-combo-dji-rc-n3)'],
+          ['[DJI Mini 4K](/product/dji-mini-4k)', '$449', '[Fly More Combo $619](/product/dji-mini-4k-fly-more-combo)'],
+          ['[DJI Mini 3](/product/dji-mini-3-dji-rc-n1)', '$509 with RC-N1', '[$659 with the DJI RC screen](/product/dji-mini-3-dji-rc), [Fly More Combo $839](/product/dji-mini-3-fly-more-combo-dji-rc)'],
+          ['[DJI Lito 1](/product/dji-lito-1)', '$539', '[Fly More Combo with RC-N3 $779](/product/dji-lito-1-fly-more-combo-dji-rc-n3)'],
+          ['[DJI Flip](/product/dji-flip-dji-rc-n3)', '$559 with RC-N3', '[$759 with RC 2](/product/dji-flip-dji-rc-2), [Fly More Combo $919](/product/dji-flip-fly-more-combo-dji-rc-2)']
+        ]
+      } },
+      `Two sums come out of this table. The Mini 3 steps from $509 to $659 when you swap the phone-based RC-N1 for the DJI RC screen controller, a difference of $150 (calculated), and the Fly More Combo is a further $180 on top (calculated). The Neo 2 drone-only Fly More Combo at $549 is $140 above the $409 aircraft (calculated).`,
+      { img: { src: '/images/blog-cheap-drone-camera-guide-inline-1.webp', alt: `DJI Lito 1 Fly More Combo with the DJI RC-N3 and the DJI Flip`, caption: `The Lito 1 Fly More Combo and the Flip are the two longest-flying drones under $600.` } },
+      { h2: `What DJI publishes for each cheap drone` },
+      `Price only makes sense next to what you get. These are the figures from DJI's specification pages and our guides to each aircraft. Flight times are DJI's rated figures measured in test conditions, so real flights are shorter.`,
+      { table: {
+        head: ['Specification', 'DJI Neo', 'DJI Neo 2', 'DJI Mini 3', 'DJI Lito 1', 'DJI Flip'],
+        rows: [
+          ['Weight', 'About 135 g', '151 g', '248 g', 'About 249 g', 'Under 249 g'],
+          ['Rated flight time', 'About 18 min', 'Up to 19 min', 'Up to 38 min', 'Up to 36 min', 'Up to 31 min'],
+          ['Camera sensor', '1/2-inch', '1/2-inch CMOS', '1/1.3-inch CMOS, 48 MP', '1/2-inch CMOS, 48 MP', '1/1.3-inch CMOS, 48 MP'],
+          ['Best video', '4K at 30 fps', '4K up to 60 fps', '4K up to 30 fps', 'See our Lito guide', '4K up to 60 fps'],
+          ['Obstacle sensing', 'Downward only', 'Omnidirectional with forward LiDAR', 'Downward only', 'Omnidirectional monocular vision and a bottom infrared sensor', 'Forward infrared and downward vision'],
+          ['Wind resistance', '8 m/s', '10.7 m/s', '10.7 m/s', '10.7 m/s', '10.7 m/s']
+        ]
+      } },
+      `The Mini 4K at $449 is the other entry point. It is a 4K camera drone under 250 g with a three-axis gimbal, and our [Mini 4K vs Mini 3 guide](/blog/buy-dji-mini-4k-vs-mini-3-australia-prices) compares every package side by side.`,
+      `Three patterns stand out. The Neo and Neo 2 are the lightest and smallest, with the Neo 2 adding obstacle sensing in every direction and 4K at up to 60 frames a second. The Mini 3 and Lito 1 fly the longest, at up to 38 and 36 minutes. And the Flip adds 4K at 60 frames a second to the 1/1.3-inch sensor, with 31 minutes in the air.`,
+      { h2: `What a spare battery costs per minute of flying` },
+      `Short flight times are why cheap drones need spare batteries. Dividing the battery price by DJI's rated flight time gives a comparison that the sticker price hides.`,
+      { table: {
+        head: ['Battery', 'Price (AUD)', 'Rated flight time', 'Price per rated minute (calculated)'],
+        rows: [
+          ['[Neo 2 battery](/product/dji-neo-2-intelligent-flight-battery)', '$129', '19 min', 'about $6.79'],
+          ['[Mini 3 battery](/product/dji-mini-3-series-intelligent-flight-battery)', '$99', '38 min', 'about $2.61'],
+          ['[Lito 1 battery](/product/dji-lito-1-intelligent-flight-battery)', '$79', '36 min', 'about $2.19'],
+          ['[Flip battery](/product/dji-flip-intelligent-flight-battery)', '$99', '31 min', 'about $3.19']
+        ]
+      } },
+      { img: { src: '/images/blog-cheap-drone-camera-guide-inline-3.webp', alt: `DJI Neo 2 intelligent flight battery and DJI Mini 3 series intelligent flight battery`, caption: `A Neo 2 battery costs about two and a half times as much per rated minute as a Mini 3 battery.` } },
+      `On rated minutes, a spare Lito 1 battery is the cheapest to run at about $2.19 a minute, and a spare Neo 2 battery is the dearest at about $6.79. A Neo 2 battery plus the $79 [charging hub](/product/dji-neo-2-two-way-charging-hub) comes to $208 (calculated), which is more than half the price of the aircraft itself. If you will fly more than one battery in a session, include that cost when you compare. Our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) explains how to choose spares.`,
+      { h2: `The Neo and Neo 2: the smallest and cheapest to start` },
+      `The DJI Neo weighs about 135 g, and DJI rates its flight time at about 18 minutes, or about 17 minutes with the propeller guards fitted. It records 4K at 30 frames a second on a 1/2-inch sensor with a single-axis tilt gimbal, and its only listed sensing is a downward visual positioning sensor. It is the lowest-priced way to own a genuine DJI camera drone, and it suits flying close, filming yourself and learning how a drone behaves.`,
+      `The Neo 2 costs $160 more (calculated) and adds the things that protect an inexpensive drone from an expensive mistake: sensing in every direction with forward LiDAR, a higher 10.7 m/s wind rating against the Neo's 8 m/s, and 4K at up to 60 frames a second. Our [Neo 2 Fly More Combo guide](/blog/dji-neo-2-fly-more-combo-guide) sets out every kit, and the [Neo 2 vs Flip vs Mini 4 Pro comparison](/blog/dji-neo-2-vs-dji-flip-vs-dji-mini-4-pro) shows how it stacks up against the dearer drones.`,
+      { img: { src: '/images/blog-cheap-drone-camera-guide-inline-2.webp', alt: `DJI Neo and DJI Neo 2 Fly More Combo with the DJI RC-N3`, caption: `The Neo and the Neo 2 are the lightest drones on this list.` } },
+      { h2: `The Mini 3, Lito 1 and Flip: longer flights and bigger sensors` },
+      `If you want more than a few minutes in the air, step up to the Mini 3, the Lito 1 or the Flip. The [DJI Mini 3](/product/dji-mini-3-dji-rc-n1) is $509, weighs 248 g and is rated for up to 38 minutes, which is double the Neo's flight time. Its 1/1.3-inch, 48 MP camera shoots 4K at up to 30 frames a second, but it senses obstacles only downward, so you fly it yourself. Our [Mini 3 Fly More Combo price guide](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro) works through the battery sums.`,
+      `The [DJI Lito 1](/product/dji-lito-1) is $539 and is rated for up to 36 minutes with omnidirectional monocular vision and a bottom infrared sensor. It has no internal storage, so budget for a microSD card. The [DJI Flip](/product/dji-flip-dji-rc-n3) is $559 with the RC-N3 and pairs the 1/1.3-inch sensor with 4K at 60 frames a second, where the Mini 3 stops at 30, and forward infrared sensing. The [Lito guide](/blog/buy-dji-lito-x1-vs-lito-1-australia-price-fly-more-combos-rc-n3-rc-2-batteries) and the [Flip buying guide](/blog/buy-dji-flip-australia-combos-prices-vs-neo-2-mini-4-pro) cover each package.`,
+      { h2: `Which cheap drone should you buy?` },
+      { ul: [
+        `**The lowest price:** the [DJI Neo](/product/dji-neo-drone-only) at $249.`,
+        `**Most sensing for a cheap first drone:** the [DJI Neo 2](/product/dji-neo-2-drone-only) at $409, with sensing in every direction.`,
+        `**Cheapest 4K with a gimbal:** the [DJI Mini 4K](/product/dji-mini-4k) at $449.`,
+        `**Longest flights for the money:** the [DJI Mini 3](/product/dji-mini-3-dji-rc-n1) at $509 or the [DJI Lito 1](/product/dji-lito-1) at $539.`,
+        `**Best picture under $600:** the [DJI Flip](/product/dji-flip-dji-rc-n3) at $559 with the RC-N3.`,
+        `**Ready to fly with spares:** the [Mini 3 Fly More Combo](/product/dji-mini-3-fly-more-combo-dji-rc) at $839 or the [Flip Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2) at $919.`
+      ] },
+      { h2: `What to check before you buy a cheap drone` },
+      `Check what the package includes. A drone-only listing is the aircraft, and you may still need a controller, a spare battery and a microSD card. Check the controller type, because a screen controller costs more than a phone-based one but is easier in sunlight. Check the flight time, and divide a spare battery's price by it as in the table above. And check the rules before your first flight. CASA's standard conditions say to fly in daylight, within visual line of sight, below 120 m and away from people, and these apply to small drones as well as large ones. Read [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules) and see our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Neo and FPV drone](/category/camera-drones/dji-neo-and-fpv), every [DJI Mini and Air drone](/category/camera-drones/dji-mini-and-air) and the [DJI Lito range](/category/camera-drones/dji-lito), plus [drone batteries](/category/batteries/drone-batteries), [charging hubs](/category/batteries/charging-hubs) and [propellers and guards](/category/batteries/propellers-and-guards).`,
+      { h2: `Get a free quote on a cheap drone` },
+      `Tell us which drone you want, whether you need a spare battery or a charging hub and where you live, and we will send a written quote and confirm the contents, availability and delivery before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `What is the cheapest drone with a camera in Australia?`, a: `The cheapest DJI camera drone we list is the DJI Neo at $249 for the aircraft only. The DJI Neo 2 is $409, the Mini 4K is $449 and the Mini 3 is $509. Shipping is free.` },
+        { q: `Is a cheap drone worth it?`, a: `It depends on the flight time and the spare battery cost. A Neo 2 spare battery costs about $6.79 per rated minute, while a Mini 3 battery costs about $2.61 (calculated), so a slightly dearer drone can be cheaper to fly.` },
+        { q: `Which cheap drone has the longest flight time?`, a: `DJI rates the Mini 3 at up to 38 minutes and the Lito 1 at up to 36 minutes. The Flip is rated at up to 31 minutes and the Neo 2 at up to 19 minutes.` },
+        { q: `Which cheap drone has obstacle sensing?`, a: `The Neo 2 senses obstacles in every direction with forward LiDAR, and the Lito 1 has omnidirectional monocular vision. The Flip has forward infrared and downward sensing, and the Mini 3 senses downward only.` },
+        { q: `Do I need to register a cheap drone?`, a: `Check the current CASA registration rules for your drone and how you will fly it, because they depend on weight and use. Our guide to registering a drone in Australia explains the main points.` }
+      ] }
+    ],
+    targetKeywords: ['cheap drone with camera', 'cheap drone', 'cheap drones', 'cheap dji drone', 'cheap drone with camera australia', 'best cheap drone']
   }
 ];
