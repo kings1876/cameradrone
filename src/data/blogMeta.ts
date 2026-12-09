@@ -3,6 +3,65 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-62",
+    "slug": "what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one",
+    "intent": "informational",
+    "title": "What Is a Drone Gimbal? 1-Axis, 2-Axis and 3-Axis Explained, With Eight DJI Drones Compared",
+    "metaTitle": "What Is a Drone Gimbal? 1, 2 and 3-Axis Explained",
+    "metaDescription": "What is a gimbal on a drone, and what do 1-axis, 2-axis and 3-axis mean? DJI's published gimbal figures for eight drones, tilt range sums and care tips.",
+    "subtitle": "What a drone gimbal does, how many axes you need and how eight DJI drones compare, using DJI's published gimbal figures.",
+    "date": "December 2026",
+    "dateISO": "2026-12-09",
+    "modifiedISO": "2026-12-09",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Guides",
+      "Drone Basics"
+    ],
+    "excerpt": "A gimbal is the motorised mount that keeps a drone's camera steady. We explain tilt, roll and pan, compare the gimbals on eight DJI drones from DJI's own specifications and show which drone suits which kind of filming.",
+    "image": "/images/blog-drone-gimbal-guide.webp",
+    "imageAlt": "DJI Neo 2, DJI Air 3S and DJI Mavic 3 Pro, three drones with different gimbals",
+    "relatedProducts": [
+      "dji-neo-2-drone-only",
+      "dji-mini-4-pro",
+      "dji-air-3s-dji-rc-n3",
+      "dji-mavic-3-pro"
+    ],
+    "targetKeywords": [
+      "what is a gimbal",
+      "drone gimbal",
+      "what is a drone gimbal",
+      "3 axis gimbal drone",
+      "gimbal drone",
+      "drone gimbal explained"
+    ],
+    "wordCount": 1634,
+    "faq": [
+      {
+        "q": "What is a gimbal on a drone?",
+        "a": "A gimbal is a motorised mount that holds the camera steady. Motion sensors and small motors move the camera against the drone's movement, so the picture stays level and smooth."
+      },
+      {
+        "q": "What is the difference between a 2-axis and a 3-axis gimbal?",
+        "a": "A two-axis gimbal controls tilt and roll. A three-axis gimbal adds pan. The DJI Neo 2 has a two-axis gimbal, and the Mini 3, Flip, Mini 4 Pro, Air 3S and Mavic 3 Pro have three axes."
+      },
+      {
+        "q": "Which DJI drones have a single-axis gimbal?",
+        "a": "DJI lists a single-axis tilt gimbal for the Neo and the Avata 2. The Avata 2 adds an electronic roll axis that is applied to the recorded footage."
+      },
+      {
+        "q": "What is the cheapest drone with a 3-axis gimbal?",
+        "a": "Of the drones we list in this guide, the DJI Mini 3 is the cheapest with a three-axis gimbal, at $509 with the RC-N1. The Mini 4K at $449 also has a three-axis gimbal."
+      },
+      {
+        "q": "Can a gimbal be repaired?",
+        "a": "Gimbal faults should be assessed by DJI or an authorised service centre, and warranty terms depend on the product. Tell us your model and the fault through the contact page and we will point you to the right option."
+      }
+    ]
+  },
+  {
     "id": "post-61",
     "slug": "buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip",
     "intent": "transactional",
@@ -37,7 +96,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1769,
+    "wordCount": 1787,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -96,7 +155,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 3 pro vs mavic 4 pro",
       "mavic 3 pro australia"
     ],
-    "wordCount": 1436,
+    "wordCount": 1448,
     "faq": [
       {
         "q": "How much is the DJI Mavic 3 Pro in Australia?",
@@ -214,7 +273,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji avata 2 goggles",
       "dji avata 2 australia"
     ],
-    "wordCount": 1371,
+    "wordCount": 1384,
     "faq": [
       {
         "q": "How much is the DJI Avata 2 in Australia?",
@@ -2332,7 +2391,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2031,
+    "wordCount": 2043,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -2389,7 +2448,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 review",
       "dj1 mini 4k drone"
     ],
-    "wordCount": 2089,
+    "wordCount": 2101,
     "faq": [
       {
         "q": "How much does the DJI Mini 4K cost in Australia?",
@@ -3020,7 +3079,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "drone follow me",
       "gps drone"
     ],
-    "wordCount": 1502,
+    "wordCount": 1519,
     "faq": [
       {
         "q": "What is the best drone for real estate photography?",

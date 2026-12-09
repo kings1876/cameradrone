@@ -571,7 +571,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 100 MP, 48 MP medium tele, 50 MP tele', '6K up to 60 fps', '12 m/s', '$3,099 with RC 2']
         ]
       } },
-      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want.',
+      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want. New to camera drones? Our [guide to what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains tilt, roll and pan.',
       { h2: 'DJI Air 3S: the all-round choice' },
       'For most agents and photographers, the [DJI Air 3S](/product/dji-air-3s-dji-rc-n3) is the best balance. Its 1-inch 50 MP wide camera and 48 MP medium tele camera give you a standard view and a compressed, flattering view of the property, and up to 45 minutes of flight covers a full shoot. It also shoots 4K up to 120 fps for smooth slow-motion. Choose a [Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-n3) for extra batteries.',
       { h2: 'Mini 4 Pro and Mini 5 Pro: small and capable' },
@@ -2043,7 +2043,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Sensing:** omnidirectional obstacle sensing with forward LiDAR.`
       ] },
       { h2: `Three ways to buy the DJI Air 3S` },
-      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars.`,
+      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2161,7 +2161,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Mini 4K: the cheapest way into 4K video` },
-      `At $449 the [DJI Mini 4K](/product/dji-mini-4k) is the lowest-priced aircraft in this guide, and it is aimed squarely at people who have never flown before. The 3-axis gimbal keeps footage steady even when your piloting is not, and the sub-250 g weight keeps the aircraft in the lightweight class that makes CASA compliance simple. There is little to configure and little to go wrong, which is exactly what a first drone should offer. It suits beginners, travellers, families and hobbyists who want 4K holiday video, simple aerial photos of the house or a way to learn the basics before they commit to something larger. For every DJI drone under $600, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip).`,
+      `At $449 the [DJI Mini 4K](/product/dji-mini-4k) is the lowest-priced aircraft in this guide, and it is aimed squarely at people who have never flown before. The 3-axis gimbal keeps footage steady even when your piloting is not, and the sub-250 g weight keeps the aircraft in the lightweight class that makes CASA compliance simple. There is little to configure and little to go wrong, which is exactly what a first drone should offer. It suits beginners, travellers, families and hobbyists who want 4K holiday video, simple aerial photos of the house or a way to learn the basics before they commit to something larger. For every DJI drone under $600, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip). Both aircraft have a three-axis gimbal; see [what a drone gimbal does](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
       { h2: `DJI Mini 4K Fly More Combo: the starter pick` },
       `If you can stretch the budget, the [DJI Mini 4K Fly More Combo](/product/dji-mini-4k-fly-more-combo) at $619 is the better way to buy. It is sold with extra batteries and a controller, for $170 more than the aircraft on its own. Batteries are the first thing a new pilot runs out of, and a single charge goes quickly when you are learning, so having spares ready is worth more than almost any other accessory. We list the Mini 4K as the aircraft and this combo, so if you want extra power on day one, this is the package to buy. It is the best-value starter drone for beginners and travellers who want 4K without the cost of a Mini 4 Pro.`,
       { h2: `DJI Mini 3 with the RC-N1: the capable all-rounder` },
@@ -5960,7 +5960,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Fly More Combo, three batteries](/product/dji-avata-2-fly-more-combo-three-batteries)', '$1,559', 'Goggles 3, RC Motion 3 and three batteries']
         ]
       } },
-      `We confirm the exact contents of each package when you ask for a quote. Buying separately, the [Goggles N3](/product/dji-goggles-n3) are $359, the [Goggles 3](/product/dji-goggles-3) are $869 and the [RC Motion 3](/product/dji-rc-motion-3) is $139.`,
+      `We confirm the exact contents of each package when you ask for a quote. Buying separately, the [Goggles N3](/product/dji-goggles-n3) are $359, the [Goggles 3](/product/dji-goggles-3) are $869 and the [RC Motion 3](/product/dji-rc-motion-3) is $139. To see how its single-axis gimbal compares, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
       { h2: `What the goggles add` },
       `The two combos differ mainly in the goggles. These sums compare each combo with the drone-only price and with buying the parts separately (all calculated).`,
       { table: {
@@ -6184,7 +6184,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Cine Premium Combo (DJI RC Pro)](/product/dji-mavic-3-pro-cine-premium-combo-dji-rc-pro)', '$6,239', 'The Fly More kit with fast internal storage for Apple ProRes recording']
         ]
       } },
-      `The Fly More Combo with the DJI RC is $990 more than the aircraft package, and the RC Pro version is a further $1,020 (both calculated). The Cine Premium is $1,440 more than the RC Pro Fly More Combo and $3,450 more than the aircraft package (both calculated). We confirm the exact contents of each package when you ask for a quote.`,
+      `The Fly More Combo with the DJI RC is $990 more than the aircraft package, and the RC Pro version is a further $1,020 (both calculated). The Cine Premium is $1,440 more than the RC Pro Fly More Combo and $3,450 more than the aircraft package (both calculated). We confirm the exact contents of each package when you ask for a quote. Our guide to [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains the three-axis gimbal.`,
       { h2: `What the Cine Premium adds` },
       `The Cine Premium is for film-makers. DJI lists 1 TB of internal storage for the Mavic 3 Pro Cine against 8 GB for the standard aircraft, and it lists Apple ProRes recording, which produces large files that the standard aircraft's storage cannot hold for long. If you shoot for clients and edit in ProRes, the Cine Premium saves buying fast cards and accessories separately. If you shoot H.264 or H.265 for social or property work, the Fly More Combo is the better value, and the extra $1,440 buys features you will not use.`,
       { h2: `Spare batteries and accessories` },
@@ -6365,7 +6365,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `If you are looking for a cheap drone with a camera in Australia, the lowest price we list on a genuine DJI is the [DJI Neo at $249](/product/dji-neo-drone-only). Five more DJI camera drones sit under $600: the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only), the [DJI Mini 4K at $449](/product/dji-mini-4k), the [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1), the [DJI Lito 1 at $539](/product/dji-lito-1) and the [DJI Flip at $559](/product/dji-flip-dji-rc-n3). All prices are in Australian dollars with free express shipping to any Australian address.`,
       `The cheapest drone is not always the cheapest to own. A low sticker price can mean a short flight time, a single battery and no obstacle sensing, and a spare battery that costs far more per minute of flying than the one for a slightly dearer model. This guide sets out DJI's published figures for each aircraft, works out the cost of a spare battery per rated minute and tells you which model suits which buyer. For the wider choice of first drones, see our [best drones for beginners in Australia](/blog/best-drones-for-beginners-australia).`,
       { h2: `Cheap DJI camera drones under $600: the price ladder` },
-      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order.`,
+      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
       { table: {
         head: ['Drone', 'Lowest package (AUD)', 'Step up (AUD)'],
         rows: [
@@ -6440,5 +6440,97 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['cheap drone with camera', 'cheap drone', 'cheap drones', 'cheap dji drone', 'cheap drone with camera australia', 'best cheap drone']
+  },
+  {
+    id: 'post-62',
+    slug: 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one',
+    intent: 'informational',
+    title: `What Is a Drone Gimbal? 1-Axis, 2-Axis and 3-Axis Explained, With Eight DJI Drones Compared`,
+    metaTitle: `What Is a Drone Gimbal? 1, 2 and 3-Axis Explained`,
+    metaDescription: `What is a gimbal on a drone, and what do 1-axis, 2-axis and 3-axis mean? DJI's published gimbal figures for eight drones, tilt range sums and care tips.`,
+    subtitle: `What a drone gimbal does, how many axes you need and how eight DJI drones compare, using DJI's published gimbal figures.`,
+    date: 'December 2026',
+    dateISO: '2026-12-09',
+    modifiedISO: '2026-12-09',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Guides', 'Drone Basics'],
+    excerpt: `A gimbal is the motorised mount that keeps a drone's camera steady. We explain tilt, roll and pan, compare the gimbals on eight DJI drones from DJI's own specifications and show which drone suits which kind of filming.`,
+    image: '/images/blog-drone-gimbal-guide.webp',
+    imageAlt: `DJI Neo 2, DJI Air 3S and DJI Mavic 3 Pro, three drones with different gimbals`,
+    relatedProducts: ['dji-neo-2-drone-only', 'dji-mini-4-pro', 'dji-air-3s-dji-rc-n3', 'dji-mavic-3-pro'],
+    content: [
+      `A gimbal is the motorised mount that holds a drone's camera steady while the drone itself tilts, banks and turns in the air. Small motors and motion sensors move the camera the opposite way to the drone's movement, so the picture stays level and smooth. The number of axes tells you how many directions the gimbal can correct: one, two or three. If you are choosing a camera drone, the gimbal matters as much as the sensor, because it decides how steady and how flexible your footage will be.`,
+      `This guide explains what each axis does, why a three-axis gimbal costs more, how mechanical and electronic stabilisation differ and how eight DJI drones compare. Every gimbal figure comes from DJI's own Australian specification pages, and the sums we add are labelled calculated.`,
+      { h2: `What a drone gimbal does` },
+      `Without a gimbal, a camera fixed to a drone would tip with every move the drone makes. When the drone leans forward to fly, the camera would point at the ground, and every gust would shake the picture. A gimbal fixes this by keeping the camera on its own motorised frame. Sensors read the drone's movement many times a second and the motors cancel it out, which is why a drone filming in a crosswind can still produce a calm shot.`,
+      `A gimbal also lets you aim the camera. From the controller you can tilt it down to look straight at the ground, level it to the horizon or raise it to follow a subject, all without moving the drone.`,
+      { h2: `Tilt, roll and pan: what each axis does` },
+      { ul: [
+        `**Tilt (pitch):** moves the camera up and down. It is the most useful axis, and every drone gimbal has it.`,
+        `**Roll:** keeps the horizon level when the drone banks into a turn or a crosswind. Without it, footage can look as if the world is leaning.`,
+        `**Pan (yaw):** swings the camera left and right independently of the drone. Pan matters for smooth sideways movement of the view without turning the whole aircraft.`
+      ] },
+      `A one-axis gimbal controls tilt only. A two-axis gimbal adds roll. A three-axis gimbal adds pan, which is why the most capable camera drones carry three axes.`,
+      { h2: `Eight DJI drone gimbals compared` },
+      `These are the figures DJI publishes on its Australian specification pages. The controllable tilt range is the angle you can set from the controller, and the span is that range added up.`,
+      { table: {
+        head: ['Drone', 'Gimbal (DJI)', 'Controllable tilt (DJI)', 'Tilt span (calculated)', 'Price (AUD)'],
+        rows: [
+          ['[DJI Neo](/product/dji-neo-drone-only)', 'Single-axis mechanical (tilt)', '-90° to 60°', '150°', '$249'],
+          ['[DJI Avata 2](/product/dji-avata-2-drone-only)', 'Single-axis mechanical (tilt)', '-85° to 80°', '165°', '$649 drone only'],
+          ['[DJI Neo 2](/product/dji-neo-2-drone-only)', '2-axis mechanical (tilt, roll)', '-90° to 70°', '160°', '$409 drone only'],
+          ['[DJI Mini 3](/product/dji-mini-3-dji-rc-n1)', '3-axis mechanical (tilt, roll, pan)', '-90° to 60°', '150°', '$509 with RC-N1'],
+          ['[DJI Flip](/product/dji-flip-dji-rc-n3)', '3-axis mechanical (tilt, roll, pan)', '-90° to +35°', '125°', '$559 with RC-N3'],
+          ['[DJI Mini 4 Pro](/product/dji-mini-4-pro)', '3-axis mechanical (tilt, roll, pan)', '-90° to 60°', '150°', '$949'],
+          ['[DJI Air 3S](/product/dji-air-3s-dji-rc-n3)', '3-axis mechanical (tilt, roll, pan)', '-90° to 60°', '150°', '$1,699 with RC-N3'],
+          ['[DJI Mavic 3 Pro](/product/dji-mavic-3-pro)', '3-axis mechanical (tilt, roll, pan)', '-90° to 35°', '125°', '$2,789']
+        ]
+      } },
+      `The [DJI Mini 4K](/product/dji-mini-4k) at $449 also has a three-axis gimbal, according to our [Mini 4K vs Mini 3 guide](/blog/buy-dji-mini-4k-vs-mini-3-australia-prices).`,
+      { img: { src: '/images/blog-drone-gimbal-guide-inline-1.webp', alt: `DJI Avata 2 and DJI Neo, two drones with single-axis gimbals`, caption: `The Avata 2 and the Neo both carry a single-axis tilt gimbal.` } },
+      `Two things stand out. First, you do not need a thousand-dollar drone to get a three-axis gimbal, because the Mini 3 has one at $509. Second, the biggest tilt spans belong to the Avata 2 and the Neo 2, while the Flip and the Mavic 3 Pro can tilt up only 35 degrees above level, 25 degrees less than the Mini 3 or the Air 3S.`,
+      { h2: `Mechanical gimbal or electronic stabilisation?` },
+      `A mechanical gimbal moves the camera. Electronic image stabilisation, often shortened to EIS, corrects the picture in software, usually by cropping into the frame. Many drones use both. DJI's Neo page shows how the two interact: with stabilisation off, it lists 4K in a 4:3 frame, and with it on, 4K in a 16:9 frame. The Neo 2 lists RockSteady stabilisation and also lets you turn stabilisation off.`,
+      `The Avata 2 shows another side of this. It has a single-axis gimbal, and DJI lists an electronic roll axis, with real-time screen correction unavailable during recording but available when applied to the footage recorded on the drone. In plain terms, the Avata 2 levels the horizon in software after the flight instead of with a motor. Our [Avata 2 price guide](/blog/buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3) sets out the packages.`,
+      { h2: `What the tilt range means in practice` },
+      `The controllable tilt range sets how far you can aim the camera. Every drone in the table points straight down at minus 90 degrees, which is what you need for a top-down shot of a roof or a paddock. The difference is upward. The Mini 3, Mini 4 Pro and Air 3S can raise the camera 60 degrees above level, which suits filming a building front, a tree line or a subject climbing a slope. The Flip and the Mavic 3 Pro stop at 35 degrees above level, which suits most landscape work but is less forgiving when you follow a subject on the way up.`,
+      { img: { src: '/images/blog-drone-gimbal-guide-inline-2.webp', alt: `DJI Flip and DJI Mini 3, two drones with three-axis gimbals`, caption: `The Flip and the Mini 3 both have three-axis gimbals, but different upward tilt ranges.` } },
+      { h2: `Which gimbal do you need?` },
+      { ul: [
+        `**Cheapest way into a stabilised camera:** the [DJI Neo](/product/dji-neo-drone-only) at $249, with a single-axis tilt gimbal.`,
+        `**Roll correction on a budget:** the [DJI Neo 2](/product/dji-neo-2-drone-only) at $409, with tilt and roll.`,
+        `**Full three-axis control for the lowest price:** the [DJI Mini 3](/product/dji-mini-3-dji-rc-n1) at $509.`,
+        `**Three axes with 4K at 60 frames a second:** the [DJI Flip](/product/dji-flip-dji-rc-n3) at $559.`,
+        `**Three axes, a 1/1.3-inch sensor and omnidirectional sensing:** the [DJI Mini 4 Pro](/product/dji-mini-4-pro) at $949.`,
+        `**Larger sensors and a wider range of cameras:** the [DJI Air 3S](/product/dji-air-3s-dji-rc-n3) at $1,699 or the [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789.`
+      ] },
+      `For help comparing the small drones head to head, see our [Neo 2 vs Flip vs Mini 4 Pro guide](/blog/dji-neo-2-vs-dji-flip-vs-dji-mini-4-pro) and our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip). If you film property or tourism, our [guide to the best drones for real estate and aerial photography](/blog/best-drones-for-real-estate-and-aerial-photography) covers which camera to use.`,
+      { h2: `How to look after a drone gimbal` },
+      `The gimbal is the most delicate moving part on a camera drone, and it is not covered by a rain cover or a propeller guard. These habits help it last.`,
+      { ul: [
+        `**Take off the gimbal protector before you power on.** If the drone ships with a gimbal cover, check your manual for when to remove and refit it. Powering on with a cover still fitted can strain the motors.`,
+        `**Never turn the gimbal by hand while the drone is on.** A powered gimbal resists movement and can be damaged.`,
+        `**Keep the lens and the gimbal area clean and dry.** Dust and moisture can affect both the camera and the motors.`,
+        `**Store the drone with a cover.** A storage cover keeps dust off and protects the gimbal in a bag. The [Mavic 3 Pro Storage Cover](/product/dji-mavic-3-pro-storage-cover) is $49.`,
+        `**Use filters and lenses made for your model.** Clip-on accessories sit on the gimbal camera, so choose the ones DJI lists for your drone, such as the [Mavic 3 Pro ND filter set](/product/dji-mavic-3-pro-nd-filter-set-nd8-16-32-64) or the [Air 3S ND filter set](/product/dji-air-3s-nd-filter-set-nd8-32-128).`
+      ] },
+      { img: { src: '/images/blog-drone-gimbal-guide-inline-3.webp', alt: `DJI Mavic 3 Pro storage cover and DJI Mavic 3 Pro ND filter set`, caption: `A storage cover and the right filters protect the gimbal camera.` } },
+      `Follow your own drone's manual for the exact steps. If a gimbal makes a grinding noise, shows an error or will not level, stop flying and ask for advice before you fly again. You can describe the fault on our [contact page](/contact).`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Mini and Air drone](/category/camera-drones/dji-mini-and-air), the [Neo and FPV range](/category/camera-drones/dji-neo-and-fpv) and the [Mavic 3 range](/category/camera-drones/dji-mavic-3), plus [filters and lenses](/category/batteries/filters-and-lenses), [bags and covers](/category/batteries/bags-and-covers) and [drone batteries](/category/batteries/drone-batteries).`,
+      { h2: `Get a free quote on a drone with the gimbal you need` },
+      `Tell us what you film, your budget and where you live, and we will recommend a drone, confirm what is in each package and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `What is a gimbal on a drone?`, a: `A gimbal is a motorised mount that holds the camera steady. Motion sensors and small motors move the camera against the drone's movement, so the picture stays level and smooth.` },
+        { q: `What is the difference between a 2-axis and a 3-axis gimbal?`, a: `A two-axis gimbal controls tilt and roll. A three-axis gimbal adds pan. The DJI Neo 2 has a two-axis gimbal, and the Mini 3, Flip, Mini 4 Pro, Air 3S and Mavic 3 Pro have three axes.` },
+        { q: `Which DJI drones have a single-axis gimbal?`, a: `DJI lists a single-axis tilt gimbal for the Neo and the Avata 2. The Avata 2 adds an electronic roll axis that is applied to the recorded footage.` },
+        { q: `What is the cheapest drone with a 3-axis gimbal?`, a: `Of the drones we list in this guide, the DJI Mini 3 is the cheapest with a three-axis gimbal, at $509 with the RC-N1. The Mini 4K at $449 also has a three-axis gimbal.` },
+        { q: `Can a gimbal be repaired?`, a: `Gimbal faults should be assessed by DJI or an authorised service centre, and warranty terms depend on the product. Tell us your model and the fault through the contact page and we will point you to the right option.` }
+      ] }
+    ],
+    targetKeywords: ['what is a gimbal', 'drone gimbal', 'what is a drone gimbal', '3 axis gimbal drone', 'gimbal drone', 'drone gimbal explained']
   }
 ];
