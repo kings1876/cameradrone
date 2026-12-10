@@ -141,7 +141,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Operating temperature', '-10 to 40°C']
         ]
       } },
-      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600.',
+      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600. Looking at the original? See our [DJI Neo price and Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).',
       { h2: 'Drone only: the simplest start' },
       'The drone-only kit gives you the aircraft and its battery, with no controller included. It is the cheapest way in and suits people who will fly with the app on their phone and only need short sessions. Be aware that one battery means a single 19-minute flight at most, so most owners add a spare [Neo 2 battery](/product/dji-neo-2-intelligent-flight-battery) soon after.',
       { h2: 'Neo 2 Fly More Combo (drone only)' },
@@ -773,7 +773,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: 'Published specifications for the beginner picks' },
-      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). Shopping on a tight budget? See our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) for DJI drones from $249.',
+      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). Shopping on a tight budget? See our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) for DJI drones from $249. The palm-sized [DJI Neo](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2) starts at $249.',
       { table: {
         head: ['Drone', 'Weight', 'Flight time', 'Maximum wind', 'Obstacle sensing', 'Price (AUD)'],
         rows: [
@@ -875,7 +875,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI Neo 2: for selfies, follow-me shots and fun' },
       'The [DJI Neo 2](/product/dji-neo-2-drone-only) is the smallest and lowest-cost of the three. At about 151 g it fits in a jacket pocket, it shoots 4K up to 60 fps and it senses obstacles in every direction. It is the easiest of the three to fly and the best choice for social video, family shots and events. The trade-off is shorter flight time and a smaller camera than the other two. Choose a [Fly More Combo](/product/dji-neo-2-fly-more-combo-dji-rc-n3) for a controller and extra batteries, or the [Motion Fly More Combo](/product/dji-neo-2-motion-fly-more-combo) for hands-free control.',
       { h2: 'DJI Flip: the foldable travel drone' },
-      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro).',
+      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). For the original and cheaper Neo, see our [DJI Neo price guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).',
       { h2: 'DJI Mini 4 Pro: the most capable of the three' },
       'The [DJI Mini 4 Pro](/product/dji-mini-4-pro) is the one for people who care about image quality and range. It records 4K up to 100 fps with 10-bit D-Log M and HLG for grading, flies for up to 34 minutes, handles winds up to 10.7 m/s and transmits video with DJI O4. It stays under 249 g, so it remains easy to carry. See all [DJI Mini and Air drones](/category/camera-drones/dji-mini-and-air).',
       { h2: 'Published specifications side by side' },
@@ -6365,7 +6365,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `If you are looking for a cheap drone with a camera in Australia, the lowest price we list on a genuine DJI is the [DJI Neo at $249](/product/dji-neo-drone-only). Five more DJI camera drones sit under $600: the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only), the [DJI Mini 4K at $449](/product/dji-mini-4k), the [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1), the [DJI Lito 1 at $539](/product/dji-lito-1) and the [DJI Flip at $559](/product/dji-flip-dji-rc-n3). All prices are in Australian dollars with free express shipping to any Australian address.`,
       `The cheapest drone is not always the cheapest to own. A low sticker price can mean a short flight time, a single battery and no obstacle sensing, and a spare battery that costs far more per minute of flying than the one for a slightly dearer model. This guide sets out DJI's published figures for each aircraft, works out the cost of a spare battery per rated minute and tells you which model suits which buyer. For the wider choice of first drones, see our [best drones for beginners in Australia](/blog/best-drones-for-beginners-australia).`,
       { h2: `Cheap DJI camera drones under $600: the price ladder` },
-      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
+      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). For every Neo package and what it includes, see our [DJI Neo Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).`,
       { table: {
         head: ['Drone', 'Lowest package (AUD)', 'Step up (AUD)'],
         rows: [
@@ -6463,7 +6463,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `A gimbal is the motorised mount that holds a drone's camera steady while the drone itself tilts, banks and turns in the air. Small motors and motion sensors move the camera the opposite way to the drone's movement, so the picture stays level and smooth. The number of axes tells you how many directions the gimbal can correct: one, two or three. If you are choosing a camera drone, the gimbal matters as much as the sensor, because it decides how steady and how flexible your footage will be.`,
       `This guide explains what each axis does, why a three-axis gimbal costs more, how mechanical and electronic stabilisation differ and how eight DJI drones compare. Every gimbal figure comes from DJI's own Australian specification pages, and the sums we add are labelled calculated.`,
       { h2: `What a drone gimbal does` },
-      `Without a gimbal, a camera fixed to a drone would tip with every move the drone makes. When the drone leans forward to fly, the camera would point at the ground, and every gust would shake the picture. A gimbal fixes this by keeping the camera on its own motorised frame. Sensors read the drone's movement many times a second and the motors cancel it out, which is why a drone filming in a crosswind can still produce a calm shot.`,
+      `Without a gimbal, a camera fixed to a drone would tip with every move the drone makes. When the drone leans forward to fly, the camera would point at the ground, and every gust would shake the picture. A gimbal fixes this by keeping the camera on its own motorised frame. Sensors read the drone's movement many times a second and the motors cancel it out, which is why a drone filming in a crosswind can still produce a calm shot. For the Neo packages and prices, see our [DJI Neo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).`,
       `A gimbal also lets you aim the camera. From the controller you can tilt it down to look straight at the ground, level it to the horizon or raise it to follow a subject, all without moving the drone.`,
       { h2: `Tilt, roll and pan: what each axis does` },
       { ul: [
@@ -6532,5 +6532,116 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['what is a gimbal', 'drone gimbal', 'what is a drone gimbal', '3 axis gimbal drone', 'gimbal drone', 'drone gimbal explained']
+  },
+  {
+    id: 'post-63',
+    slug: 'buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2',
+    intent: 'transactional',
+    title: `Buy a DJI Neo in Australia: $249 Drone Only, Fly More Combo, Motion Fly More Combo and Neo vs Neo 2`,
+    metaTitle: `DJI Neo Fly More Combo Australia: Price and Kit Guide`,
+    metaDescription: `DJI Neo price in Australia: $249, Fly More Combo $459, Motion Fly More Combo $709. See DJI's published specs, spare battery sums and Neo vs Neo 2.`,
+    subtitle: `What each DJI Neo package costs, what DJI says is in the box, how the spare batteries add up and how the Neo compares with the Neo 2.`,
+    date: 'December 2026',
+    dateISO: '2026-12-10',
+    modifiedISO: '2026-12-10',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'DJI Neo'],
+    excerpt: `The DJI Neo is $249 for the aircraft, $459 as the Fly More Combo and $709 as the Motion Fly More Combo. We set out DJI's published specifications, what each package includes, what spare batteries cost and how the Neo compares with the Neo 2.`,
+    image: '/images/blog-dji-neo-guide.webp',
+    imageAlt: `DJI Neo, DJI Neo Fly More Combo and DJI Neo Motion Fly More Combo`,
+    relatedProducts: ['dji-neo-drone-only', 'dji-neo-fly-more-combo', 'dji-neo-motion-fly-more-combo', 'dji-neo-intelligent-flight-battery'],
+    content: [
+      `The DJI Neo is the palm-sized camera drone that takes off from your hand. We list it in three packages in Australian dollars with free express shipping: the [DJI Neo drone only at $249](/product/dji-neo-drone-only), the [DJI Neo Fly More Combo at $459](/product/dji-neo-fly-more-combo) and the [DJI Neo Motion Fly More Combo at $709](/product/dji-neo-motion-fly-more-combo). At about 135 g, it is the lightest and lowest-priced camera drone in our range.`,
+      `This guide sets out the figures DJI publishes for the Neo, what each package includes, what a spare battery costs per minute of flying and how the Neo compares with the newer [DJI Neo 2](/product/dji-neo-2-drone-only). The sums we add are labelled calculated, and DJI's figures come from its Neo pages.`,
+      { h2: `DJI Neo at a glance` },
+      `These are the figures DJI publishes for the Neo. Flight time is measured in test conditions, so real flights are shorter.`,
+      { table: {
+        head: ['Specification', 'DJI figure'],
+        rows: [
+          ['Takeoff weight', 'About 135 g'],
+          ['Flight time', 'About 18 min, or about 17 min with the propeller guards'],
+          ['Camera', '1/2-inch sensor, 12 MP stills'],
+          ['Video', '4K at up to 30 fps; 1080p at up to 60 fps; 1080p vertical video'],
+          ['Gimbal and stabilisation', 'Single-axis mechanical gimbal with RockSteady and HorizonBalancing; DJI says horizon tilt is corrected within ±45°'],
+          ['Wind resistance', 'Level 4, which DJI lists as 8 m/s'],
+          ['Positioning', 'Infrared and monocular vision positioning for hovering'],
+          ['Internal storage', '22 GB, which DJI says holds about 40 min of 4K at 30 fps or 55 min of 1080p at 60 fps'],
+          ['Battery', '1,435 mAh, about 45 g'],
+          ['Control range', 'Up to 50 m on the phone app; up to 10 km with the DJI RC-N3']
+        ]
+      } },
+      `You do not need a remote controller to fly the Neo. You can take off from your palm, fly it from the DJI Fly app on your phone, use voice control or add a controller. DJI lists Smart Tracking, DirectionTrack and six QuickShots modes: Dronie, Circle, Rocket, Spotlight, Helix and Boomerang.`,
+      { h2: `DJI Neo packages and prices` },
+      `The table shows what DJI says is in each package, with the price we list. Our product pages list the contents we ship, so check them before you order.`,
+      { table: {
+        head: ['Package', 'Price (AUD)', 'What DJI lists'],
+        rows: [
+          ['[DJI Neo (drone only)](/product/dji-neo-drone-only)', '$249', 'The aircraft, an intelligent flight battery, propeller guards and more'],
+          ['[DJI Neo Fly More Combo](/product/dji-neo-fly-more-combo)', '$459', 'The aircraft, an RC-N3 controller, three intelligent batteries and a two-way charging hub'],
+          ['[DJI Neo Motion Fly More Combo](/product/dji-neo-motion-fly-more-combo)', '$709', 'The aircraft, RC Motion 3, Goggles N3, three batteries and the two-way charging hub']
+        ]
+      } },
+      { img: { src: '/images/blog-dji-neo-guide-inline-2.webp', alt: `DJI Neo and DJI Neo 2 side by side`, caption: `The DJI Neo is the original; the Neo 2 adds sensing in every direction.` } },
+      { h2: `What the Fly More Combo saves` },
+      `The Fly More Combo is the better buy if you want a controller and spare batteries. Adding the parts separately shows why.`,
+      { table: {
+        head: ['Item', 'Price (AUD)'],
+        rows: [
+          ['[DJI Neo drone only](/product/dji-neo-drone-only)', '$249'],
+          ['[DJI RC-N3 controller](/product/dji-rc-n3-remote-controller)', '$165'],
+          ['Two extra [Neo batteries](/product/dji-neo-intelligent-flight-battery) at $59 each', '$118'],
+          ['Total without a charging hub (calculated)', '$532'],
+          ['[Two-way charging hub](/product/dji-neo-two-way-charging-hub)', '$49'],
+          ['Total with the hub (calculated)', '$581'],
+          ['[DJI Neo Fly More Combo](/product/dji-neo-fly-more-combo)', '$459']
+        ]
+      } },
+      `The combo is $73 below the separate parts without the hub, and $122 below them with the hub (both calculated). The Motion Fly More Combo works the same way. The aircraft at $249, the [Goggles N3](/product/dji-goggles-n3) at $359, the [RC Motion 3](/product/dji-rc-motion-3) at $139 and two extra batteries at $118 come to $865 (calculated), against $709 for the combo, a difference of $156 (calculated).`,
+      { img: { src: '/images/blog-dji-neo-guide-inline-1.webp', alt: `DJI Neo intelligent flight battery and DJI Neo two-way charging hub`, caption: `The Neo battery is $59 and the two-way charging hub is $49.` } },
+      { h2: `What a spare Neo battery costs per minute of flying` },
+      `DJI rates the Neo at about 18 minutes of flight. A spare battery is $59, which works out to about $3.28 per rated minute (calculated). The Neo 2 battery is $129 for up to 19 minutes, or about $6.79 per rated minute, so a Neo battery costs less than half as much per minute. The charging hub charges three batteries at the same time, according to DJI, and three batteries add up to about 54 minutes of rated flight (calculated). Our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) explains how to choose spares.`,
+      { h2: `DJI Neo vs Neo 2` },
+      `The Neo 2 is the newer drone and costs $160 more than the Neo (calculated). It earns that with sensing and speed.`,
+      { table: {
+        head: ['', 'DJI Neo', 'DJI Neo 2'],
+        rows: [
+          ['Price, aircraft only (AUD)', '[$249](/product/dji-neo-drone-only)', '[$409](/product/dji-neo-2-drone-only)'],
+          ['Weight', 'About 135 g', '151 g'],
+          ['Rated flight time', 'About 18 min', 'Up to 19 min'],
+          ['Video', '4K at 30 fps', '4K up to 60 fps'],
+          ['Gimbal', 'Single-axis (tilt)', '2-axis (tilt and roll)'],
+          ['Obstacle sensing', 'Positioning sensors only', 'Omnidirectional vision with forward LiDAR'],
+          ['Wind resistance', '8 m/s', '10.7 m/s'],
+          ['Spare battery (AUD)', '[$59](/product/dji-neo-intelligent-flight-battery)', '[$129](/product/dji-neo-2-intelligent-flight-battery)'],
+          ['Charging hub (AUD)', '[$49](/product/dji-neo-two-way-charging-hub)', '[$79](/product/dji-neo-2-two-way-charging-hub)']
+        ]
+      } },
+      `Choose the Neo if price and low running cost matter most and you will fly in open space. Choose the Neo 2 if you will fly near trees, people or walls, because it senses obstacles in every direction. Our [Neo 2 Fly More Combo guide](/blog/dji-neo-2-fly-more-combo-guide) and our [Neo 2 vs Flip vs Mini 4 Pro comparison](/blog/dji-neo-2-vs-dji-flip-vs-dji-mini-4-pro) cover the Neo 2 in full, and the [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Neo with the other drones under $600.`,
+      { h2: `Which DJI Neo package should you buy?` },
+      { ul: [
+        `**The lowest price:** the [DJI Neo drone only](/product/dji-neo-drone-only) at $249, flown from your palm or phone.`,
+        `**A controller and three batteries:** the [DJI Neo Fly More Combo](/product/dji-neo-fly-more-combo) at $459.`,
+        `**Goggles and motion flying:** the [DJI Neo Motion Fly More Combo](/product/dji-neo-motion-fly-more-combo) at $709.`,
+        `**Obstacle sensing and 4K at 60 frames a second:** the [DJI Neo 2](/product/dji-neo-2-drone-only) at $409.`
+      ] },
+      { img: { src: '/images/blog-dji-neo-guide-inline-3.webp', alt: `DJI Neo propellers and DJI Neo Fly More Combo`, caption: `A set of Neo propellers costs $8, so keep a spare set in the bag.` } },
+      { h2: `Before you fly a Neo` },
+      `The Neo is light, but the same CASA rules apply to every drone: fly in daylight, within visual line of sight and below 120 m, and keep away from people and busy places. DJI lists Level 4 wind as the limit, so avoid gusty days. Read [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules) and see our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Neo and FPV drone](/category/camera-drones/dji-neo-and-fpv), plus [drone batteries](/category/batteries/drone-batteries), [charging hubs](/category/batteries/charging-hubs), [propellers and guards](/category/batteries/propellers-and-guards) and [controllers and goggles](/category/batteries/controllers-and-goggles).`,
+      { h2: `Get a free quote on a DJI Neo` },
+      `Tell us which package you want, whether you need spare batteries or propellers and where you live, and we will send a written quote and confirm the contents, availability and delivery before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI Neo in Australia?`, a: `The DJI Neo drone only is $249. The Fly More Combo is $459 and the Motion Fly More Combo is $709. Shipping is free.` },
+        { q: `What is in the DJI Neo Fly More Combo?`, a: `DJI lists the aircraft, an RC-N3 controller, three intelligent batteries and a two-way charging hub. Check the product page for the contents we ship.` },
+        { q: `How long does the DJI Neo fly?`, a: `DJI rates it at about 18 minutes, or about 17 minutes with the propeller guards fitted. A spare battery is $59.` },
+        { q: `Can I fly a DJI Neo without a controller?`, a: `Yes. DJI lists palm takeoff, voice control and control from the DJI Fly app on your phone, with a range of up to 50 m on the app. A controller such as the RC-N3 extends the range to 10 km.` },
+        { q: `Is the DJI Neo or the Neo 2 better?`, a: `The Neo 2 adds obstacle sensing in every direction, 4K at 60 frames a second and a stronger wind rating, for $160 more. The Neo is the lower-cost choice for open-space flying.` }
+      ] }
+    ],
+    targetKeywords: ['dji neo fly more combo', 'dji neo', 'dji neo price australia', 'dji neo motion fly more combo', 'dji neo vs neo 2', 'dji neo australia']
   }
 ];

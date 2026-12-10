@@ -3,6 +3,65 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-63",
+    "slug": "buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2",
+    "intent": "transactional",
+    "title": "Buy a DJI Neo in Australia: $249 Drone Only, Fly More Combo, Motion Fly More Combo and Neo vs Neo 2",
+    "metaTitle": "DJI Neo Fly More Combo Australia: Price and Kit Guide",
+    "metaDescription": "DJI Neo price in Australia: $249, Fly More Combo $459, Motion Fly More Combo $709. See DJI's published specs, spare battery sums and Neo vs Neo 2.",
+    "subtitle": "What each DJI Neo package costs, what DJI says is in the box, how the spare batteries add up and how the Neo compares with the Neo 2.",
+    "date": "December 2026",
+    "dateISO": "2026-12-10",
+    "modifiedISO": "2026-12-10",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "DJI Neo"
+    ],
+    "excerpt": "The DJI Neo is $249 for the aircraft, $459 as the Fly More Combo and $709 as the Motion Fly More Combo. We set out DJI's published specifications, what each package includes, what spare batteries cost and how the Neo compares with the Neo 2.",
+    "image": "/images/blog-dji-neo-guide.webp",
+    "imageAlt": "DJI Neo, DJI Neo Fly More Combo and DJI Neo Motion Fly More Combo",
+    "relatedProducts": [
+      "dji-neo-drone-only",
+      "dji-neo-fly-more-combo",
+      "dji-neo-motion-fly-more-combo",
+      "dji-neo-intelligent-flight-battery"
+    ],
+    "targetKeywords": [
+      "dji neo fly more combo",
+      "dji neo",
+      "dji neo price australia",
+      "dji neo motion fly more combo",
+      "dji neo vs neo 2",
+      "dji neo australia"
+    ],
+    "wordCount": 1326,
+    "faq": [
+      {
+        "q": "How much is the DJI Neo in Australia?",
+        "a": "The DJI Neo drone only is $249. The Fly More Combo is $459 and the Motion Fly More Combo is $709. Shipping is free."
+      },
+      {
+        "q": "What is in the DJI Neo Fly More Combo?",
+        "a": "DJI lists the aircraft, an RC-N3 controller, three intelligent batteries and a two-way charging hub. Check the product page for the contents we ship."
+      },
+      {
+        "q": "How long does the DJI Neo fly?",
+        "a": "DJI rates it at about 18 minutes, or about 17 minutes with the propeller guards fitted. A spare battery is $59."
+      },
+      {
+        "q": "Can I fly a DJI Neo without a controller?",
+        "a": "Yes. DJI lists palm takeoff, voice control and control from the DJI Fly app on your phone, with a range of up to 50 m on the app. A controller such as the RC-N3 extends the range to 10 km."
+      },
+      {
+        "q": "Is the DJI Neo or the Neo 2 better?",
+        "a": "The Neo 2 adds obstacle sensing in every direction, 4K at 60 frames a second and a stronger wind rating, for $160 more. The Neo is the lower-cost choice for open-space flying."
+      }
+    ]
+  },
+  {
     "id": "post-62",
     "slug": "what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one",
     "intent": "informational",
@@ -37,7 +96,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "gimbal drone",
       "drone gimbal explained"
     ],
-    "wordCount": 1634,
+    "wordCount": 1645,
     "faq": [
       {
         "q": "What is a gimbal on a drone?",
@@ -96,7 +155,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1787,
+    "wordCount": 1803,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -2818,7 +2877,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo 2 digital transceiver",
       "dji neo 2 battery"
     ],
-    "wordCount": 1378,
+    "wordCount": 1392,
     "faq": [
       {
         "q": "Does the DJI Neo 2 come with a controller?",
@@ -3201,7 +3260,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "affordable drones",
       "beginner drone with camera"
     ],
-    "wordCount": 1512,
+    "wordCount": 1519,
     "faq": [
       {
         "q": "What is the best drone for a complete beginner in Australia?",
@@ -3262,7 +3321,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 4 pro",
       "dji flip vs neo"
     ],
-    "wordCount": 1361,
+    "wordCount": 1373,
     "faq": [
       {
         "q": "Is the DJI Flip better than the DJI Neo 2?",
