@@ -3,6 +3,8 @@
 import { BLOG_POSTS } from './content';
 
 const HOME = [
+  'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography',
+  'buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro',
   'buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2',
   'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one',
   'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip',
@@ -50,6 +52,8 @@ const HOME = [
 
 const BY_CATEGORY: Record<string, string[]> = {
   'camera-drones': [
+    'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography',
+    'buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro',
     'buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2',
     'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one',
     'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip',
@@ -134,7 +138,8 @@ const BY_CATEGORY: Record<string, string[]> = {
 };
 
 const BY_SUBCATEGORY: Record<string, string[]> = {
-  'DJI Mini & Air': ['what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip'],
+  'DJI Mini & Air': ['best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography', 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip'],
+  'DJI Inspire 3': ['buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro'],
   'DJI Lito': ['buy-dji-lito-x1-vs-lito-1-australia-price-fly-more-combos-rc-n3-rc-2-batteries'],
   'Delivery Drones': ['buy-dji-flycart-100-vs-flycart-30-australia-price-delivery-drone-payload-150-kg-limit'],
   'DJI Neo & FPV': ['buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2', 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip', 'buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3'],

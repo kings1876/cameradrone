@@ -424,7 +424,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI RC-N3: the phone-based controller' },
       'The [DJI RC-N3](/product/dji-rc-n3-remote-controller) is a compact controller that uses your smartphone as the screen. It is light and affordable, which makes it the default in many Fly More Combos, including the [Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3), [Air 3S](/product/dji-air-3s-dji-rc-n3) and [Flip](/product/dji-flip-dji-rc-n3). If you already own a phone you like flying with, this is the most cost-effective choice. Older owners will also see the RC-N1 and RC-N2 mentioned for earlier aircraft; check compatibility before you buy.',
       { h2: 'DJI RC 2: the built-in screen' },
-      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3).',
+      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). The RC Plus for the Inspire 3 is covered in our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro).',
       { h2: 'DJI RC and RC Pro: the Mavic 3 family' },
       'The original [DJI RC](/product/dji-rc-remote-controller) is a screen controller with long-range support, a good match for the Mavic 3 family. The [DJI RC Pro](/product/dji-rc-pro-remote-controller) is a high-bright professional controller that stays readable in strong sun and is designed for demanding shoots. See the [Mavic 3 Pro Fly More Combo with RC Pro](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro).',
       { h2: 'RC Plus and enterprise controllers' },
@@ -571,7 +571,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 100 MP, 48 MP medium tele, 50 MP tele', '6K up to 60 fps', '12 m/s', '$3,099 with RC 2']
         ]
       } },
-      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want. New to camera drones? Our [guide to what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains tilt, roll and pan.',
+      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want. New to camera drones? Our [guide to what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains tilt, roll and pan. For a full-frame production aircraft, see our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro).',
       { h2: 'DJI Air 3S: the all-round choice' },
       'For most agents and photographers, the [DJI Air 3S](/product/dji-air-3s-dji-rc-n3) is the best balance. Its 1-inch 50 MP wide camera and 48 MP medium tele camera give you a standard view and a compressed, flattering view of the property, and up to 45 minutes of flight covers a full shoot. It also shoots 4K up to 120 fps for smooth slow-motion. Choose a [Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-n3) for extra batteries.',
       { h2: 'Mini 4 Pro and Mini 5 Pro: small and capable' },
@@ -773,7 +773,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: 'Published specifications for the beginner picks' },
-      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). Shopping on a tight budget? See our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) for DJI drones from $249. The palm-sized [DJI Neo](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2) starts at $249.',
+      'These figures come from the DJI specification pages and our current prices. DJI measures flight time in a wind tunnel, so real flights are shorter. For a low-cost first kit, see the [DJI Mini 3 Fly More Combo price in Australia](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). Shopping on a tight budget? See our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) for DJI drones from $249. The palm-sized [DJI Neo](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2) starts at $249. For a ranked list by budget and use, see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).',
       { table: {
         head: ['Drone', 'Weight', 'Flight time', 'Maximum wind', 'Obstacle sensing', 'Price (AUD)'],
         rows: [
@@ -875,7 +875,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI Neo 2: for selfies, follow-me shots and fun' },
       'The [DJI Neo 2](/product/dji-neo-2-drone-only) is the smallest and lowest-cost of the three. At about 151 g it fits in a jacket pocket, it shoots 4K up to 60 fps and it senses obstacles in every direction. It is the easiest of the three to fly and the best choice for social video, family shots and events. The trade-off is shorter flight time and a smaller camera than the other two. Choose a [Fly More Combo](/product/dji-neo-2-fly-more-combo-dji-rc-n3) for a controller and extra batteries, or the [Motion Fly More Combo](/product/dji-neo-2-motion-fly-more-combo) for hands-free control.',
       { h2: 'DJI Flip: the foldable travel drone' },
-      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). For the original and cheaper Neo, see our [DJI Neo price guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).',
+      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). For the original and cheaper Neo, see our [DJI Neo price guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). See where all three rank in our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).',
       { h2: 'DJI Mini 4 Pro: the most capable of the three' },
       'The [DJI Mini 4 Pro](/product/dji-mini-4-pro) is the one for people who care about image quality and range. It records 4K up to 100 fps with 10-bit D-Log M and HLG for grading, flies for up to 34 minutes, handles winds up to 10.7 m/s and transmits video with DJI O4. It stays under 249 g, so it remains easy to carry. See all [DJI Mini and Air drones](/category/camera-drones/dji-mini-and-air).',
       { h2: 'Published specifications side by side' },
@@ -1161,7 +1161,7 @@ export const BLOG_POSTS: BlogPost[] = [
         { q: 'Is it cheaper to buy FPV goggles in a combo?', a: 'On our prices, yes. The Goggles 3 cost $869 on their own against $359 for the Goggles N3, but the single-battery Avata 2 Fly More Combo with the Goggles 3 is only $220 above the single-battery Fly Smart Combo with the Goggles N3.' }
       ] }
     ],
-    targetKeywords: ['dji avata 360', 'dji goggles 3', 'fpv drone kit']
+    targetKeywords: ['dji avata 360', 'fpv drone kit']
   },
   {
     id: 'post-8',
@@ -1447,7 +1447,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '12 m/s', '6,654 mAh', '51 min', '$3,099 with RC 2']
         ]
       } },
-      'All five list -10 to 40°C as the operating range, and 12 m/s is about 43 km/h. DJI lists the Mini 5 Pro takeoff weight as 249.9 g with a tolerance of 4 g, and the Mini 4 Pro as under 249 g, so check the weight rules for where you fly. The Plus batteries add flight time and weight: see our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) for the sums. For a step up from the Mini range, see the [DJI Air 3S price in Australia](/blog/buy-dji-air-3s-australia-combos-vs-air-3) and the [DJI Mini 3 Fly More Combo price](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). On a smaller budget, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip).',
+      'All five list -10 to 40°C as the operating range, and 12 m/s is about 43 km/h. DJI lists the Mini 5 Pro takeoff weight as 249.9 g with a tolerance of 4 g, and the Mini 4 Pro as under 249 g, so check the weight rules for where you fly. The Plus batteries add flight time and weight: see our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) for the sums. For a step up from the Mini range, see the [DJI Air 3S price in Australia](/blog/buy-dji-air-3s-australia-combos-vs-air-3) and the [DJI Mini 3 Fly More Combo price](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). On a smaller budget, see our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip). To compare eight DJI camera drones by use, see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).',
       { h2: 'What each step up buys' },
       { table: {
         head: ['Step', 'What changes', 'Listed price difference'],
@@ -1775,7 +1775,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a screen built in.`
       ] },
       { h2: `Four ways to buy the DJI Mini 5 Pro` },
-      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare.`,
+      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -1869,7 +1869,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Mavic 4 Pro: the flagship` },
-      `The [DJI Mavic 4 Pro with the DJI RC 2](/product/dji-mavic-4-pro-dji-rc-2) is DJI's flagship triple-camera drone, priced at $3,099. It is built around a 100 MP Hasselblad main camera with a 4/3 sensor, plus a 48 MP 70 mm medium tele and a 50 MP 168 mm tele, and it mounts them on a 360-degree rotating Infinity Gimbal. Omnidirectional obstacle sensing is joined by front-facing LiDAR for low-light work, flight time reaches 51 minutes and the transmission range is up to 30 km. It is often searched for as the DJI Mavic Pro 4. Choose it if you are a professional creator, filmmaker or real estate and tourism shooter who needs cinema-grade imaging from a folding drone and wants the longest flight time in the range. A lighter option is the [DJI Air 3S](/blog/buy-dji-air-3s-australia-combos-vs-air-3).`,
+      `The [DJI Mavic 4 Pro with the DJI RC 2](/product/dji-mavic-4-pro-dji-rc-2) is DJI's flagship triple-camera drone, priced at $3,099. It is built around a 100 MP Hasselblad main camera with a 4/3 sensor, plus a 48 MP 70 mm medium tele and a 50 MP 168 mm tele, and it mounts them on a 360-degree rotating Infinity Gimbal. Omnidirectional obstacle sensing is joined by front-facing LiDAR for low-light work, flight time reaches 51 minutes and the transmission range is up to 30 km. It is often searched for as the DJI Mavic Pro 4. Choose it if you are a professional creator, filmmaker or real estate and tourism shooter who needs cinema-grade imaging from a folding drone and wants the longest flight time in the range. A lighter option is the [DJI Air 3S](/blog/buy-dji-air-3s-australia-combos-vs-air-3). For a full-frame cinema aircraft, see our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro).`,
       { h2: `DJI Mavic 3 Pro: the proven triple-camera workhorse` },
       `The [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789 is the aircraft to buy if the Mavic 4 Pro is more than you need or more than you want to spend. It carries a Hasselblad 4/3 main camera with 20 MP, a 48 MP medium tele at 70 mm equivalent and a 12 MP tele at 166 mm equivalent, so you get three focal lengths without changing payloads. It records 5.1K video up to 50 fps and 4K up to 120 fps, flies for up to 43 minutes, weighs 958 g and has omnidirectional obstacle sensing. For film-makers, property photographers and commercial shooters it remains a very capable tool, and it costs $310 less than the Mavic 4 Pro. For the Mavic 3 Pro on its own, see our [DJI Mavic 3 Pro price guide](/blog/buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro).`,
       { h2: `DJI Mavic 3 Enterprise: the mapping and inspection model` },
@@ -2043,7 +2043,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Sensing:** omnidirectional obstacle sensing with forward LiDAR.`
       ] },
       { h2: `Three ways to buy the DJI Air 3S` },
-      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
+      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). To see where it ranks against the other DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -6365,7 +6365,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `If you are looking for a cheap drone with a camera in Australia, the lowest price we list on a genuine DJI is the [DJI Neo at $249](/product/dji-neo-drone-only). Five more DJI camera drones sit under $600: the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only), the [DJI Mini 4K at $449](/product/dji-mini-4k), the [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1), the [DJI Lito 1 at $539](/product/dji-lito-1) and the [DJI Flip at $559](/product/dji-flip-dji-rc-n3). All prices are in Australian dollars with free express shipping to any Australian address.`,
       `The cheapest drone is not always the cheapest to own. A low sticker price can mean a short flight time, a single battery and no obstacle sensing, and a spare battery that costs far more per minute of flying than the one for a slightly dearer model. This guide sets out DJI's published figures for each aircraft, works out the cost of a spare battery per rated minute and tells you which model suits which buyer. For the wider choice of first drones, see our [best drones for beginners in Australia](/blog/best-drones-for-beginners-australia).`,
       { h2: `Cheap DJI camera drones under $600: the price ladder` },
-      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). For every Neo package and what it includes, see our [DJI Neo Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2).`,
+      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). For every Neo package and what it includes, see our [DJI Neo Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the best camera drone at every budget, see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).`,
       { table: {
         head: ['Drone', 'Lowest package (AUD)', 'Step up (AUD)'],
         rows: [
@@ -6643,5 +6643,185 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['dji neo fly more combo', 'dji neo', 'dji neo price australia', 'dji neo motion fly more combo', 'dji neo vs neo 2', 'dji neo australia']
+  },
+  {
+    id: 'post-64',
+    slug: 'buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro',
+    intent: 'transactional',
+    title: `Buy a DJI Inspire 3 in Australia: Price, RC Plus, Propeller Guard and Inspire 3 vs Mavic 4 Pro`,
+    metaTitle: `DJI Inspire 3 Price Australia: RC Plus and Kit Guide`,
+    metaDescription: `DJI Inspire 3 price in Australia: $20,469, with the RC Plus at $2,170. See DJI's full-frame 8K specs, accessory costs and Inspire 3 vs Mavic 4 Pro.`,
+    subtitle: `What the Inspire 3 costs, what DJI publishes for its full-frame 8K camera, which accessories add to the bill and how it compares with the Mavic 4 Pro.`,
+    date: 'December 2026',
+    dateISO: '2026-12-13',
+    modifiedISO: '2026-12-13',
+    readTime: '10 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'Cinema Drones'],
+    excerpt: `The DJI Inspire 3 is $20,469 with a full-frame 8K camera, RTK positioning and dual-operator control. We set out DJI's published specifications, the accessories we list, what the total can reach and how it compares with the Mavic 4 Pro.`,
+    image: '/images/blog-dji-inspire-3-guide.webp',
+    imageAlt: `DJI Inspire 3 cinema drone shown from three angles`,
+    relatedProducts: ['dji-inspire-3', 'dji-rc-plus-inspire-3', 'dji-inspire-3-propeller-guard', 'dji-inspire-3-foldable-quick-release-propellers-pair'],
+    content: [
+      `The DJI Inspire 3 is DJI's cinema drone for film, television and high-end commercial production. We list the [DJI Inspire 3 at $20,469](/product/dji-inspire-3) in Australian dollars, with the matching [DJI RC Plus controller at $2,170](/product/dji-rc-plus-inspire-3), a [propeller guard at $459](/product/dji-inspire-3-propeller-guard) and a pair of [foldable quick-release propellers at $99](/product/dji-inspire-3-foldable-quick-release-propellers-pair). Shipping is free to any Australian address.`,
+      `This is a quote-led purchase, because the right package depends on the lenses, batteries and crew you need. This guide sets out the figures DJI publishes for the Inspire 3, what the accessories we list add up to, and how it compares with the much cheaper [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2). Where we add a sum, it is labelled calculated.`,
+      { h2: `DJI Inspire 3 at a glance` },
+      `These are the figures DJI publishes on its [Inspire 3 specification page](https://www.dji.com/global/inspire-3/specs).`,
+      { table: {
+        head: ['Specification', 'DJI figure'],
+        rows: [
+          ['Aircraft weight', 'About 3,995 g with the gimbal camera, two batteries, lens, PROSSD and propellers'],
+          ['Maximum takeoff weight', 'About 4,310 g'],
+          ['Flight time', 'About 28 min with the landing gear lowered, about 26 min with it raised; about 25 min hovering'],
+          ['Camera sensor', '35 mm full-frame CMOS'],
+          ['Maximum resolution', 'Photo 8192 x 5456; video 8192 x 4320'],
+          ['Lenses listed by DJI', 'DL 18 mm, 24 mm, 35 mm and 50 mm f/2.8 and DL 75 mm f/1.8'],
+          ['Recording formats', 'MOV and CinemaDNG for video; JPG and DNG for photos; DJI PROSSD 1 TB memory card'],
+          ['Top speed and wind', '94 km/h maximum horizontal speed; wind resistance 12 m/s on takeoff and landing and 14 m/s in flight'],
+          ['Positioning', 'GPS, Galileo and BeiDou, with RTK accuracy of 1 cm + 1 PPM horizontal and 1.5 cm + 1 PPM vertical'],
+          ['Obstacle sensing', 'Forward and backward 1.5 to 48 m, sideways 1.5 to 42 m, upward 0.2 to 13 m, downward 0.3 to 18 m'],
+          ['Video link', 'DJI O3 Pro; DJI lists up to about 15 km for the FPV camera (FCC) and about 8 km under CE, SRRC and MIC limits'],
+          ['Battery', 'TB51, 4,280 mAh, 98.8 Wh, about 470 g']
+        ]
+      } },
+      `Three of these figures explain the price. The sensor is full-frame, the camera records up to 8K and the aircraft carries two batteries and a 1 TB card as part of its listed weight. It is built for a production crew, not for a hobbyist.`,
+      { img: { src: '/images/blog-dji-inspire-3-guide-inline-1.webp', alt: `DJI RC Plus controller for the DJI Inspire 3`, caption: `The DJI RC Plus is the controller matched to the Inspire 3.` } },
+      { h2: `Dual operators and the camera gimbal` },
+      `The Inspire 3 is flown by two people in a standard crew: a pilot and a camera operator. The gimbal gives the operator a controllable tilt of minus 90 to plus 30 degrees with the landing gear lowered, extendable to minus 115 to plus 100 degrees after the tilt limit is extended, and a pan of plus or minus 300 degrees. DJI lists angular vibration of plus or minus 0.002 degrees while hovering and plus or minus 0.004 degrees in flight. With the landing gear raised, the controllable tilt range extends to minus 140 to plus 75 degrees after extension.`,
+      `The DJI RC Plus controller is the one DJI pairs with the aircraft, and we list it separately at $2,170. DJI lists about 3.3 hours of operating time on the built-in battery of the remote controller. If you need spare batteries and a charging hub for a full shoot day, ask us for a quote, because those items are not listed in our catalogue.`,
+      { h2: `What the Inspire 3 setup costs` },
+      `The aircraft is $20,469. The items we list for it are below. Ask us whether your quoted package already includes the controller before you add it.`,
+      { table: {
+        head: ['Item', 'Price (AUD)'],
+        rows: [
+          ['[DJI Inspire 3](/product/dji-inspire-3)', '$20,469'],
+          ['[DJI RC Plus (Inspire 3)](/product/dji-rc-plus-inspire-3)', '$2,170'],
+          ['[Inspire 3 Propeller Guard](/product/dji-inspire-3-propeller-guard)', '$459'],
+          ['[Foldable Quick-Release Propellers (Pair)](/product/dji-inspire-3-foldable-quick-release-propellers-pair)', '$99'],
+          ['Aircraft plus RC Plus (calculated)', '$22,639'],
+          ['Aircraft, RC Plus, propeller guard and one spare propeller pair (calculated)', '$23,197']
+        ]
+      } },
+      `If the controller is a separate purchase, the aircraft and RC Plus come to $22,639 (calculated). Adding the propeller guard and a spare pair of propellers makes $23,197 (calculated). Spare TB51 batteries, a charging hub, lenses and cases are not in our catalogue, so ask for a written quote on the complete kit you need.`,
+      { img: { src: '/images/blog-dji-inspire-3-guide-inline-2.webp', alt: `DJI Inspire 3 propeller guard and foldable quick-release propellers`, caption: `The propeller guard is $459 and a pair of quick-release propellers is $99.` } },
+      { h2: `Charging and batteries` },
+      `DJI lists the TB51 battery at 4,280 mAh and 98.8 Wh, weighing about 470 g. The battery charging hub weighs about 1,680 g and has a total rated output of 476 W. In fast mode DJI lists about 35 minutes to 90%, in standard mode about 55 minutes to 100% and in silent mode about 80 minutes to 100%. DJI notes that the aircraft cannot charge its batteries on board, so the hub is part of a working kit.`,
+      { h2: `DJI Inspire 3 vs Mavic 4 Pro` },
+      `Many buyers ask whether they need the Inspire 3 or whether the far cheaper Mavic 4 Pro is enough. The two serve different jobs.`,
+      { table: {
+        head: ['', 'DJI Inspire 3', 'DJI Mavic 4 Pro'],
+        rows: [
+          ['Price (AUD)', '[$20,469](/product/dji-inspire-3)', '[From $3,099](/product/dji-mavic-4-pro-dji-rc-2)'],
+          ['Main camera', '35 mm full-frame, up to 8K', '100 MP 4/3 CMOS Hasselblad'],
+          ['Interchangeable lenses', 'Yes, five DL lenses listed by DJI', 'No, three built-in cameras'],
+          ['Flight time', 'About 28 min', 'Up to 51 min'],
+          ['Operators', 'Two (pilot and camera operator)', 'One'],
+          ['Best for', 'Film, television and commercial production', 'Cinema, real estate and tourism']
+        ]
+      } },
+      `The Inspire 3 costs $17,370 more than the Mavic 4 Pro's starting price (calculated). That buys a full-frame sensor, interchangeable lenses, RTK positioning and a two-person crew workflow, but it gives up 23 minutes of rated flight time against the Mavic 4 Pro's 51 minutes (calculated). Most real estate, tourism and small-production work is served well by the Mavic 4 Pro. Our [Mavic 4 Pro vs Mavic 3 Pro guide](/blog/buy-dji-mavic-australia-mavic-4-pro-vs-mavic-3-pro) and [Mavic 3 Pro price guide](/blog/buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro) cover the cheaper cinema drones.`,
+      { img: { src: '/images/blog-dji-inspire-3-guide-inline-3.webp', alt: `DJI Mavic 4 Pro and DJI Inspire 3 cinema drones`, caption: `The Mavic 4 Pro is the cheaper cinema drone; the Inspire 3 is the crew aircraft.` } },
+      { h2: `Which cinema drone should you buy?` },
+      { ul: [
+        `**A full-frame 8K production aircraft:** the [DJI Inspire 3](/product/dji-inspire-3) at $20,469.`,
+        `**The matched controller:** the [DJI RC Plus (Inspire 3)](/product/dji-rc-plus-inspire-3) at $2,170.`,
+        `**Propeller protection:** the [Inspire 3 Propeller Guard](/product/dji-inspire-3-propeller-guard) at $459.`,
+        `**One-person cinema work:** the [DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2) from $3,099.`,
+        `**A smaller professional camera drone:** the [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789.`
+      ] },
+      { h2: `Before you fly an Inspire 3` },
+      `At about 4 kg, the Inspire 3 is well above 250 g, so check [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules) and the registration requirements before you fly. Commercial filming has extra requirements, including the operator accreditation and certificates CASA lists for your type of work. Our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq) summarise the main points.`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Inspire 3 product](/category/camera-drones/dji-inspire-3), plus [enterprise accessories](/category/enterprise-drones/enterprise-accessories), [filters and lenses](/category/batteries/filters-and-lenses) and [bags and covers](/category/batteries/bags-and-covers).`,
+      { h2: `Get a free quote on a DJI Inspire 3` },
+      `Tell us which lenses, batteries, charging hub and cases you need, whether you want the RC Plus, your crew size and where you live, and we will send a written quote and confirm the contents, availability and delivery before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI Inspire 3 in Australia?`, a: `The DJI Inspire 3 is $20,469. The RC Plus controller is $2,170, the propeller guard is $459 and a pair of quick-release propellers is $99. Shipping is free.` },
+        { q: `What camera does the DJI Inspire 3 have?`, a: `DJI lists a 35 mm full-frame CMOS sensor with photo up to 8192 x 5456 and video up to 8192 x 4320. It supports DL 18 mm, 24 mm, 35 mm, 50 mm and 75 mm lenses.` },
+        { q: `How long does the Inspire 3 fly?`, a: `DJI rates it at about 28 minutes with the landing gear lowered and about 26 minutes with it raised, and about 25 minutes hovering.` },
+        { q: `Is the Inspire 3 better than the Mavic 4 Pro?`, a: `It has a full-frame sensor, interchangeable lenses and a two-operator workflow, and costs $17,370 more (calculated). The Mavic 4 Pro flies up to 51 minutes against 28 and suits one-person cinema work.` },
+        { q: `Do I need a licence to fly an Inspire 3?`, a: `At about 4 kg it is above 250 g, so check the CASA rules for your flying and whether you need to register it. Commercial filming has extra requirements.` }
+      ] }
+    ],
+    targetKeywords: ['dji inspire 3', 'dji inspire 3 price', 'dji inspire 3 australia', 'inspire 3 drone', 'dji inspire 3 vs mavic 4 pro', 'dji cinema drone']
+  },
+  {
+    id: 'post-65',
+    slug: 'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography',
+    intent: 'commercial',
+    title: `Best Camera Drone in Australia (2026): DJI Picks by Budget, Video, Travel and Photography`,
+    metaTitle: `Best Camera Drone Australia 2026: DJI Picks by Budget`,
+    metaDescription: `Best camera drone in Australia? Eight DJI drones compared by price, sensor and flight time, with picks for video, travel and photography. Free shipping.`,
+    subtitle: `Eight DJI camera drones from $409 to $3,099 compared on sensor, rated flight time and price, with a pick for each kind of filming.`,
+    date: 'December 2026',
+    dateISO: '2026-12-13',
+    modifiedISO: '2026-12-13',
+    readTime: '10 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'Best Drones'],
+    excerpt: `The best camera drone depends on what you film and how much you spend. We compare eight DJI drones on sensor size, rated flight time and Australian price, and pick one for budget, travel, video and photography.`,
+    image: '/images/blog-best-camera-drone-guide.webp',
+    imageAlt: `DJI Mini 5 Pro, DJI Air 3S and DJI Mavic 4 Pro, three of the best camera drones`,
+    relatedProducts: ['dji-mini-5-pro-dji-rc-n3', 'dji-air-3s-dji-rc-n3', 'dji-mavic-4-pro-dji-rc-2', 'dji-mini-3-dji-rc-n1'],
+    content: [
+      `The best camera drone for you is the one that matches what you film and what you will carry. A small drone that fits in a jacket pocket will be flown far more often than a large one left at home, while a larger sensor and a longer flight time matter more if you film for work. We list eight DJI camera drones from $409 to $3,099, and this guide compares them on sensor size, rated flight time and price so you can choose with the numbers in front of you.`,
+      `Every figure below comes from DJI's published specifications as set out in our individual guides, prices are in Australian dollars with free express shipping, and the sums we add are labelled calculated.`,
+      { h2: `Best camera drones in Australia at a glance` },
+      { table: {
+        head: ['Drone', 'Sensor', 'Rated flight time', 'Weight class', 'Price (AUD)'],
+        rows: [
+          ['[DJI Neo 2](/product/dji-neo-2-drone-only)', '1/2-inch CMOS', 'Up to 19 min', '151 g', '$409 drone only'],
+          ['[DJI Mini 3](/product/dji-mini-3-dji-rc-n1)', '1/1.3-inch CMOS, 48 MP', 'Up to 38 min', '248 g', '$509 with RC-N1'],
+          ['[DJI Flip](/product/dji-flip-dji-rc-n3)', '1/1.3-inch CMOS, 48 MP', 'Up to 31 min', 'Under 249 g', '$559 with RC-N3'],
+          ['[DJI Mini 4 Pro](/product/dji-mini-4-pro)', '1/1.3-inch CMOS, 48 MP', 'Up to 34 min', 'Under 249 g', '$949'],
+          ['[DJI Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3)', '1-inch CMOS, 50 MP', 'Up to 36 min', 'Under 250 g', '$1,119 with RC-N3'],
+          ['[DJI Air 3S](/product/dji-air-3s-dji-rc-n3)', '1-inch CMOS, 50 MP, plus 70 mm tele', 'Up to 45 min', 'About 724 g', '$1,699 with RC-N3'],
+          ['[DJI Mavic 3 Pro](/product/dji-mavic-3-pro)', '4/3 CMOS Hasselblad, 20 MP, plus two tele cameras', 'Up to 43 min', '958 g', '$2,789'],
+          ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 CMOS Hasselblad, 100 MP, plus two tele cameras', 'Up to 51 min', 'See our guide', 'From $3,099']
+        ]
+      } },
+      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes.`,
+      { h2: `Best camera drone for a small budget: DJI Neo 2 and DJI Mini 3` },
+      `If you want a camera drone for as little as possible, the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only) is the lowest-priced pick here. It weighs 151 g, shoots 4K at up to 60 frames a second and senses obstacles in every direction. The [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1) costs $100 more (calculated) and doubles the flight time to up to 38 minutes with a bigger 1/1.3-inch sensor, though it senses obstacles only downward. Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares every DJI drone under $600.`,
+      { img: { src: '/images/blog-best-camera-drone-guide-inline-1.webp', alt: `DJI Neo 2 and DJI Flip, two of the best budget camera drones`, caption: `The Neo 2 and the Flip are the lowest-priced camera drones on this list.` } },
+      { h2: `Best camera drone for social video: DJI Flip` },
+      `The [DJI Flip at $559 with the RC-N3](/product/dji-flip-dji-rc-n3) pairs a 1/1.3-inch sensor with 4K at up to 60 frames a second and up to 31 minutes in the air. It has a three-axis gimbal, which keeps footage level, and it is under 249 g. See our [Flip buying guide](/blog/buy-dji-flip-australia-combos-prices-vs-neo-2-mini-4-pro) for the packages and our [explanation of drone gimbals](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one).`,
+      { h2: `Best camera drone for travel: DJI Mini 4 Pro and DJI Mini 5 Pro` },
+      `For travel, weight and size matter most, and the Mini 4 Pro and the Mini 5 Pro both fit under 250 g. The [Mini 4 Pro at $949](/product/dji-mini-4-pro) has a 1/1.3-inch, 48 MP sensor, omnidirectional sensing and up to 34 minutes of flight. The [Mini 5 Pro at $1,119 with the RC-N3](/product/dji-mini-5-pro-dji-rc-n3) steps up to a 1-inch, 50 MP sensor and up to 36 minutes of flight.`,
+      `The Fly More Combos show how close they are. The Mini 5 Pro Fly More Combo with the RC-N3 is $1,419, and the Mini 4 Pro Fly More Combo is $1,449, so the newer drone with the bigger sensor costs $30 less in combo form (calculated). Read our [Mini 5 Pro guide](/blog/buy-dji-mini-5-pro-australia-combos-prices) and [Mini 4 Pro guide](/blog/buy-dji-mini-4-pro-australia-combos-batteries-accessories) for the packages.`,
+      { img: { src: '/images/blog-best-camera-drone-guide-inline-2.webp', alt: `DJI Mini 3 and DJI Mini 4 Pro Fly More Combo`, caption: `The Mini 3 and the Mini 4 Pro are the classic travel drones.` } },
+      { h2: `Best all-round camera drone: DJI Air 3S` },
+      `The [DJI Air 3S at $1,699 with the RC-N3](/product/dji-air-3s-dji-rc-n3) is the best all-round pick. It carries a 1-inch, 50 MP wide camera and a second 70 mm equivalent tele camera, records 4K at up to 120 frames a second, and flies up to 45 minutes. It costs $580 more than the Mini 5 Pro (calculated), and for that you get the second camera and 9 more minutes of rated flight (calculated), at about 724 g instead of under 250 g. Our [Air 3S guide](/blog/buy-dji-air-3s-australia-combos-vs-air-3) compares it with the Air 3.`,
+      { h2: `Best camera drone for professional video and photography: DJI Mavic 3 Pro and Mavic 4 Pro` },
+      `For paid work, the four-thirds Hasselblad sensor on the Mavics is the step up. The [Mavic 3 Pro at $2,789](/product/dji-mavic-3-pro) has a 20 MP main camera plus medium and long tele cameras and up to 43 minutes of flight. The [Mavic 4 Pro from $3,099](/product/dji-mavic-4-pro-dji-rc-2) has a 100 MP main camera and up to 51 minutes of flight, and costs $310 more (calculated). If you film property, see our [guide to the best drones for real estate and aerial photography](/blog/best-drones-for-real-estate-and-aerial-photography). For the full Mavic comparison, read our [Mavic 4 Pro vs Mavic 3 Pro guide](/blog/buy-dji-mavic-australia-mavic-4-pro-vs-mavic-3-pro), and for a full-frame cinema aircraft see our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro).`,
+      { img: { src: '/images/blog-best-camera-drone-guide-inline-3.webp', alt: `DJI Mavic 3 Pro and DJI Mini 5 Pro Fly More Combo Plus`, caption: `The Mavic 3 Pro is the step up in sensor size; the Mini 5 Pro is the small drone with a 1-inch sensor.` } },
+      { h2: `Which camera drone should you choose?` },
+      { ul: [
+        `**The lowest price:** the [DJI Neo 2](/product/dji-neo-2-drone-only) at $409.`,
+        `**Long flights for the money:** the [DJI Mini 3](/product/dji-mini-3-dji-rc-n1) at $509.`,
+        `**Social video:** the [DJI Flip](/product/dji-flip-dji-rc-n3) at $559.`,
+        `**Travel with a 1-inch sensor:** the [DJI Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3) at $1,119.`,
+        `**One drone for everything:** the [DJI Air 3S](/product/dji-air-3s-dji-rc-n3) at $1,699.`,
+        `**Professional video and stills:** the [DJI Mavic 3 Pro](/product/dji-mavic-3-pro) at $2,789 or the [DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2) from $3,099.`
+      ] },
+      { h2: `What to check before you buy a camera drone` },
+      `Check the weight class, because weight affects which CASA registration rules apply, and all of these drones must follow CASA's standard conditions: fly in daylight, within visual line of sight and below 120 m. Check what the package includes, because a Fly More Combo adds batteries and a charging hub. Check the controller, because a screen controller costs more than a phone-based one. Read [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Mini and Air drone](/category/camera-drones/dji-mini-and-air), the [Mavic 4](/category/camera-drones/dji-mavic-4) and [Mavic 3](/category/camera-drones/dji-mavic-3) ranges, plus [drone batteries](/category/batteries/drone-batteries), [filters and lenses](/category/batteries/filters-and-lenses) and [bags and covers](/category/batteries/bags-and-covers).`,
+      { h2: `Get a free quote on a camera drone` },
+      `Tell us what you film, your budget and where you live, and we will recommend a drone, confirm the contents of each package and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `What is the best camera drone in Australia?`, a: `It depends on your use. The DJI Air 3S at $1,699 is the best all-rounder, the Mini 5 Pro at $1,119 suits travel, and the Mavic 4 Pro from $3,099 suits professional work.` },
+        { q: `What is the best drone for video?`, a: `For most video work, the Air 3S records 4K at up to 120 frames a second with a 1-inch sensor and a tele camera. The Mavic 3 Pro and Mavic 4 Pro have larger four-thirds sensors.` },
+        { q: `What is the best cheap camera drone?`, a: `The DJI Neo 2 at $409 is the lowest-priced pick here. The Mini 3 at $509 flies up to 38 minutes and the Flip at $559 shoots 4K at 60 frames a second.` },
+        { q: `What is the best drone for travel?`, a: `The Mini 4 Pro and Mini 5 Pro both weigh under 250 g. The Mini 5 Pro has a 1-inch sensor and up to 36 minutes of flight, at $1,119 with the RC-N3.` },
+        { q: `Which drone has the longest flight time?`, a: `DJI rates the Mavic 4 Pro at up to 51 minutes, the Air 3S at up to 45 minutes and the Mavic 3 Pro at up to 43 minutes.` }
+      ] }
+    ],
+    targetKeywords: ['best camera drone', 'best camera drone australia', 'best drone for video', 'best drone for travel', 'best dji drone', 'best drone for photography australia']
   }
 ];
