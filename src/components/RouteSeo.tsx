@@ -21,7 +21,8 @@ export interface Meta {
 }
 
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).trimEnd() + '…');
-const fit = (...c: string[]) => c.find(s => s.length <= 62) ?? c[c.length - 1];
+/** First candidate that fits a 60-character title; the last candidate is clipped if none does. */
+const fit = (...c: string[]) => c.find(s => s.length <= 60) ?? clip(c[c.length - 1], 60);
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export const abs = (p: string) => (p.startsWith('http') ? p : SITE_URL + p);
 
@@ -114,8 +115,8 @@ export function metaFor(pathname: string, search: string): Meta {
       }
       return {
         title: sub
-          ? fit(`${label}: ${items.length} Products for Sale | ${SITE_NAME}`, `${label}: Shop ${items.length} Products`, label)
-          : fit(`${label} for Sale in Australia | ${SITE_NAME}`, `Buy ${label} in Australia | ${SITE_NAME}`, `Buy ${label} Online | ${SITE_NAME}`, `${label} | ${SITE_NAME}`),
+          ? fit(`${label}: ${items.length} Products for Sale | ${SITE_NAME}`, `${label}: ${items.length} Products for Sale`, `${label}: Shop ${items.length} Products`, label)
+          : fit(`${label} for Sale in Australia | ${SITE_NAME}`, `Buy ${label} in Australia | ${SITE_NAME}`, `Buy ${label} Online | ${SITE_NAME}`, `${label} | ${SITE_NAME}`, `${label} for Sale in Australia`, label),
         description: catDesc,
         noindex: false,
         canonical: canonicalPath,
@@ -161,7 +162,7 @@ export function metaFor(pathname: string, search: string): Meta {
     const url = abs(`/product/${p.slug}`);
     const kw = PRODUCT_KEYWORDS[p.slug];
     return {
-      title: fit(`${p.name} for Sale in Australia | ${SITE_NAME}`, `${p.name} for Sale Australia | ${SITE_NAME}`, `${p.name} | ${SITE_NAME}`, `Buy ${p.name}`),
+      title: fit(`${p.name} for Sale in Australia | ${SITE_NAME}`, `${p.name} for Sale Australia | ${SITE_NAME}`, `${p.name} | ${SITE_NAME}`, `${p.name} for Sale Australia`, `Buy ${p.name}`, p.name),
       description: productDescription(p),
       image,
       type: 'product',
