@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-66",
+    "slug": "buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s",
+    "intent": "transactional",
+    "title": "Buy a DJI Air 3 in Australia: Price, Fly More Combo, RC 2 and Air 3 vs Air 3S",
+    "metaTitle": "DJI Air 3 Price Australia: Fly More Combo and Kit Guide",
+    "metaDescription": "DJI Air 3 price in Australia: $1,699, Fly More Combo $2,049, with RC 2 $2,349. See DJI's published specs, battery sums and the Air 3 vs Air 3S.",
+    "subtitle": "What each DJI Air 3 package costs, what DJI publishes for the dual-camera drone, how the spare batteries add up and how it compares with the Air 3S.",
+    "date": "December 2026",
+    "dateISO": "2026-12-15",
+    "modifiedISO": "2026-12-15",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "DJI Air"
+    ],
+    "excerpt": "The DJI Air 3 is $1,699, with the Fly More Combo at $2,049 and the RC 2 version at $2,349. We set out DJI's published specifications, the cost of spares, what the combo saves and how the Air 3 compares with the Air 3S.",
+    "image": "/images/blog-dji-air-3-guide.webp",
+    "imageAlt": "DJI Air 3, DJI Air 3 Fly More Combo and DJI Air 3 Fly More Combo with RC 2",
+    "relatedProducts": [
+      "dji-air-3",
+      "dji-air-3-fly-more-combo",
+      "dji-air-3-fly-more-combo-rc-2",
+      "dji-air-3-battery"
+    ],
+    "targetKeywords": [
+      "dji air 3",
+      "dji air 3 fly more combo",
+      "dji air 3 price australia",
+      "dji air 3 price",
+      "dji air 3 vs air 3s",
+      "dji air 3 australia"
+    ],
+    "wordCount": 1311,
+    "faq": [
+      {
+        "q": "How much is the DJI Air 3 in Australia?",
+        "a": "The DJI Air 3 is $1,699. The Fly More Combo is $2,049 and the Fly More Combo with the RC 2 screen controller is $2,349. Shipping is free."
+      },
+      {
+        "q": "How long does the DJI Air 3 fly?",
+        "a": "DJI rates it at up to 46 minutes of flight and 42 minutes of hovering in test conditions. A spare battery is $219."
+      },
+      {
+        "q": "What cameras does the DJI Air 3 have?",
+        "a": "A 1/1.3-inch, 48 MP wide camera and a 1/1.3-inch, 48 MP medium tele camera at 70 mm equivalent. Both shoot 4K and 10-bit D-Log M and HLG."
+      },
+      {
+        "q": "Is the DJI Air 3S better than the Air 3?",
+        "a": "The Air 3S has a 1-inch wide camera, 4K at up to 120 frames a second and forward LiDAR, for the same $1,699 starting price. The Air 3 is rated at one more minute of flight."
+      },
+      {
+        "q": "Do I need to register a DJI Air 3?",
+        "a": "At 720 g it is above 250 g, so check the CASA rules for your flying and whether you need to register it. Commercial filming has extra requirements."
+      }
+    ]
+  },
+  {
+    "id": "post-67",
+    "slug": "best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners",
+    "intent": "commercial",
+    "title": "Best FPV Drone in Australia (2026): Avata 2, Avata 360, Neo and Neo 2 Motion Kits Compared",
+    "metaTitle": "Best FPV Drone Australia 2026: DJI Kits Compared",
+    "metaDescription": "Best FPV drone in Australia? Compare the DJI Neo Motion from $709, Neo 2 Motion, Avata 2 and Avata 360 on price, flight time and sensing, with a beginner pick.",
+    "subtitle": "Four DJI FPV and motion-flying kits from $709 to $1,619 compared on price, flight time, sensing and goggles, with a pick for beginners.",
+    "date": "December 2026",
+    "dateISO": "2026-12-15",
+    "modifiedISO": "2026-12-15",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "FPV Drones",
+      "Buying Guide",
+      "Best Drones"
+    ],
+    "excerpt": "The best FPV drone depends on whether you want a pocket-sized motion kit or a full FPV aircraft. We compare the DJI Neo Motion, Neo 2 Motion, Avata 2 and Avata 360 kits on price, flight time and sensing, with a pick for beginners.",
+    "image": "/images/blog-best-fpv-drone-guide.webp",
+    "imageAlt": "DJI Avata 2 Fly Smart Combo, DJI Avata 360 and DJI Neo 2 Motion Fly More Combo",
+    "relatedProducts": [
+      "dji-neo-motion-fly-more-combo",
+      "dji-neo-2-motion-fly-more-combo",
+      "dji-avata-2-fly-smart-combo-single-battery",
+      "dji-avata-360-drone-only"
+    ],
+    "targetKeywords": [
+      "best fpv drone",
+      "best fpv drone for beginners",
+      "best fpv drone australia",
+      "best dji fpv drone",
+      "fpv drone for beginners",
+      "best beginner fpv drone"
+    ],
+    "wordCount": 1314,
+    "faq": [
+      {
+        "q": "What is the best FPV drone in Australia?",
+        "a": "It depends on how you want to fly. The Neo 2 Motion kit at $989 is the safest for beginners, the Avata 2 at $1,049 suits manual flying and the Avata 360 from $799 records 360-degree video."
+      },
+      {
+        "q": "What is the best FPV drone for beginners?",
+        "a": "The DJI Neo 2 Motion Fly More Combo, because it senses obstacles in every direction and includes goggles and a motion controller. The Neo Motion kit at $709 is the cheaper option for open space."
+      },
+      {
+        "q": "What is the cheapest FPV drone kit?",
+        "a": "The DJI Neo Motion Fly More Combo at $709, which DJI lists with the aircraft, RC Motion 3, Goggles N3, three batteries and a charging hub."
+      },
+      {
+        "q": "Do I need goggles to fly an FPV drone?",
+        "a": "For true first-person flying, yes. The Goggles N3 are $359 and the Goggles 3 are $869. A spotter should stand beside you to keep the drone in sight."
+      },
+      {
+        "q": "Is the Avata 2 or the Avata 360 better?",
+        "a": "The Avata 2 has a standard 4K camera, weighs about 377 g and has no forward sensing listed. The Avata 360 records 360-degree 8K video and senses obstacles in every direction."
+      }
+    ]
+  },
+  {
     "id": "post-64",
     "slug": "buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro",
     "intent": "transactional",
@@ -96,7 +214,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1417,
+    "wordCount": 1429,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -155,7 +273,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo vs neo 2",
       "dji neo australia"
     ],
-    "wordCount": 1326,
+    "wordCount": 1341,
     "faq": [
       {
         "q": "How much is the DJI Neo in Australia?",
@@ -450,7 +568,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji avata 2 goggles",
       "dji avata 2 australia"
     ],
-    "wordCount": 1384,
+    "wordCount": 1395,
     "faq": [
       {
         "q": "How much is the DJI Avata 2 in Australia?",
@@ -2562,13 +2680,12 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "targetKeywords": [
       "air 3s",
       "dji air 3s",
-      "dji air 3 drone",
       "dji air 3s accessories",
       "dji air 3s price",
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2059,
+    "wordCount": 2073,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -2684,7 +2801,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji goggles 3",
       "dji goggles"
     ],
-    "wordCount": 1823,
+    "wordCount": 1837,
     "faq": [
       {
         "q": "How much do DJI FPV goggles cost in Australia?",
@@ -2995,7 +3112,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo 2 digital transceiver",
       "dji neo 2 battery"
     ],
-    "wordCount": 1392,
+    "wordCount": 1408,
     "faq": [
       {
         "q": "Does the DJI Neo 2 come with a controller?",
@@ -3185,7 +3302,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji fpv controller 3",
       "fpv controller"
     ],
-    "wordCount": 1707,
+    "wordCount": 1724,
     "faq": [
       {
         "q": "What is the difference between the DJI RC-N3 and the RC 2?",
@@ -3572,7 +3689,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji avata 360",
       "fpv drone kit"
     ],
-    "wordCount": 1463,
+    "wordCount": 1477,
     "faq": [
       {
         "q": "Is the DJI Avata 360 better than the DJI Avata 2?",
@@ -3758,7 +3875,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji drone for sale",
       "dji mini 4 pro"
     ],
-    "wordCount": 1450,
+    "wordCount": 1462,
     "faq": [
       {
         "q": "Which DJI drone is best for most people?",
