@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-68",
+    "slug": "buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro",
+    "intent": "transactional",
+    "title": "Buy a DJI Mavic 4 Pro in Australia: Price, Fly More Combo, Battery and Hub Costs and Mavic 4 Pro vs Mavic 3 Pro",
+    "metaTitle": "DJI Mavic 4 Pro Price Australia: Fly More Combo Guide",
+    "metaDescription": "DJI Mavic 4 Pro price in Australia: $3,099, Fly More Combo $4,039. See DJI's 100 MP Hasselblad specs, battery and hub costs and Mavic 4 Pro vs Mavic 3 Pro.",
+    "subtitle": "What each DJI Mavic 4 Pro package costs, what DJI publishes for the 100 MP triple-camera drone, what spares add up to and how it compares with the Mavic 3 Pro.",
+    "date": "December 2026",
+    "dateISO": "2026-12-16",
+    "modifiedISO": "2026-12-16",
+    "readTime": "11 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "DJI Mavic"
+    ],
+    "excerpt": "The DJI Mavic 4 Pro is $3,099 with the RC 2, and the Fly More Combo is $4,039. We set out DJI's published specifications for the 100 MP Hasselblad camera, what a spare battery and hub cost, what the combo adds and how it compares with the Mavic 3 Pro.",
+    "image": "/images/blog-dji-mavic-4-pro-guide.webp",
+    "imageAlt": "DJI Mavic 4 Pro with the DJI RC 2, the Mavic 4 Pro Fly More Combo and the parallel charging hub",
+    "relatedProducts": [
+      "dji-mavic-4-pro-dji-rc-2",
+      "dji-mavic-4-pro-fly-more-combo-dji-rc-2",
+      "dji-mavic-4-pro-intelligent-flight-battery",
+      "dji-mavic-4-pro-parallel-charging-hub"
+    ],
+    "targetKeywords": [
+      "dji mavic 4 pro",
+      "dji mavic 4 pro price",
+      "dji mavic 4 pro australia",
+      "dji mavic 4 pro fly more combo",
+      "mavic 4 pro battery",
+      "dji mavic 4 pro price australia"
+    ],
+    "wordCount": 1490,
+    "faq": [
+      {
+        "q": "How much is the DJI Mavic 4 Pro in Australia?",
+        "a": "The DJI Mavic 4 Pro with the RC 2 is $3,099. The Fly More Combo with the RC 2 is $4,039. A spare battery is $279. Shipping is free."
+      },
+      {
+        "q": "How long does the Mavic 4 Pro fly?",
+        "a": "DJI rates it at up to 51 minutes of flight and 45 minutes of hovering in test conditions."
+      },
+      {
+        "q": "What cameras does the Mavic 4 Pro have?",
+        "a": "A 100 MP four-thirds Hasselblad main camera, a 48 MP 70 mm medium tele camera and a 50 MP 168 mm tele camera. The main camera records 6K at up to 60 frames a second."
+      },
+      {
+        "q": "Is the Mavic 4 Pro better than the Mavic 3 Pro?",
+        "a": "It has a 100 MP main camera against 20 MP and up to 51 minutes of flight against 43. It costs $310 more (calculated) at their starting prices."
+      },
+      {
+        "q": "Do I need to register a Mavic 4 Pro?",
+        "a": "At about 1,063 g it is above 250 g, so check the CASA rules for your flying and whether you need to register it. Commercial filming has extra requirements."
+      }
+    ]
+  },
+  {
+    "id": "post-69",
+    "slug": "which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time",
+    "intent": "commercial",
+    "title": "Which DJI Mini Should You Buy? Mini 5 Pro vs Mini 4 Pro vs Mini 3 Compared by Price, Sensor and Flight Time",
+    "metaTitle": "Which DJI Mini to Buy: Mini 5 Pro vs 4 Pro vs 3",
+    "metaDescription": "Mini 5 Pro vs Mini 4 Pro vs Mini 3: compare price, sensor, flight time and spare battery cost in Australia to see which DJI Mini to buy. Free shipping.",
+    "subtitle": "Three sub-250 g DJI Minis compared on price, sensor size, rated flight time, sensing and battery cost, with a pick for each buyer.",
+    "date": "December 2026",
+    "dateISO": "2026-12-16",
+    "modifiedISO": "2026-12-16",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "DJI Mini"
+    ],
+    "excerpt": "The DJI Mini 5 Pro, Mini 4 Pro and Mini 3 are $1,119, $949 and $509. We compare them on sensor, rated flight time, sensing, video and spare battery cost, and show why the Mini 5 Pro Fly More Combo costs less than the Mini 4 Pro one.",
+    "image": "/images/blog-which-dji-mini-guide.webp",
+    "imageAlt": "DJI Mini 5 Pro, DJI Mini 4 Pro Fly More Combo and DJI Mini 3",
+    "relatedProducts": [
+      "dji-mini-5-pro-dji-rc-n3",
+      "dji-mini-4-pro",
+      "dji-mini-3-dji-rc-n1",
+      "dji-mini-5-pro-fly-more-combo-dji-rc-n3"
+    ],
+    "targetKeywords": [
+      "dji mini 5 pro vs mini 4 pro",
+      "which dji mini should i buy",
+      "best dji mini drone",
+      "dji mini comparison",
+      "dji mini 5 pro vs mini 3",
+      "dji mini series compared"
+    ],
+    "wordCount": 1354,
+    "faq": [
+      {
+        "q": "Which DJI Mini should I buy?",
+        "a": "The Mini 5 Pro at $1,119 for the best picture, the Mini 4 Pro at $949 for omnidirectional sensing for less, or the Mini 3 at $509 for the lowest price with a three-axis gimbal."
+      },
+      {
+        "q": "What is the difference between the Mini 5 Pro and the Mini 4 Pro?",
+        "a": "The Mini 5 Pro has a 1-inch, 50 MP sensor and 4K at up to 120 frames a second, against a 1/1.3-inch, 48 MP sensor and 4K at up to 100 frames a second. DJI rates it at up to 36 minutes against 34."
+      },
+      {
+        "q": "Is the Mini 5 Pro worth the extra over the Mini 4 Pro?",
+        "a": "The aircraft is $170 more (calculated), but the Mini 5 Pro Fly More Combo with the RC-N3 is $30 cheaper than the Mini 4 Pro Fly More Combo (calculated)."
+      },
+      {
+        "q": "Which Mini has the longest flight time?",
+        "a": "DJI rates the Mini 3 at up to 38 minutes, the Mini 5 Pro at up to 36 minutes and the Mini 4 Pro at up to 34 minutes on the standard battery."
+      },
+      {
+        "q": "Do I need to register a DJI Mini?",
+        "a": "Check the current CASA rules for your drone and how you will fly it. Fitting a Plus battery makes the aircraft heavier than 250 g, which can change what applies."
+      }
+    ]
+  },
+  {
     "id": "post-66",
     "slug": "buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s",
     "intent": "transactional",
@@ -155,7 +273,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji inspire 3 vs mavic 4 pro",
       "dji cinema drone"
     ],
-    "wordCount": 1443,
+    "wordCount": 1457,
     "faq": [
       {
         "q": "How much is the DJI Inspire 3 in Australia?",
@@ -214,7 +332,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1429,
+    "wordCount": 1445,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -391,7 +509,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1817,
+    "wordCount": 1839,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -450,7 +568,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 3 pro vs mavic 4 pro",
       "mavic 3 pro australia"
     ],
-    "wordCount": 1448,
+    "wordCount": 1464,
     "faq": [
       {
         "q": "How much is the DJI Mavic 3 Pro in Australia?",
@@ -923,7 +1041,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 vs mini 4 pro",
       "dji mini 3 price in australia"
     ],
-    "wordCount": 1563,
+    "wordCount": 1584,
     "faq": [
       {
         "q": "How much is the DJI Mini 3 Fly More Combo in Australia?",
@@ -2340,7 +2458,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 4 pro fly more combo best price",
       "dji mini 3 pro vs mini 4 pro"
     ],
-    "wordCount": 1870,
+    "wordCount": 1890,
     "faq": [
       {
         "q": "How much does the DJI Mini 4 Pro cost in Australia?",
@@ -2742,7 +2860,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 review",
       "dj1 mini 4k drone"
     ],
-    "wordCount": 2101,
+    "wordCount": 2124,
     "faq": [
       {
         "q": "How much does the DJI Mini 4K cost in Australia?",
@@ -2858,7 +2976,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "miniature drone",
       "dji 5 mini pro"
     ],
-    "wordCount": 1741,
+    "wordCount": 1761,
     "faq": [
       {
         "q": "How much does the DJI Mini 5 Pro cost in Australia?",
@@ -2917,7 +3035,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mavic pro 4",
       "dji mavic"
     ],
-    "wordCount": 1582,
+    "wordCount": 1599,
     "faq": [
       {
         "q": "Which DJI Mavic is best to buy in Australia?",
@@ -3373,7 +3491,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "drone follow me",
       "gps drone"
     ],
-    "wordCount": 1531,
+    "wordCount": 1546,
     "faq": [
       {
         "q": "What is the best drone for real estate photography?",
@@ -3495,7 +3613,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "affordable drones",
       "beginner drone with camera"
     ],
-    "wordCount": 1533,
+    "wordCount": 1548,
     "faq": [
       {
         "q": "What is the best drone for a complete beginner in Australia?",
