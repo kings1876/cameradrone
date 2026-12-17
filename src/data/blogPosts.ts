@@ -141,7 +141,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Operating temperature', '-10 to 40°C']
         ]
       } },
-      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600. Looking at the original? See our [DJI Neo price and Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the Neo 2 Motion kit against the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners).',
+      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600. Looking at the original? See our [DJI Neo price and Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the Neo 2 Motion kit against the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners). To compare it with the Flip, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).',
       { h2: 'Drone only: the simplest start' },
       'The drone-only kit gives you the aircraft and its battery, with no controller included. It is the cheapest way in and suits people who will fly with the app on their phone and only need short sessions. Be aware that one battery means a single 19-minute flight at most, so most owners add a spare [Neo 2 battery](/product/dji-neo-2-intelligent-flight-battery) soon after.',
       { h2: 'Neo 2 Fly More Combo (drone only)' },
@@ -424,7 +424,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI RC-N3: the phone-based controller' },
       'The [DJI RC-N3](/product/dji-rc-n3-remote-controller) is a compact controller that uses your smartphone as the screen. It is light and affordable, which makes it the default in many Fly More Combos, including the [Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3), [Air 3S](/product/dji-air-3s-dji-rc-n3) and [Flip](/product/dji-flip-dji-rc-n3). If you already own a phone you like flying with, this is the most cost-effective choice. Older owners will also see the RC-N1 and RC-N2 mentioned for earlier aircraft; check compatibility before you buy.',
       { h2: 'DJI RC 2: the built-in screen' },
-      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). The RC Plus for the Inspire 3 is covered in our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). The Air 3 is sold with an RC 2 option; see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s).',
+      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). The RC Plus for the Inspire 3 is covered in our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). The Air 3 is sold with an RC 2 option; see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the RC 2 price and what it saves inside each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).',
       { h2: 'DJI RC and RC Pro: the Mavic 3 family' },
       'The original [DJI RC](/product/dji-rc-remote-controller) is a screen controller with long-range support, a good match for the Mavic 3 family. The [DJI RC Pro](/product/dji-rc-pro-remote-controller) is a high-bright professional controller that stays readable in strong sun and is designed for demanding shoots. See the [Mavic 3 Pro Fly More Combo with RC Pro](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro).',
       { h2: 'RC Plus and enterprise controllers' },
@@ -875,7 +875,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI Neo 2: for selfies, follow-me shots and fun' },
       'The [DJI Neo 2](/product/dji-neo-2-drone-only) is the smallest and lowest-cost of the three. At about 151 g it fits in a jacket pocket, it shoots 4K up to 60 fps and it senses obstacles in every direction. It is the easiest of the three to fly and the best choice for social video, family shots and events. The trade-off is shorter flight time and a smaller camera than the other two. Choose a [Fly More Combo](/product/dji-neo-2-fly-more-combo-dji-rc-n3) for a controller and extra batteries, or the [Motion Fly More Combo](/product/dji-neo-2-motion-fly-more-combo) for hands-free control.',
       { h2: 'DJI Flip: the foldable travel drone' },
-      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). For the original and cheaper Neo, see our [DJI Neo price guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). See where all three rank in our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).',
+      'In the DJI Flip vs Neo question, the Flip wins on camera and flight time while the Neo 2 wins on size and simplicity. The [DJI Flip](/product/dji-flip-dji-rc-n3) sits between the two. It has the same 1/1.3-inch 48 MP class sensor as the Mini 4 Pro, a foldable body at about 249 g and up to 31 minutes of flight. It is the best match for travellers and vloggers who want a proper camera without the price of a pro drone. It is available with the [DJI RC 2](/product/dji-flip-dji-rc-2) and as a [Fly More Combo](/product/dji-flip-fly-more-combo-dji-rc-2). Prefer a folding camera drone? Compare the [DJI Air 3S price and combos](/blog/buy-dji-air-3s-australia-combos-vs-air-3) or the [DJI Mini 3 Fly More Combo](/blog/buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro). For the original and cheaper Neo, see our [DJI Neo price guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). See where all three rank in our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For a head-to-head of the first two, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).',
       { h2: 'DJI Mini 4 Pro: the most capable of the three' },
       'The [DJI Mini 4 Pro](/product/dji-mini-4-pro) is the one for people who care about image quality and range. It records 4K up to 100 fps with 10-bit D-Log M and HLG for grading, flies for up to 34 minutes, handles winds up to 10.7 m/s and transmits video with DJI O4. It stays under 249 g, so it remains easy to carry. See all [DJI Mini and Air drones](/category/camera-drones/dji-mini-and-air).',
       { h2: 'Published specifications side by side' },
@@ -930,7 +930,7 @@ export const BLOG_POSTS: BlogPost[] = [
         { q: 'Which of the three costs the least to keep flying?', a: 'On our prices and the DJI rated flight times, the Mini 4 Pro battery is about $2.91 per rated minute, the Flip about $3.19 and the Neo 2 about $6.79.' }
       ] }
     ],
-    targetKeywords: ['dji neo 2', 'dji flip', 'dji mini 4 pro', 'dji flip vs neo']
+    targetKeywords: ['dji neo 2', 'dji flip', 'dji mini 4 pro']
   },
   {
     id: 'post-6',
@@ -1775,7 +1775,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a screen built in.`
       ] },
       { h2: `Four ways to buy the DJI Mini 5 Pro` },
-      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time).`,
+      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For what the RC 2 saves inside the Mini 5 Pro package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2346,7 +2346,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a 5.5-inch screen built in.`
       ] },
       { h2: `Three ways to buy the DJI Flip` },
-      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones.`,
+      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones. For the RC 2 and what it saves in each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare it with the Neo 2, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -5725,7 +5725,7 @@ export const BLOG_POSTS: BlogPost[] = [
       } },
       { img: { src: '/images/blog-lito-guide-inline-1.webp', alt: `DJI Lito X1 Fly More Combo with the RC-N3 controller, batteries and shoulder bag`, caption: `The Lito X1 Fly More Combo pictured with the RC-N3 controller, three batteries and a shoulder bag.` } },
       { h2: `Lito X1 vs Lito 1: what the extra $80 buys` },
-      `The two aircraft share the same weight class, flight time, speed and wind rating. The differences are the camera, the sensing and the storage, and they cost $80 on the aircraft and $120 in the Fly More Combo (both calculated).`,
+      `The two aircraft share the same weight class, flight time, speed and wind rating. The differences are the camera, the sensing and the storage, and they cost $80 on the aircraft and $120 in the Fly More Combo (both calculated). For the RC 2 against the RC-N3, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).`,
       { table: {
         head: ['Item', 'DJI Lito 1', 'DJI Lito X1'],
         rows: [
@@ -6365,7 +6365,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `If you are looking for a cheap drone with a camera in Australia, the lowest price we list on a genuine DJI is the [DJI Neo at $249](/product/dji-neo-drone-only). Five more DJI camera drones sit under $600: the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only), the [DJI Mini 4K at $449](/product/dji-mini-4k), the [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1), the [DJI Lito 1 at $539](/product/dji-lito-1) and the [DJI Flip at $559](/product/dji-flip-dji-rc-n3). All prices are in Australian dollars with free express shipping to any Australian address.`,
       `The cheapest drone is not always the cheapest to own. A low sticker price can mean a short flight time, a single battery and no obstacle sensing, and a spare battery that costs far more per minute of flying than the one for a slightly dearer model. This guide sets out DJI's published figures for each aircraft, works out the cost of a spare battery per rated minute and tells you which model suits which buyer. For the wider choice of first drones, see our [best drones for beginners in Australia](/blog/best-drones-for-beginners-australia).`,
       { h2: `Cheap DJI camera drones under $600: the price ladder` },
-      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). For every Neo package and what it includes, see our [DJI Neo Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the best camera drone at every budget, see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the step up to the Mini 4 Pro and Mini 5 Pro, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time).`,
+      `These are the prices on our product pages today. Some listings are the aircraft only and some include a controller, so open the product page to see exactly what is in the box before you order. To see which of them has a one, two or three-axis gimbal, read [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). For every Neo package and what it includes, see our [DJI Neo Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the best camera drone at every budget, see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the step up to the Mini 4 Pro and Mini 5 Pro, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).`,
       { table: {
         head: ['Drone', 'Lowest package (AUD)', 'Step up (AUD)'],
         rows: [
@@ -6782,7 +6782,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 CMOS Hasselblad, 100 MP, plus two tele cameras', 'Up to 51 min', 'See our guide', 'From $3,099']
         ]
       } },
-      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro).`,
+      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).`,
       { h2: `Best camera drone for a small budget: DJI Neo 2 and DJI Mini 3` },
       `If you want a camera drone for as little as possible, the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only) is the lowest-priced pick here. It weighs 151 g, shoots 4K at up to 60 frames a second and senses obstacles in every direction. The [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1) costs $100 more (calculated) and doubles the flight time to up to 38 minutes with a bigger 1/1.3-inch sensor, though it senses obstacles only downward. Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares every DJI drone under $600.`,
       { img: { src: '/images/blog-best-camera-drone-guide-inline-1.webp', alt: `DJI Neo 2 and DJI Flip, two of the best budget camera drones`, caption: `The Neo 2 and the Flip are the lowest-priced camera drones on this list.` } },
@@ -6846,7 +6846,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI Air 3 is a dual-camera drone with a wide camera, a 70 mm medium tele camera and up to 46 minutes of rated flight. We list the [DJI Air 3 at $1,699](/product/dji-air-3), the [DJI Air 3 Fly More Combo at $2,049](/product/dji-air-3-fly-more-combo) and the [Fly More Combo with the RC 2 screen controller at $2,349](/product/dji-air-3-fly-more-combo-rc-2), all in Australian dollars with free express shipping to any Australian address.`,
       `This guide sets out the figures DJI publishes for the Air 3, what the Fly More Combo saves, what a spare battery costs per rated minute and how the Air 3 compares with the newer [DJI Air 3S](/product/dji-air-3s-dji-rc-n3). Where we add a sum, it is labelled calculated.`,
       { h2: `DJI Air 3 at a glance` },
-      `These are the figures DJI publishes on its [Air 3 support pages](https://www.dji.com/global/support/product/air-3) and in our [Air 3S vs Air 3 guide](/blog/buy-dji-air-3s-australia-combos-vs-air-3). Flight times are measured in test conditions, so real flights are shorter.`,
+      `These are the figures DJI publishes on its [Air 3 support pages](https://www.dji.com/global/support/product/air-3) and in our [Air 3S vs Air 3 guide](/blog/buy-dji-air-3s-australia-combos-vs-air-3). Flight times are measured in test conditions, so real flights are shorter. For what the RC 2 saves in the Air 3 package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).`,
       { table: {
         head: ['Specification', 'DJI figure'],
         rows: [
@@ -7037,7 +7037,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI Mavic 4 Pro is DJI's flagship folding camera drone, with a 100 MP four-thirds Hasselblad main camera, two tele cameras and up to 51 minutes of rated flight. We list the [DJI Mavic 4 Pro with the RC 2 at $3,099](/product/dji-mavic-4-pro-dji-rc-2) and the [Mavic 4 Pro Fly More Combo with the RC 2 at $4,039](/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2), in Australian dollars with free express shipping to any Australian address.`,
       `This guide sets out the figures DJI publishes for the Mavic 4 Pro, what the spares we list cost, what the Fly More Combo adds and how it compares with the [Mavic 3 Pro](/product/dji-mavic-3-pro). Where we add a sum, it is labelled calculated.`,
       { h2: `DJI Mavic 4 Pro at a glance` },
-      `These are the figures DJI publishes on its [Mavic 4 Pro specification page](https://www.dji.com/global/mavic-4-pro/specs). Flight times are measured in test conditions, so real flights are shorter.`,
+      `These are the figures DJI publishes on its [Mavic 4 Pro specification page](https://www.dji.com/global/mavic-4-pro/specs). Flight times are measured in test conditions, so real flights are shorter. The RC 2 is covered in our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).`,
       { table: {
         head: ['Specification', 'DJI figure'],
         rows: [
@@ -7217,5 +7217,225 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['dji mini 5 pro vs mini 4 pro', 'which dji mini should i buy', 'best dji mini drone', 'dji mini comparison', 'dji mini 5 pro vs mini 3', 'dji mini series compared']
+  },
+  {
+    id: 'post-70',
+    slug: 'buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings',
+    intent: 'transactional',
+    title: `Buy a DJI RC 2 in Australia: Price, RC 2 vs RC-N3 vs RC Pro, Compatible Drones and What the RC 2 Combos Save`,
+    metaTitle: `DJI RC 2 Price Australia: RC 2 vs RC-N3 vs RC Pro`,
+    metaDescription: `DJI RC 2 price in Australia: $549 on its own, or $170 to $300 extra inside a drone package. See specs, RC 2 vs RC-N3 vs RC Pro and which drones use it.`,
+    subtitle: `What the DJI RC 2 costs on its own and inside a drone package, what DJI publishes for its 5.5-inch screen, and how it compares with the RC-N3 and RC Pro.`,
+    date: 'December 2026',
+    dateISO: '2026-12-17',
+    modifiedISO: '2026-12-17',
+    readTime: '10 min read',
+    author: 'Flight Operations Team',
+    tags: ['Controllers', 'Buying Guide', 'DJI RC 2'],
+    excerpt: `The DJI RC 2 is $549 on its own, but it adds only $170 to $300 inside a drone package. We set out DJI's published specifications, the saving on six drones, and how the RC 2 compares with the RC-N3 and the RC Pro.`,
+    image: '/images/blog-dji-rc-2-guide.webp',
+    imageAlt: `DJI RC 2, DJI RC-N3 and DJI RC Pro remote controllers`,
+    relatedProducts: ['dji-rc-2-remote-controller', 'dji-rc-n3-remote-controller', 'dji-rc-pro-remote-controller', 'dji-flip-dji-rc-2'],
+    content: [
+      `The DJI RC 2 is the screen controller DJI sells with most of its newer camera drones. We list the [DJI RC 2 Remote Controller at $549](/product/dji-rc-2-remote-controller), alongside the [DJI RC-N3 at $165](/product/dji-rc-n3-remote-controller) that uses your phone and the [DJI RC Pro at $1,529](/product/dji-rc-pro-remote-controller) with a brighter screen. Prices are in Australian dollars with free express shipping to any Australian address.`,
+      `The key point for buyers is that the RC 2 costs far less inside a drone package than on its own. This guide sets out what DJI publishes for the RC 2, which drones use it, how much each package saves against buying the RC 2 separately, and how it compares with the RC-N3 and the RC Pro. Where we add a sum, it is labelled calculated.`,
+      { h2: `DJI RC 2 at a glance` },
+      `These are the figures DJI publishes for the RC 2, as set out in our [controllers guide](/blog/dji-controllers-explained-rc-n3-rc-2-rc-pro).`,
+      { table: {
+        head: ['Specification', 'DJI RC 2'],
+        rows: [
+          ['Screen', '5.5-inch, 1920 x 1080, 700 nits'],
+          ['Maximum operating time', 'About 3 hours (DJI tested it with an Air 3 at 25 °C)'],
+          ['Battery', '22.32 Wh, two 3,100 mAh cells'],
+          ['Charging time', 'About 1.5 hours with a 9 V / 3 A charger'],
+          ['Weight', 'About 420 g'],
+          ['Storage', '32 GB internal plus a microSD card slot, with about 21 GB available'],
+          ['Operating temperature', '-10 °C to 40 °C'],
+          ['Price (AUD)', '$549']
+        ]
+      } },
+      `The built-in screen is the point. With an RC-N3 you clip your phone onto the controller and fly through an app. With an RC 2 the screen, the app and the storage are in one unit, so there is no phone to clip on, no battery drain on your own device and a faster set-up in the field.`,
+      { h2: `DJI RC 2 vs RC-N3 vs RC Pro` },
+      { table: {
+        head: ['', 'DJI RC-N3', 'DJI RC 2', 'DJI RC Pro'],
+        rows: [
+          ['Type', 'Uses your smartphone as the screen', 'Built-in 5.5-inch screen', 'Built-in high-bright screen'],
+          ['Screen brightness', 'Your phone', '700 nits', '1,000 nits'],
+          ['Weight', 'See our controllers guide', 'About 420 g', 'About 680 g'],
+          ['Operating time', 'See our controllers guide', 'About 3 hours', 'About 3 hours'],
+          ['Price (AUD)', '[$165](/product/dji-rc-n3-remote-controller)', '[$549](/product/dji-rc-2-remote-controller)', '[$1,529](/product/dji-rc-pro-remote-controller)']
+        ]
+      } },
+      `The RC 2 costs $384 more than the RC-N3 (calculated), and the RC Pro costs $980 more than the RC 2 (calculated). The RC Pro's 1,000 nit screen is for bright sun and professional work, and it is the controller DJI pairs with the [Mavic 3 Pro Fly More Combo](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro). For most pilots, the RC 2 is the right balance.`,
+      { img: { src: '/images/blog-dji-rc-2-guide-inline-2.webp', alt: `DJI RC 2 control sticks and DJI RC Pro 2`, caption: `The RC 2 has replaceable control sticks; the RC Pro is the brighter professional controller.` } },
+      { h2: `Which drones come with the RC 2?` },
+      `We sell the RC 2 inside packages for these drones.`,
+      { table: {
+        head: ['Drone', 'Package with the RC 2'],
+        rows: [
+          ['DJI Mini 5 Pro', '[Fly More Combo with RC 2](/product/dji-mini-5-pro-fly-more-combo-dji-rc-2)'],
+          ['DJI Mini 4 Pro', '[Mini 4 Pro with RC 2](/product/dji-mini-4-pro-rc-2)'],
+          ['DJI Air 3S', '[Fly More Combo with RC 2](/product/dji-air-3s-fly-more-combo-dji-rc-2)'],
+          ['DJI Air 3', '[Fly More Combo with RC 2](/product/dji-air-3-fly-more-combo-rc-2)'],
+          ['DJI Flip', '[Flip with RC 2](/product/dji-flip-dji-rc-2)'],
+          ['DJI Lito X1', '[Fly More Combo with RC 2](/product/dji-lito-x1-fly-more-combo-dji-rc-2)'],
+          ['DJI Avata 360', '[Avata 360 with RC 2](/product/dji-avata-360-dji-rc-2)'],
+          ['DJI Mavic 4 Pro', '[Mavic 4 Pro with RC 2](/product/dji-mavic-4-pro-dji-rc-2)']
+        ]
+      } },
+      { img: { src: '/images/blog-dji-rc-2-guide-inline-1.webp', alt: `DJI Flip with the DJI RC 2 and DJI Air 3 Fly More Combo with RC 2`, caption: `The Flip and the Air 3 are both sold with the RC 2.` } },
+      { h2: `What the RC 2 saves inside a package` },
+      `Because the RC 2 is $549 on its own, buying a package with the RC 2 included is far cheaper than adding one later. The table shows the extra you pay for the RC 2 version of six packages, and what that saves against a separate $549 purchase.`,
+      { table: {
+        head: ['Drone package', 'Without the RC 2 (AUD)', 'With the RC 2 (AUD)', 'Extra for the RC 2 (calculated)', 'Saving against $549 (calculated)'],
+        rows: [
+          ['[Lito X1 Fly More Combo](/product/dji-lito-x1-fly-more-combo-dji-rc-n3)', '$899', '$1,069', '$170', '$379'],
+          ['[Flip](/product/dji-flip-dji-rc-n3)', '$559', '$759', '$200', '$349'],
+          ['[Mini 4 Pro](/product/dji-mini-4-pro)', '$949', '$1,209', '$260', '$289'],
+          ['[Mini 5 Pro Fly More Combo](/product/dji-mini-5-pro-fly-more-combo-dji-rc-n3)', '$1,419', '$1,699', '$280', '$269'],
+          ['[Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-n3)', '$2,129', '$2,429', '$300', '$249'],
+          ['[Air 3 Fly More Combo](/product/dji-air-3-fly-more-combo)', '$2,049', '$2,349', '$300', '$249']
+        ]
+      } },
+      `The saving ranges from $249 to $379 (calculated). If you want a screen controller, choose the package with the RC 2 from the start. Buy the RC 2 on its own only if you already own a compatible drone, and check that your aircraft is supported before you order.`,
+      { img: { src: '/images/blog-dji-rc-2-guide-inline-3.webp', alt: `DJI Mavic 4 Pro with the DJI RC 2 and DJI Mini 5 Pro with the RC-N3`, caption: `The Mavic 4 Pro ships with the RC 2; the Mini 5 Pro is available with either the RC-N3 or the RC 2.` } },
+      { h2: `How long does the RC 2 last on a shoot day?` },
+      `DJI rates the RC 2 at about 3 hours of operating time and about 1.5 hours to charge. That is longer than three batteries of any drone we sell it with, so the controller is rarely the limit on a shoot day. The table below multiplies each drone's rated flight time by three batteries, which is what a Fly More Combo typically gives you.`,
+      { table: {
+        head: ['Drone', 'Rated flight time per battery', 'Three batteries (calculated)', 'RC 2 operating time'],
+        rows: [
+          ['[DJI Flip](/product/dji-flip-dji-rc-2)', '31 min', '93 min', 'About 180 min'],
+          ['[DJI Mini 5 Pro](/product/dji-mini-5-pro-fly-more-combo-dji-rc-2)', '36 min', '108 min', 'About 180 min'],
+          ['[DJI Air 3S](/product/dji-air-3s-fly-more-combo-dji-rc-2)', '45 min', '135 min', 'About 180 min'],
+          ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '51 min', '153 min', 'About 180 min']
+        ]
+      } },
+      `Even the longest-flying drone in the table uses 153 rated minutes (calculated), which is inside the RC 2's rated 3 hours. DJI measured the 3 hours with an Air 3 at 25 degrees, so a hot or cold day can shorten it. The RC 2 also carries 32 GB of internal storage and a microSD slot, with about 21 GB available on the internal storage, so you can keep the app, maps and downloaded footage on the controller. If a stick gets damaged, [replacement control sticks](/product/dji-rc-rc-2-control-sticks) are sold separately.`,
+      { h2: `Which DJI controller should you buy?` },
+      { ul: [
+        `**The lowest price:** the [DJI RC-N3](/product/dji-rc-n3-remote-controller) at $165, if you will use your phone.`,
+        `**A built-in screen:** the [DJI RC 2](/product/dji-rc-2-remote-controller) at $549, or a drone package that includes it.`,
+        `**The brightest screen:** the [DJI RC Pro](/product/dji-rc-pro-remote-controller) at $1,529.`,
+        `**Motion flying:** the [DJI RC Motion 3](/product/dji-rc-motion-3) at $139.`,
+        `**The Inspire 3:** the [DJI RC Plus (Inspire 3)](/product/dji-rc-plus-inspire-3) at $2,170.`
+      ] },
+      { h2: `Before you buy a controller` },
+      `Controllers are matched to aircraft, so confirm that your drone supports the controller before you order. The model name on the product page is the safest guide, and if you are unsure, send us your drone model through the quote form. For how the controllers differ in detail, read our [controllers guide](/blog/dji-controllers-explained-rc-n3-rc-2-rc-pro). Whatever you fly, the CASA standard conditions still apply: see [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Spares and related equipment` },
+      `Browse every controller in [controllers and goggles](/category/batteries/controllers-and-goggles), plus [DJI Mini and Air drones](/category/camera-drones/dji-mini-and-air), [drone batteries](/category/batteries/drone-batteries) and [bags and covers](/category/batteries/bags-and-covers).`,
+      { h2: `Get a free quote on a DJI RC 2 or a package with one` },
+      `Tell us which drone you fly or want to buy and whether you need the RC 2 on its own, and we will confirm compatibility, the package contents and delivery and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI RC 2 in Australia?`, a: `The DJI RC 2 Remote Controller is $549 on its own. Inside a drone package it adds $170 to $300 over the RC-N3 version. Shipping is free.` },
+        { q: `What is the difference between the RC 2 and the RC-N3?`, a: `The RC 2 has a built-in 5.5-inch, 700 nit screen, while the RC-N3 uses your phone as the screen. The RC 2 costs $384 more on its own (calculated).` },
+        { q: `How long does the DJI RC 2 battery last?`, a: `DJI lists about 3 hours of operating time, tested with an Air 3 at 25 °C, and about 1.5 hours to charge with a 9 V / 3 A charger.` },
+        { q: `Which drones work with the DJI RC 2?`, a: `We sell it in packages for the Mini 5 Pro, Mini 4 Pro, Air 3S, Air 3, Flip, Lito X1, Avata 360 and Mavic 4 Pro. Check your model before you order a separate RC 2.` },
+        { q: `Is the RC Pro worth the extra over the RC 2?`, a: `The RC Pro has a 1,000 nit screen against 700 nits and costs $980 more (calculated). It suits bright sun and professional work; most pilots do not need it.` }
+      ] }
+    ],
+    targetKeywords: ['dji rc 2', 'dji rc 2 price', 'dji rc 2 controller', 'dji rc 2 australia', 'dji rc pro', 'dji rc 2 vs rc n3']
+  },
+  {
+    id: 'post-71',
+    slug: 'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared',
+    intent: 'commercial',
+    title: `DJI Flip vs Neo 2: Which Should You Buy? Price, Flight Time, Sensing and Battery Cost Compared`,
+    metaTitle: `DJI Flip vs Neo 2: Which to Buy in Australia`,
+    metaDescription: `DJI Flip vs Neo 2: compare price, flight time, sensor, sensing and spare battery cost in Australia, with a pick for each buyer. Flip from $559, Neo 2 from $409.`,
+    subtitle: `Two small DJI camera drones compared on price, flight time, sensor, gimbal, obstacle sensing and what a spare battery costs per minute.`,
+    date: 'December 2026',
+    dateISO: '2026-12-17',
+    modifiedISO: '2026-12-17',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Camera Drones', 'Buying Guide', 'Comparisons'],
+    excerpt: `The DJI Flip is $559 and the Neo 2 is $409. We compare them on sensor, flight time, sensing, gimbal and spare battery cost, and show why a Flip battery costs less than half as much per rated minute.`,
+    image: '/images/blog-dji-flip-vs-neo-2-guide.webp',
+    imageAlt: `DJI Flip, DJI Neo 2 and DJI Flip Fly More Combo`,
+    relatedProducts: ['dji-flip-dji-rc-n3', 'dji-neo-2-drone-only', 'dji-flip-fly-more-combo-dji-rc-2', 'dji-neo-2-fly-more-combo-dji-rc-n3'],
+    content: [
+      `The DJI Flip and the DJI Neo 2 are the two small DJI camera drones that buyers most often compare. The [DJI Flip with the RC-N3 is $559](/product/dji-flip-dji-rc-n3) and the [DJI Neo 2 (drone only) is $409](/product/dji-neo-2-drone-only), in Australian dollars with free express shipping to any Australian address. They look similar on the price list, but they are built for different jobs.`,
+      `This guide compares them on price, flight time, sensor, gimbal, obstacle sensing and the cost of a spare battery, so you can choose with the numbers in front of you. Figures come from DJI's published specifications as set out in our individual guides, and the sums we add are labelled calculated.`,
+      { h2: `DJI Flip vs Neo 2 at a glance` },
+      { table: {
+        head: ['', 'DJI Flip', 'DJI Neo 2'],
+        rows: [
+          ['Starting price (AUD)', '[$559](/product/dji-flip-dji-rc-n3) with RC-N3', '[$409](/product/dji-neo-2-drone-only) drone only'],
+          ['Weight', 'Under 249 g', '151 g'],
+          ['Rated flight time', 'Up to 31 min', 'Up to 19 min, or 17 min with propeller guards'],
+          ['Battery', '3,110 mAh', '1,606 mAh'],
+          ['Camera sensor', '1/1.3-inch CMOS, 48 MP', '1/2-inch CMOS'],
+          ['Video', '4K up to 60 fps', '4K up to 60 fps'],
+          ['Gimbal', '3-axis (tilt, roll, pan); tilt -90° to +35°', '2-axis (tilt, roll); tilt -90° to 70°'],
+          ['Obstacle sensing', 'Forward infrared 0.3 to 8 m and downward vision', 'Omnidirectional vision with forward LiDAR'],
+          ['Wind resistance', '10.7 m/s', '10.7 m/s'],
+          ['Propeller guards', 'Built in', 'Optional; flight time drops to about 17 min']
+        ]
+      } },
+      `Three differences decide most purchases. The Flip has the bigger sensor and the longer flight time. The Neo 2 is smaller, lighter and cheaper, and it senses obstacles in every direction. And the Flip carries its propeller guards as part of the design.`,
+      { h2: `Price: what each package costs` },
+      { table: {
+        head: ['Package', 'DJI Flip (AUD)', 'DJI Neo 2 (AUD)'],
+        rows: [
+          ['Aircraft only', 'n/a', '[$409](/product/dji-neo-2-drone-only)'],
+          ['With the RC-N3 (phone controller)', '[$559](/product/dji-flip-dji-rc-n3)', '[$709 Fly More Combo](/product/dji-neo-2-fly-more-combo-dji-rc-n3)'],
+          ['With the RC 2 (screen controller)', '[$759](/product/dji-flip-dji-rc-2)', 'n/a'],
+          ['Fly More Combo', '[$919 with RC 2](/product/dji-flip-fly-more-combo-dji-rc-2)', '[$549 drone only](/product/dji-neo-2-fly-more-combo-drone-only)'],
+          ['Motion kit with goggles', 'n/a', '[$989 Motion Fly More Combo](/product/dji-neo-2-motion-fly-more-combo)']
+        ]
+      } },
+      `Compared like for like, the Flip with a controller starts at $559, while the Neo 2 with the RC-N3 and extra batteries is $709, which is $150 more (calculated). The Neo 2 at $409 has no controller, because it flies by phone, palm and motion controls. If you want a screen controller, the Flip with the RC 2 is $759, and its Fly More Combo adds two additional batteries, a charging hub and a shoulder bag for $919, which is $160 more than the RC 2 package (calculated).`,
+      { img: { src: '/images/blog-dji-flip-vs-neo-2-guide-inline-1.webp', alt: `DJI Flip intelligent flight battery and DJI Neo 2 intelligent flight battery`, caption: `A Flip battery is $99 and a Neo 2 battery is $129.` } },
+      { h2: `Spare batteries: the cost per minute of flying` },
+      `Short flight times are why small drones need spare batteries, and this is where the two differ most.`,
+      { table: {
+        head: ['', 'DJI Flip', 'DJI Neo 2'],
+        rows: [
+          ['Spare battery (AUD)', '[$99](/product/dji-flip-intelligent-flight-battery)', '[$129](/product/dji-neo-2-intelligent-flight-battery)'],
+          ['Rated flight time', '31 min', '19 min'],
+          ['Price per rated minute (calculated)', 'about $3.19', 'about $6.79'],
+          ['Charging hub (AUD)', '[$69](/product/dji-flip-parallel-charging-hub)', '[$79](/product/dji-neo-2-two-way-charging-hub)'],
+          ['Propellers (AUD)', '[$19](/product/dji-flip-propellers)', '[$24](/product/dji-neo-2-propellers)']
+        ]
+      } },
+      `A Neo 2 battery costs about twice as much per rated minute as a Flip battery (calculated). The Flip Fly More Combo, with three batteries in total, gives you about 93 rated minutes in the air (calculated). If you plan to fly several times in a day, the Flip is the cheaper drone to keep in the air. Our [battery, charger and propeller guide](/blog/dji-drone-battery-charger-propeller-guide) explains how to look after them.`,
+      { img: { src: '/images/blog-dji-flip-vs-neo-2-guide-inline-2.webp', alt: `DJI Flip parallel charging hub and DJI Neo 2 two-way charging hub`, caption: `The Flip hub is $69 and the Neo 2 hub is $79.` } },
+      { h2: `Camera and gimbal` },
+      `The Flip's 1/1.3-inch, 48 MP sensor is the same size as the one in the Mini 4 Pro, and it sits behind a three-axis gimbal. The Neo 2 has a 1/2-inch sensor and a two-axis gimbal. Both record 4K at up to 60 frames a second, so the headline resolution is equal, but the larger sensor gathers more light, which helps in dusk and indoor scenes. The Neo 2 tilts the camera from minus 90 to plus 70 degrees, 35 degrees further up than the Flip's plus 35. Our [explanation of drone gimbals](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) shows what each axis does.`,
+      { h2: `Obstacle sensing and safety` },
+      `The Neo 2 senses obstacles in every direction and has a forward LiDAR sensor, which makes it more forgiving near walls, trees and people. The Flip has forward infrared sensing from 0.3 to 8 m and downward vision, with propeller guards built into the frame. If you will fly indoors or close to obstacles, the Neo 2 is the safer pick. If you fly in open space, the Flip's larger camera and longer flight time count for more.`,
+      { img: { src: '/images/blog-dji-flip-vs-neo-2-guide-inline-3.webp', alt: `DJI Flip propellers and DJI Neo 2 propellers`, caption: `A set of Flip propellers is $19 and a set of Neo 2 propellers is $24.` } },
+      { h2: `Speed, wind and vertical video` },
+      `The two drones are matched on speed and wind. DJI lists a top speed of 12 m/s in Sport mode and a wind resistance of 10.7 m/s, about 39 km/h, for both, so neither is the better choice in a breeze. They differ on vertical video, which matters for social posts. DJI lists 2.7K vertical shooting at 24, 25 and 30 frames a second for the Flip and at 30, 50 and 60 frames a second for the Neo 2, so the Neo 2 offers the smoother vertical clip while the Flip has the larger sensor behind it.`,
+      { h2: `Which suits which kind of flying?` },
+      `If you mostly film yourself, friends and family at close range, the Neo 2 is easier to live with: it weighs 151 g, senses obstacles in every direction and costs $409. If you travel and want better pictures of landscapes, buildings and sunsets, the Flip is the better tool: it has the bigger sensor, the three-axis gimbal and up to 31 minutes of rated flight. If you will fly all day and want spares, the Flip Fly More Combo works out cheaper per minute of flying. The right choice is the drone you will take out of the bag most often.`,
+      { h2: `Which should you buy?` },
+      { ul: [
+        `**The lowest price:** the [DJI Neo 2](/product/dji-neo-2-drone-only) at $409.`,
+        `**Obstacle sensing in every direction:** the [DJI Neo 2](/product/dji-neo-2-drone-only).`,
+        `**The bigger sensor and longer flights:** the [DJI Flip](/product/dji-flip-dji-rc-n3) at $559.`,
+        `**A screen controller and full-day spares:** the [Flip Fly More Combo with RC 2](/product/dji-flip-fly-more-combo-dji-rc-2) at $919.`,
+        `**Goggles and motion flying:** the [Neo 2 Motion Fly More Combo](/product/dji-neo-2-motion-fly-more-combo) at $989.`
+      ] },
+      `For the full range of kits, read our [Flip buying guide](/blog/buy-dji-flip-australia-combos-prices-vs-neo-2-mini-4-pro) and [Neo 2 Fly More Combo guide](/blog/dji-neo-2-fly-more-combo-guide), and for how both compare with the Mini 4 Pro, see our [Neo 2 vs Flip vs Mini 4 Pro guide](/blog/dji-neo-2-vs-dji-flip-vs-dji-mini-4-pro). For where they rank among all DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).`,
+      { h2: `Before you fly` },
+      `Both drones are small, but CASA's standard conditions still apply: fly in daylight, within visual line of sight and below 120 m, and away from people. Read [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq).`,
+      { h2: `Spares and related equipment` },
+      `Browse every [DJI Mini and Air drone](/category/camera-drones/dji-mini-and-air) and [DJI Neo and FPV drone](/category/camera-drones/dji-neo-and-fpv), plus [drone batteries](/category/batteries/drone-batteries), [charging hubs](/category/batteries/charging-hubs) and [propellers and guards](/category/batteries/propellers-and-guards).`,
+      { h2: `Get a free quote on a DJI Flip or Neo 2` },
+      `Tell us which drone you want, whether you need spare batteries or a hub and where you live, and we will recommend a package, confirm the contents and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `Is the DJI Flip better than the Neo 2?`, a: `The Flip has a larger 1/1.3-inch sensor, a three-axis gimbal and up to 31 minutes of flight. The Neo 2 is lighter at 151 g, costs less and senses obstacles in every direction.` },
+        { q: `Which flies longer, the Flip or the Neo 2?`, a: `DJI rates the Flip at up to 31 minutes and the Neo 2 at up to 19 minutes, or about 17 minutes with propeller guards.` },
+        { q: `How much do the Flip and Neo 2 cost?`, a: `The Flip with the RC-N3 is $559 and the Neo 2 (drone only) is $409. The Flip Fly More Combo with RC 2 is $919. Shipping is free.` },
+        { q: `Which is cheaper to run, the Flip or the Neo 2?`, a: `The Flip. A spare battery costs about $3.19 per rated minute against about $6.79 for the Neo 2 (calculated).` },
+        { q: `Which is better indoors?`, a: `The Neo 2, which senses obstacles in every direction and weighs 151 g. The Flip has forward and downward sensing only.` }
+      ] }
+    ],
+    targetKeywords: ['dji flip vs neo 2', 'neo 2 vs flip', 'dji neo 2 vs flip', 'flip or neo 2', 'dji flip vs neo', 'neo 2 or flip']
   }
 ];

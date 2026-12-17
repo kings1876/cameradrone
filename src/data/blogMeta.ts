@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-70",
+    "slug": "buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings",
+    "intent": "transactional",
+    "title": "Buy a DJI RC 2 in Australia: Price, RC 2 vs RC-N3 vs RC Pro, Compatible Drones and What the RC 2 Combos Save",
+    "metaTitle": "DJI RC 2 Price Australia: RC 2 vs RC-N3 vs RC Pro",
+    "metaDescription": "DJI RC 2 price in Australia: $549 on its own, or $170 to $300 extra inside a drone package. See specs, RC 2 vs RC-N3 vs RC Pro and which drones use it.",
+    "subtitle": "What the DJI RC 2 costs on its own and inside a drone package, what DJI publishes for its 5.5-inch screen, and how it compares with the RC-N3 and RC Pro.",
+    "date": "December 2026",
+    "dateISO": "2026-12-17",
+    "modifiedISO": "2026-12-17",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Controllers",
+      "Buying Guide",
+      "DJI RC 2"
+    ],
+    "excerpt": "The DJI RC 2 is $549 on its own, but it adds only $170 to $300 inside a drone package. We set out DJI's published specifications, the saving on six drones, and how the RC 2 compares with the RC-N3 and the RC Pro.",
+    "image": "/images/blog-dji-rc-2-guide.webp",
+    "imageAlt": "DJI RC 2, DJI RC-N3 and DJI RC Pro remote controllers",
+    "relatedProducts": [
+      "dji-rc-2-remote-controller",
+      "dji-rc-n3-remote-controller",
+      "dji-rc-pro-remote-controller",
+      "dji-flip-dji-rc-2"
+    ],
+    "targetKeywords": [
+      "dji rc 2",
+      "dji rc 2 price",
+      "dji rc 2 controller",
+      "dji rc 2 australia",
+      "dji rc pro",
+      "dji rc 2 vs rc n3"
+    ],
+    "wordCount": 1437,
+    "faq": [
+      {
+        "q": "How much is the DJI RC 2 in Australia?",
+        "a": "The DJI RC 2 Remote Controller is $549 on its own. Inside a drone package it adds $170 to $300 over the RC-N3 version. Shipping is free."
+      },
+      {
+        "q": "What is the difference between the RC 2 and the RC-N3?",
+        "a": "The RC 2 has a built-in 5.5-inch, 700 nit screen, while the RC-N3 uses your phone as the screen. The RC 2 costs $384 more on its own (calculated)."
+      },
+      {
+        "q": "How long does the DJI RC 2 battery last?",
+        "a": "DJI lists about 3 hours of operating time, tested with an Air 3 at 25 °C, and about 1.5 hours to charge with a 9 V / 3 A charger."
+      },
+      {
+        "q": "Which drones work with the DJI RC 2?",
+        "a": "We sell it in packages for the Mini 5 Pro, Mini 4 Pro, Air 3S, Air 3, Flip, Lito X1, Avata 360 and Mavic 4 Pro. Check your model before you order a separate RC 2."
+      },
+      {
+        "q": "Is the RC Pro worth the extra over the RC 2?",
+        "a": "The RC Pro has a 1,000 nit screen against 700 nits and costs $980 more (calculated). It suits bright sun and professional work; most pilots do not need it."
+      }
+    ]
+  },
+  {
+    "id": "post-71",
+    "slug": "dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared",
+    "intent": "commercial",
+    "title": "DJI Flip vs Neo 2: Which Should You Buy? Price, Flight Time, Sensing and Battery Cost Compared",
+    "metaTitle": "DJI Flip vs Neo 2: Which to Buy in Australia",
+    "metaDescription": "DJI Flip vs Neo 2: compare price, flight time, sensor, sensing and spare battery cost in Australia, with a pick for each buyer. Flip from $559, Neo 2 from $409.",
+    "subtitle": "Two small DJI camera drones compared on price, flight time, sensor, gimbal, obstacle sensing and what a spare battery costs per minute.",
+    "date": "December 2026",
+    "dateISO": "2026-12-17",
+    "modifiedISO": "2026-12-17",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "Comparisons"
+    ],
+    "excerpt": "The DJI Flip is $559 and the Neo 2 is $409. We compare them on sensor, flight time, sensing, gimbal and spare battery cost, and show why a Flip battery costs less than half as much per rated minute.",
+    "image": "/images/blog-dji-flip-vs-neo-2-guide.webp",
+    "imageAlt": "DJI Flip, DJI Neo 2 and DJI Flip Fly More Combo",
+    "relatedProducts": [
+      "dji-flip-dji-rc-n3",
+      "dji-neo-2-drone-only",
+      "dji-flip-fly-more-combo-dji-rc-2",
+      "dji-neo-2-fly-more-combo-dji-rc-n3"
+    ],
+    "targetKeywords": [
+      "dji flip vs neo 2",
+      "neo 2 vs flip",
+      "dji neo 2 vs flip",
+      "flip or neo 2",
+      "dji flip vs neo",
+      "neo 2 or flip"
+    ],
+    "wordCount": 1461,
+    "faq": [
+      {
+        "q": "Is the DJI Flip better than the Neo 2?",
+        "a": "The Flip has a larger 1/1.3-inch sensor, a three-axis gimbal and up to 31 minutes of flight. The Neo 2 is lighter at 151 g, costs less and senses obstacles in every direction."
+      },
+      {
+        "q": "Which flies longer, the Flip or the Neo 2?",
+        "a": "DJI rates the Flip at up to 31 minutes and the Neo 2 at up to 19 minutes, or about 17 minutes with propeller guards."
+      },
+      {
+        "q": "How much do the Flip and Neo 2 cost?",
+        "a": "The Flip with the RC-N3 is $559 and the Neo 2 (drone only) is $409. The Flip Fly More Combo with RC 2 is $919. Shipping is free."
+      },
+      {
+        "q": "Which is cheaper to run, the Flip or the Neo 2?",
+        "a": "The Flip. A spare battery costs about $3.19 per rated minute against about $6.79 for the Neo 2 (calculated)."
+      },
+      {
+        "q": "Which is better indoors?",
+        "a": "The Neo 2, which senses obstacles in every direction and weighs 151 g. The Flip has forward and downward sensing only."
+      }
+    ]
+  },
+  {
     "id": "post-68",
     "slug": "buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro",
     "intent": "transactional",
@@ -37,7 +155,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 4 pro battery",
       "dji mavic 4 pro price australia"
     ],
-    "wordCount": 1490,
+    "wordCount": 1502,
     "faq": [
       {
         "q": "How much is the DJI Mavic 4 Pro in Australia?",
@@ -155,7 +273,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3 vs air 3s",
       "dji air 3 australia"
     ],
-    "wordCount": 1311,
+    "wordCount": 1329,
     "faq": [
       {
         "q": "How much is the DJI Air 3 in Australia?",
@@ -332,7 +450,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1445,
+    "wordCount": 1462,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -509,7 +627,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1839,
+    "wordCount": 1856,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -804,7 +922,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji lito x1 price",
       "dji lito x1 vs mini 4 pro"
     ],
-    "wordCount": 1674,
+    "wordCount": 1688,
     "faq": [
       {
         "q": "How much is the DJI Lito X1 in Australia?",
@@ -2630,7 +2748,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1735,
+    "wordCount": 1768,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -2976,7 +3094,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "miniature drone",
       "dji 5 mini pro"
     ],
-    "wordCount": 1761,
+    "wordCount": 1780,
     "faq": [
       {
         "q": "How much does the DJI Mini 5 Pro cost in Australia?",
@@ -3230,7 +3348,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo 2 digital transceiver",
       "dji neo 2 battery"
     ],
-    "wordCount": 1408,
+    "wordCount": 1422,
     "faq": [
       {
         "q": "Does the DJI Neo 2 come with a controller?",
@@ -3420,7 +3538,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji fpv controller 3",
       "fpv controller"
     ],
-    "wordCount": 1724,
+    "wordCount": 1743,
     "faq": [
       {
         "q": "What is the difference between the DJI RC-N3 and the RC 2?",
@@ -3671,10 +3789,9 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "targetKeywords": [
       "dji neo 2",
       "dji flip",
-      "dji mini 4 pro",
-      "dji flip vs neo"
+      "dji mini 4 pro"
     ],
-    "wordCount": 1384,
+    "wordCount": 1399,
     "faq": [
       {
         "q": "Is the DJI Flip better than the DJI Neo 2?",
