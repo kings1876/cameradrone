@@ -3,6 +3,125 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-72",
+    "slug": "buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums",
+    "intent": "transactional",
+    "title": "DJI Drone Battery Prices in Australia: Every Model, Cost per Rated Minute, Plus Batteries and Charging Hubs",
+    "metaTitle": "DJI Drone Battery Prices Australia: Every Model",
+    "metaDescription": "DJI drone battery prices in Australia, from the Neo at $59 to the Mavic 4 Pro at $279. Compare cost per rated minute for 14 batteries, plus hubs and combos.",
+    "subtitle": "What a spare battery costs for 14 DJI drones, which battery is cheapest per minute of flying, what a Plus battery adds and what each charging hub costs.",
+    "date": "December 2026",
+    "dateISO": "2026-12-18",
+    "modifiedISO": "2026-12-18",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Batteries",
+      "Buying Guide",
+      "Accessories"
+    ],
+    "excerpt": "A spare DJI battery costs from $59 for the Neo to $279 for the Mavic 4 Pro. We list 14 batteries with DJI's rated flight times and work out the cost per rated minute, so you can see which drones are cheapest to keep in the air.",
+    "image": "/images/blog-dji-battery-prices-guide.webp",
+    "imageAlt": "DJI Neo, DJI Mini 4 Pro and DJI Mavic 4 Pro intelligent flight batteries",
+    "relatedProducts": [
+      "dji-mini-3-series-intelligent-flight-battery",
+      "dji-neo-intelligent-flight-battery",
+      "dji-flip-intelligent-flight-battery",
+      "dji-air-3-battery"
+    ],
+    "targetKeywords": [
+      "dji drone battery",
+      "dji mini 3 battery",
+      "dji neo battery",
+      "dji flip battery",
+      "dji air 3 battery",
+      "dji air 3s battery",
+      "drone battery australia"
+    ],
+    "wordCount": 1463,
+    "faq": [
+      {
+        "q": "How much is a DJI drone battery in Australia?",
+        "a": "From $59 for the Neo to $279 for the Mavic 4 Pro. Most Mini, Flip and Lito batteries are $79 to $99, and the Air 3 and Air 3S batteries are $219. Shipping is free."
+      },
+      {
+        "q": "Which DJI battery is cheapest per minute of flying?",
+        "a": "The Lito 1 battery at about $2.19 per rated minute, then the Mini 3 at about $2.61 (calculated). The Neo 2 is the dearest at about $6.79."
+      },
+      {
+        "q": "How much is a DJI Mini 3 battery?",
+        "a": "The Mini 3 Series Intelligent Flight Battery is $99, rated for up to 38 minutes. The Plus battery is $149, rated for up to 51 minutes on the Mini 3."
+      },
+      {
+        "q": "How much is a DJI Neo battery?",
+        "a": "The Neo battery is $59, rated for about 18 minutes. The Neo 2 battery is a different part at $129, rated for up to 19 minutes."
+      },
+      {
+        "q": "Does a Plus battery change the rules?",
+        "a": "On the sub-250 g Minis, fitting a Plus battery makes the aircraft heavier than 250 g, which can change which CASA rules apply. Check the current rules before you fly."
+      }
+    ]
+  },
+  {
+    "id": "post-73",
+    "slug": "best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs",
+    "intent": "commercial",
+    "title": "Best Drone Accessories in Australia: What to Buy First for Your DJI Drone, With Kit Costs by Model",
+    "metaTitle": "Best Drone Accessories Australia: What to Buy First",
+    "metaDescription": "Best drone accessories in Australia: what to buy first for DJI Mini, Flip, Neo, Air and Mavic drones, with batteries, hubs, propellers, ND filters and costs.",
+    "subtitle": "The accessories worth buying first for six DJI drones, from spare batteries and hubs to propellers, guards, ND filters and covers, with what each kit costs.",
+    "date": "December 2026",
+    "dateISO": "2026-12-18",
+    "modifiedISO": "2026-12-18",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Accessories",
+      "Buying Guide",
+      "Best Drones"
+    ],
+    "excerpt": "A spare battery and hub come first, then propellers, protection and ND filters. We price a starter accessory kit for six DJI drones and show that accessories cost 17% of a Mini 5 Pro but 57% of a Neo 2.",
+    "image": "/images/blog-drone-accessories-guide.webp",
+    "imageAlt": "DJI Air 3S ND filter set, DJI Mini 4 Pro propeller guard and DJI Mavic 3 Pro storage cover",
+    "relatedProducts": [
+      "dji-air-3s-nd-filter-set-nd8-32-128",
+      "dji-mini-4-pro-360-propeller-guard",
+      "dji-mavic-3-pro-storage-cover",
+      "dji-air-3-series-low-noise-propellers"
+    ],
+    "targetKeywords": [
+      "drone accessories australia",
+      "dji drone accessories",
+      "best drone accessories",
+      "drone propellers",
+      "dji nd filters",
+      "drone bag"
+    ],
+    "wordCount": 1399,
+    "faq": [
+      {
+        "q": "What are the best drone accessories to buy first?",
+        "a": "A spare battery and a charging hub, then a spare set of propellers. After that, a propeller guard or cover, ND filters and a bag."
+      },
+      {
+        "q": "How much do drone accessories cost?",
+        "a": "A starter kit of a battery, hub and propellers is $187 for a Flip or Mini 5 Pro and $232 for a Neo 2. An Air 3S kit with ND filters is $546 (calculated)."
+      },
+      {
+        "q": "How much are DJI propellers?",
+        "a": "From $8 for the Neo to $39 for the Air 3 series low-noise set. Most are $19 to $29."
+      },
+      {
+        "q": "Do I need ND filters?",
+        "a": "They help in bright light by letting you use a slower shutter speed for smoother video. We list sets for the Air 3S at $159 and the Mavic 3 Pro at $229."
+      },
+      {
+        "q": "Does my Fly More Combo include a bag?",
+        "a": "The Flip, Air 3 and Mini 4 Pro Fly More Combos include a shoulder bag according to our product pages, so check yours before buying one."
+      }
+    ]
+  },
+  {
     "id": "post-70",
     "slug": "buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings",
     "intent": "transactional",
@@ -96,7 +215,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip vs neo",
       "neo 2 or flip"
     ],
-    "wordCount": 1461,
+    "wordCount": 1476,
     "faq": [
       {
         "q": "Is the DJI Flip better than the Neo 2?",
@@ -273,7 +392,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3 vs air 3s",
       "dji air 3 australia"
     ],
-    "wordCount": 1329,
+    "wordCount": 1341,
     "faq": [
       {
         "q": "How much is the DJI Air 3 in Australia?",
@@ -450,7 +569,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1462,
+    "wordCount": 1472,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -509,7 +628,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo vs neo 2",
       "dji neo australia"
     ],
-    "wordCount": 1341,
+    "wordCount": 1353,
     "faq": [
       {
         "q": "How much is the DJI Neo in Australia?",
@@ -627,7 +746,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1856,
+    "wordCount": 1866,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -686,7 +805,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 3 pro vs mavic 4 pro",
       "mavic 3 pro australia"
     ],
-    "wordCount": 1464,
+    "wordCount": 1477,
     "faq": [
       {
         "q": "How much is the DJI Mavic 3 Pro in Australia?",
@@ -1159,7 +1278,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 vs mini 4 pro",
       "dji mini 3 price in australia"
     ],
-    "wordCount": 1584,
+    "wordCount": 1596,
     "faq": [
       {
         "q": "How much is the DJI Mini 3 Fly More Combo in Australia?",
@@ -2576,7 +2695,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 4 pro fly more combo best price",
       "dji mini 3 pro vs mini 4 pro"
     ],
-    "wordCount": 1890,
+    "wordCount": 1903,
     "faq": [
       {
         "q": "How much does the DJI Mini 4 Pro cost in Australia?",
@@ -2748,7 +2867,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1768,
+    "wordCount": 1780,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -2921,7 +3040,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2073,
+    "wordCount": 2086,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -4045,10 +4164,9 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
     "targetKeywords": [
       "dji battery",
       "dji charger",
-      "dji drone battery",
       "drone parts"
     ],
-    "wordCount": 1625,
+    "wordCount": 1653,
     "faq": [
       {
         "q": "Can I use a Mavic 3 battery in a Mavic 4 Pro?",
