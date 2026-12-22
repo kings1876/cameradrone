@@ -2,7 +2,7 @@
 
 ### Blog batch report
 Created:   2026-11-26
-Last run:  2026-12-18 (posts 48-73)
+Last run:  2026-12-22 (posts 48-75)
 Cadence:   one-off per batch (run after every blog batch, per the global CLAUDE.md)
 
 Metrics:
