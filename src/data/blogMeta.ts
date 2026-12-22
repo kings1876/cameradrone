@@ -3,6 +3,125 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-74",
+    "slug": "buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead",
+    "intent": "transactional",
+    "title": "Buy a DJI Phantom 4 in Australia: Phantom 4 Pro RTK SE Price, Multispectral Versions, RTK Base and What to Buy Instead",
+    "metaTitle": "DJI Phantom 4 Australia: Pro RTK SE Price and Options",
+    "metaDescription": "DJI Phantom 4 in Australia: Pro RTK SE $5,700, Multispectral $9,299, with D-RTK 2 $14,299. See DJI's RTK specs, what each version is for and the alternatives.",
+    "subtitle": "Which DJI Phantom 4 aircraft we list, what each costs, what DJI publishes for the Phantom 4 RTK and how the range compares with newer survey and mapping drones.",
+    "date": "December 2026",
+    "dateISO": "2026-12-22",
+    "modifiedISO": "2026-12-22",
+    "readTime": "10 min read",
+    "author": "Enterprise Systems Specialist",
+    "tags": [
+      "Enterprise Drones",
+      "Buying Guide",
+      "Mapping"
+    ],
+    "excerpt": "We list the DJI Phantom 4 Pro RTK SE at $5,700, the Phantom 4 Multispectral at $9,299 and the Multispectral with a D-RTK 2 station at $14,299. We set out DJI's published RTK figures, what each version is for and which newer drones to compare.",
+    "image": "/images/blog-dji-phantom-4-guide.webp",
+    "imageAlt": "DJI Phantom 4 Pro RTK SE, DJI Phantom 4 Multispectral and the Multispectral with D-RTK 2",
+    "relatedProducts": [
+      "dji-phantom-4-pro-rtk-se",
+      "dji-phantom-4-multispectral",
+      "dji-phantom-4-multispectral-drtk2",
+      "d-rtk-3-multifunctional-station"
+    ],
+    "targetKeywords": [
+      "dji phantom 4",
+      "dji phantom 4 pro",
+      "phantom 4 rtk",
+      "dji phantom 4 pro rtk",
+      "dji phantom 4 rtk price",
+      "dji phantom 4 australia",
+      "dji d-rtk 2"
+    ],
+    "wordCount": 1383,
+    "faq": [
+      {
+        "q": "How much is the DJI Phantom 4 in Australia?",
+        "a": "We list the Phantom 4 Pro RTK SE at $5,700, the Phantom 4 Multispectral at $9,299 and the Multispectral with the D-RTK 2 station at $14,299. Shipping is free."
+      },
+      {
+        "q": "How accurate is the Phantom 4 RTK?",
+        "a": "DJI lists an RTK positioning accuracy of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically. Map accuracy also depends on the flight and processing."
+      },
+      {
+        "q": "How long does the Phantom 4 RTK fly?",
+        "a": "DJI rates it at about 30 minutes. The Phantom 4 Multispectral is about 27 minutes."
+      },
+      {
+        "q": "Do you sell the Phantom 4 Pro?",
+        "a": "We list the RTK SE and Multispectral versions. For a consumer camera drone, see our best camera drone guide."
+      },
+      {
+        "q": "Is there a newer drone than the Phantom 4 RTK?",
+        "a": "The Mavic 3 Enterprise and Matrice 4E fly up to 45 and 49 minutes and weigh less. The Mavic 3 Multispectral replaces the Phantom 4 Multispectral at a lower price."
+      }
+    ]
+  },
+  {
+    "id": "post-75",
+    "slug": "best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs",
+    "intent": "commercial",
+    "title": "Best RTK Drone in Australia (2026): Mavic 3 Enterprise, Matrice 4E, Phantom 4 RTK and Zenmuse P1 Compared With Setup Costs",
+    "metaTitle": "Best RTK Drone Australia 2026: DJI Options Compared",
+    "metaDescription": "Best RTK drone in Australia? Compare the Phantom 4 RTK SE, Mavic 3 Enterprise, Matrice 4E and Zenmuse P1 on price, flight time and full setup cost with a base.",
+    "subtitle": "Five RTK drones compared on price, flight time, weight, accuracy and the full cost of a working RTK setup with a base station.",
+    "date": "December 2026",
+    "dateISO": "2026-12-22",
+    "modifiedISO": "2026-12-22",
+    "readTime": "10 min read",
+    "author": "Enterprise Systems Specialist",
+    "tags": [
+      "Enterprise Drones",
+      "Buying Guide",
+      "Mapping"
+    ],
+    "excerpt": "The cheapest RTK mapping drone we list is the Phantom 4 Pro RTK SE at $5,700, but a Mavic 3 Enterprise with a base station comes to $8,829 before the RTK module. We compare five RTK drones on price, flight time and full setup cost.",
+    "image": "/images/blog-best-rtk-drone-guide.webp",
+    "imageAlt": "DJI Mavic 3 Enterprise, DJI Matrice 4 Enterprise and DJI Phantom 4 Pro RTK SE RTK drones",
+    "relatedProducts": [
+      "dji-mavic-3-enterprise",
+      "dji-matrice-4-enterprise",
+      "dji-phantom-4-pro-rtk-se",
+      "d-rtk-3-multifunctional-station"
+    ],
+    "targetKeywords": [
+      "rtk drone",
+      "best rtk drone",
+      "rtk drone australia",
+      "drone with rtk",
+      "rtk mapping drone",
+      "rtk survey drone australia"
+    ],
+    "wordCount": 1367,
+    "faq": [
+      {
+        "q": "What is the best RTK drone in Australia?",
+        "a": "It depends on the site size. The Mavic 3 Enterprise at $6,049 suits small and medium sites, the Matrice 4E at $7,395 flies up to 49 minutes, and the Zenmuse P1 on a Matrice 400 suits large sites."
+      },
+      {
+        "q": "What is the cheapest RTK drone?",
+        "a": "The Phantom 4 Pro RTK SE at $5,700 is the lowest-priced RTK aircraft we list. A Mavic 3 Enterprise with a base station and pole kit comes to $8,829 before the RTK module (calculated)."
+      },
+      {
+        "q": "How accurate is an RTK drone?",
+        "a": "DJI lists an RTK fix of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically on its RTK aircraft. The finished map's accuracy also depends on the camera, flight and processing."
+      },
+      {
+        "q": "Do I need a base station for RTK?",
+        "a": "A base station or a correction network gives the best results. We list the D-RTK 3 station at $2,320 and a pole and tripod kit at $460."
+      },
+      {
+        "q": "Which RTK drone flies longest?",
+        "a": "The Matrice 4E is rated at up to 49 minutes and the Mavic 3 Enterprise at up to 45 minutes. The Phantom 4 RTK is about 30 minutes."
+      }
+    ]
+  },
+  {
     "id": "post-72",
     "slug": "buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums",
     "intent": "transactional",
@@ -864,7 +983,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 3e worry free combo",
       "mavic 3 enterprise vs mavic 3t"
     ],
-    "wordCount": 1347,
+    "wordCount": 1374,
     "faq": [
       {
         "q": "How much does a DJI Mavic 3 Enterprise cost in Australia?",
@@ -982,7 +1101,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "rtk survey drone",
       "survey drone price australia"
     ],
-    "wordCount": 1583,
+    "wordCount": 1607,
     "faq": [
       {
         "q": "How much does a survey drone cost in Australia?",
@@ -2399,7 +2518,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "micasense rededge p",
       "ndvi drone"
     ],
-    "wordCount": 1387,
+    "wordCount": 1416,
     "faq": [
       {
         "q": "How much is a multispectral drone in Australia?",
@@ -2924,7 +3043,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji matrice 4",
       "matrice 30"
     ],
-    "wordCount": 1556,
+    "wordCount": 1569,
     "faq": [
       {
         "q": "How much does a DJI Matrice cost in Australia?",
@@ -4291,7 +4410,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "commercial drones for sale",
       "drone mapping near me"
     ],
-    "wordCount": 1736,
+    "wordCount": 1748,
     "faq": [
       {
         "q": "What is the best DJI enterprise drone for inspection?",

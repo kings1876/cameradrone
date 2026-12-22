@@ -1552,7 +1552,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Mavic 3 Thermal', '1/2-inch CMOS, 48 MP (8000×6000)', '1/2-inch CMOS, 12 MP', '640×512']
         ]
       } },
-      'Both Matrice 4 models also carry a laser rangefinder that DJI lists at up to 1,800 m on a 20% reflectivity target. The DJI specification pages list no ingress protection rating for the Matrice 4 series aircraft or the Mavic 3 Enterprise, so if you work in rain or dust, compare the weather rating on the [Matrice 30T](/product/dji-matrice-30t) before you buy.',
+      'Both Matrice 4 models also carry a laser rangefinder that DJI lists at up to 1,800 m on a 20% reflectivity target. The DJI specification pages list no ingress protection rating for the Matrice 4 series aircraft or the Mavic 3 Enterprise, so if you work in rain or dust, compare the weather rating on the [Matrice 30T](/product/dji-matrice-30t) before you buy. For the Phantom 4 range, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead).',
       { h2: 'What each starting point costs' },
       'This table lists our current prices, so you can see what a thermal camera, a combo or a dock adds. Prices are in Australian dollars.',
       { table: {
@@ -2440,7 +2440,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Matrice 4 series: mapping and thermal in a 1.2 kg airframe` },
-      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage.`,
+      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage. To compare RTK drones side by side, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
       `The thermal version, the [Matrice 4 Thermal](/product/dji-matrice-4-thermal) at $10,159, adds a 640×512 thermal camera with a sensitivity of 50 mK or better, plus a near-infrared auxiliary light for night work. It suits public safety, search and rescue and inspection crews who work day and night. The [Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo) at $11,248 adds Care Enterprise coverage and extra batteries.`,
       { h2: `DJI Matrice 30 series: the weather-resistant all-rounder` },
       `The [Matrice 30](/product/dji-matrice-30) at $10,989 is the aircraft to choose when the weather will not cooperate. It carries an IP55 rating, operates from -20°C to 50°C and folds into a backpack case, with a 12 MP wide camera, a 48 MP zoom camera (5–16× optical) and a laser rangefinder that reaches 1,200 m. Flight time is up to 41 minutes with hot-swappable batteries, and it takes off at about 3.77 kg with batteries. The [Matrice 30T](/product/dji-matrice-30t) at $14,917 adds a 640×512 radiometric thermal camera, which makes it a favourite for firefighting, police, power-line and solar inspection. Both are also sold as Worry-Free combos, covered below.`,
@@ -3068,7 +3068,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Mavic 3 Multispectral: the compact all-in-one at $7,919` },
-      `The [DJI Mavic 3 Multispectral](/product/dji-mavic-3-multispectral) is the lowest-priced complete multispectral drone in our range. It carries four 5 MP multispectral cameras (green, red, red edge and near-infrared) and a 20 MP RGB camera, with built-in RTK for positioning and a sunlight sensor for consistent data. It flies for up to 43 minutes and weighs 951 g. DJI aims it at agronomists, growers and ag service providers who want a compact drone for field scouting and NDVI-style mapping across large properties. It is a good first model to look at. You will find it in the [Mavic 3 Enterprise range](/category/enterprise-drones/dji-mavic-3-enterprise).`,
+      `The [DJI Mavic 3 Multispectral](/product/dji-mavic-3-multispectral) is the lowest-priced complete multispectral drone in our range. It carries four 5 MP multispectral cameras (green, red, red edge and near-infrared) and a 20 MP RGB camera, with built-in RTK for positioning and a sunlight sensor for consistent data. It flies for up to 43 minutes and weighs 951 g. DJI aims it at agronomists, growers and ag service providers who want a compact drone for field scouting and NDVI-style mapping across large properties. It is a good first model to look at. You will find it in the [Mavic 3 Enterprise range](/category/enterprise-drones/dji-mavic-3-enterprise). For the Phantom 4 range and its RTK specifications, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare it with other RTK drones, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
       { h2: `DJI Phantom 4 Multispectral: five bands, ready to fly` },
       `The [DJI Phantom 4 Multispectral](/product/dji-phantom-4-multispectral) at $9,299 is a farming drone with six sensors: one RGB camera and five multispectral cameras covering blue, green, red, red edge and near-infrared, at 2 MP each. It has an integrated sunlight sensor and RTK, flies for about 27 minutes and weighs 1,487 g. It suits agronomists and growers who want field-level NDVI and crop stress maps from a single, ready-to-fly aircraft. The [Phantom 4 Multispectral DRTK2](/product/dji-phantom-4-multispectral-drtk2) at $14,299 adds the D-RTK 2 mobile station for centimetre-level accuracy, which matters for repeat surveys. Ask for a quote to confirm the current bundle contents. Browse the [Phantom 4 range](/category/enterprise-drones/dji-phantom-4).`,
       { h2: `Multispectral sensors for your own aircraft` },
@@ -6056,7 +6056,7 @@ export const BLOG_POSTS: BlogPost[] = [
       } },
       { img: { src: '/images/blog-survey-drone-guide-inline-1.webp', alt: `DJI Mavic 3E Worry-Free Plus Combo survey drone`, caption: `The Mavic 3 Enterprise is the lowest-cost route to an RTK mapping aircraft.` } },
       { h2: `Positioning accuracy is not map accuracy` },
-      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points.`,
+      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points. For the older Phantom 4 RTK, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare every RTK aircraft, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
       { h2: `Ground sample distance with the Zenmuse P1` },
       `Ground sample distance (GSD) is the size of one pixel on the ground. It equals pixel size times flight height divided by focal length. With the P1's 4.4 µm pixels, these are the GSDs for each lens (calculated).`,
       { table: {
@@ -6291,7 +6291,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 3 Multispectral](/product/dji-mavic-3-multispectral)', '$7,919', 'The multispectral aircraft']
         ]
       } },
-      `The Plus Combo is $2,230 more than the Basic Combo (calculated), so ask us what the extra money buys before you choose. The thermal Mavic 3T is $2,200 more than the 3E and the Mavic 3M is $1,870 more (both calculated).`,
+      `The Plus Combo is $2,230 more than the Basic Combo (calculated), so ask us what the extra money buys before you choose. The thermal Mavic 3T is $2,200 more than the 3E and the Mavic 3M is $1,870 more (both calculated). For the Phantom 4 RTK it replaces, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare it with other RTK drones, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
       { img: { src: '/images/blog-mavic-3-enterprise-guide-inline-2.webp', alt: `DJI Mavic 3E Worry-Free Basic Combo and DJI Mavic 3 Enterprise Battery Kit`, caption: `The Basic Combo and the Battery Kit are the two starting points for a working kit.` } },
       { h2: `RTK module and speaker` },
       `Two accessories turn the 3E into a mapping or public-safety tool. The RTK module weighs 24 g and gives an RTK fix of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically, which is what you need for survey work with a base station. The speaker weighs 85 g, produces up to 110 dB at 1 m and broadcasts messages over about 100 m at 70 dB. Together they weigh 109 g, which fits within the 135 g between the aircraft's 915 g and DJI's 1,050 g maximum takeoff weight (calculated). We do not list the RTK module and speaker as separate items, so ask us for them when you quote. For the base station, see our [survey drone buying guide](/blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices), which prices a [D-RTK 3 station](/product/d-rtk-3-multifunctional-station) and [pole kit](/product/d-rtk-3-survey-pole-and-tripod-kit).`,
@@ -7651,5 +7651,195 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['drone accessories australia', 'dji drone accessories', 'best drone accessories', 'drone propellers', 'dji nd filters', 'drone bag']
+  },
+  {
+    id: 'post-74',
+    slug: 'buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead',
+    intent: 'transactional',
+    title: `Buy a DJI Phantom 4 in Australia: Phantom 4 Pro RTK SE Price, Multispectral Versions, RTK Base and What to Buy Instead`,
+    metaTitle: `DJI Phantom 4 Australia: Pro RTK SE Price and Options`,
+    metaDescription: `DJI Phantom 4 in Australia: Pro RTK SE $5,700, Multispectral $9,299, with D-RTK 2 $14,299. See DJI's RTK specs, what each version is for and the alternatives.`,
+    subtitle: `Which DJI Phantom 4 aircraft we list, what each costs, what DJI publishes for the Phantom 4 RTK and how the range compares with newer survey and mapping drones.`,
+    date: 'December 2026',
+    dateISO: '2026-12-22',
+    modifiedISO: '2026-12-22',
+    readTime: '10 min read',
+    author: 'Enterprise Systems Specialist',
+    tags: ['Enterprise Drones', 'Buying Guide', 'Mapping'],
+    excerpt: `We list the DJI Phantom 4 Pro RTK SE at $5,700, the Phantom 4 Multispectral at $9,299 and the Multispectral with a D-RTK 2 station at $14,299. We set out DJI's published RTK figures, what each version is for and which newer drones to compare.`,
+    image: '/images/blog-dji-phantom-4-guide.webp',
+    imageAlt: `DJI Phantom 4 Pro RTK SE, DJI Phantom 4 Multispectral and the Multispectral with D-RTK 2`,
+    relatedProducts: ['dji-phantom-4-pro-rtk-se', 'dji-phantom-4-multispectral', 'dji-phantom-4-multispectral-drtk2', 'd-rtk-3-multifunctional-station'],
+    content: [
+      `If you are looking for a DJI Phantom 4 in Australia, the versions we list are the survey and agriculture aircraft: the [DJI Phantom 4 Pro RTK SE at $5,700](/product/dji-phantom-4-pro-rtk-se), the [DJI Phantom 4 Multispectral at $9,299](/product/dji-phantom-4-multispectral) and the [Phantom 4 Multispectral with the D-RTK 2 station at $14,299](/product/dji-phantom-4-multispectral-drtk2). We do not list the consumer Phantom 4 Pro. All prices are in Australian dollars with free express shipping to any Australian address.`,
+      `This guide sets out what DJI publishes for the Phantom 4 RTK, what each version we list is for, what the sums come to and which newer drones to compare before you buy. Where we add a sum, it is labelled calculated. These are quote-led purchases, so use the quote form for the package you need.`,
+      { h2: `DJI Phantom 4 RTK at a glance` },
+      `These are the figures DJI publishes on its [Phantom 4 RTK support page](https://www.dji.com/global/support/product/phantom-4-rtk). Flight times are measured in test conditions, so real flights are shorter. To compare every RTK drone, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
+      { table: {
+        head: ['Specification', 'DJI figure'],
+        rows: [
+          ['Takeoff weight', '1,391 g'],
+          ['Flight time', 'About 30 min'],
+          ['Camera', '1-inch, 20 MP sensor; 4096 x 2160 video at 60 or 30 fps; aperture f/2.8 to f/11'],
+          ['RTK positioning accuracy', '1 cm + 1 ppm horizontal and 1.5 cm + 1 ppm vertical (RMS)'],
+          ['RTK hover accuracy', '±0.1 m vertical and ±0.1 m horizontal with RTK working'],
+          ['First RTK fix', 'Under 50 seconds'],
+          ['Speed', '50 km/h in P-mode and 58 km/h in A-mode'],
+          ['Controller screen', '5.5-inch, 1080p, 1,000 cd/m2'],
+          ['Operating temperature', '0 °C to 40 °C']
+        ]
+      } },
+      `DJI explains that 1 ppm means the error grows by 1 mm for every 1 km the aircraft moves from the base. DJI also lists a camera that is individually corrected before delivery and outputs the lens distortion parameters in the photo's metadata, which helps photogrammetry software. The Phantom 4 RTK uses the same camera as the Phantom 4 Pro and can be told apart by the white cap on top.`,
+      { img: { src: '/images/blog-dji-phantom-4-guide-inline-1.webp', alt: `DJI Phantom 4 Pro RTK SE survey drone`, caption: `The Phantom 4 Pro RTK SE is the survey and mapping version.` } },
+      { h2: `DJI Phantom 4 versions and prices` },
+      { table: {
+        head: ['Aircraft', 'Price (AUD)', 'What it is for'],
+        rows: [
+          ['[DJI Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se)', '$5,700', 'Survey and mapping with a 1-inch 20 MP camera and RTK positioning'],
+          ['[DJI Phantom 4 Multispectral](/product/dji-phantom-4-multispectral)', '$9,299', 'Crop health maps with one RGB and five multispectral cameras'],
+          ['[DJI Phantom 4 Multispectral DRTK2](/product/dji-phantom-4-multispectral-drtk2)', '$14,299', 'The Multispectral with the D-RTK 2 mobile station']
+        ]
+      } },
+      `The Multispectral costs $3,599 more than the Pro RTK SE (calculated), and the version with the D-RTK 2 station adds $5,000 more (calculated), so the station is the largest single add-on. Ask us to confirm the current contents of the bundle when you quote.`,
+      { h2: `Phantom 4 Multispectral for crop monitoring` },
+      `The Phantom 4 Multispectral carries six sensors: one RGB camera and five multispectral cameras covering blue, green, red, red edge and near-infrared, at 2 MP each. It has an integrated sunlight sensor and RTK, flies for about 27 minutes and weighs 1,487 g. It suits agronomists and growers who want field-level NDVI and crop stress maps. Our [multispectral drone guide](/blog/buy-multispectral-drone-camera-australia-mavic-3m-phantom-4-micasense-prices) compares it with the Mavic 3 Multispectral and sensor kits.`,
+      { img: { src: '/images/blog-dji-phantom-4-guide-inline-2.webp', alt: `Phantom 4 integration kit for Parrot Sequoia and for RedEdge-MX`, caption: `Integration kits mount a third-party multispectral sensor on a Phantom 4.` } },
+      `If you already own a Phantom 4, integration kits mount a third-party sensor on it: the [kit for the Parrot Sequoia is $649](/product/phantom-4-integration-kit-parrot-sequoia) and the [kit for the RedEdge-MX is $930](/product/phantom-4-integration-kit-rededge-mx). Check that the kit fits your exact Phantom 4 model before you order.`,
+      { h2: `RTK base stations` },
+      `RTK needs corrections from a base station or a network. The base station we list for survey work is the [D-RTK 3 Multifunctional Station at $2,320](/product/d-rtk-3-multifunctional-station), with a [survey pole and tripod kit at $460](/product/d-rtk-3-survey-pole-and-tripod-kit), which come to $2,780 together (calculated). The D-RTK 2 station in the DRTK2 bundle is a separate item, so confirm compatibility with your aircraft and software when you ask for a quote.`,
+      { img: { src: '/images/blog-dji-phantom-4-guide-inline-3.webp', alt: `DJI D-RTK 3 Multifunctional Station and survey pole and tripod kit`, caption: `A base station and a pole or tripod give the aircraft RTK corrections on site.` } },
+      { h2: `Phantom 4 RTK vs newer mapping drones` },
+      `The Phantom 4 RTK is a proven design, but newer aircraft fly longer and weigh less.`,
+      { table: {
+        head: ['', 'Phantom 4 Pro RTK SE', 'Mavic 3 Enterprise', 'Matrice 4E'],
+        rows: [
+          ['Price (AUD)', '[$5,700](/product/dji-phantom-4-pro-rtk-se)', '[$6,049](/product/dji-mavic-3-enterprise)', '[$7,395](/product/dji-matrice-4-enterprise)'],
+          ['Camera', '1-inch, 20 MP', '4/3 CMOS, 20 MP, mechanical shutter', '4/3 CMOS, 20 MP, mechanical shutter'],
+          ['Flight time', 'About 30 min', 'Up to 45 min', 'Up to 49 min'],
+          ['Weight', '1,391 g', '915 g', '1,219 g'],
+          ['RTK accuracy', '1 cm + 1 ppm horizontal', '1 cm + 1 ppm horizontal with the RTK module', '1 cm + 1 ppm horizontal']
+        ]
+      } },
+      `The Mavic 3 Enterprise costs $349 more than the Phantom 4 Pro RTK SE (calculated) and flies 15 minutes longer (calculated), but needs the RTK module for centimetre positioning. The Mavic 3 Multispectral at $7,919 is $1,380 less than the Phantom 4 Multispectral (calculated) and flies up to 43 minutes against about 27 (calculated). Read our [survey drone guide](/blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices) and [Mavic 3 Enterprise guide](/blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m) for the setup costs.`,
+      { h2: `Compatibility and handling notes` },
+      `DJI's support page adds a few practical points for the Phantom 4 RTK. The aircraft has sinusoidal FOC speed controllers that DJI says give better noise control than the Phantom 4 Pro, its propellers can be used on a Phantom 4 Pro, and the Phantom 4 Pro ND filter fits its camera. DJI lists a service ceiling of 6,000 m, ascent at 6 m/s in automatic flight, and an operating range of 0 to 40 degrees. The controller's screen is 5.5 inches at 1,000 cd/m2, which is more than twice as bright as a typical phone, so you can read a flight plan in direct sun. These details matter when you choose spares and plan field days.`,
+      { h2: `Which Phantom 4 or alternative should you buy?` },
+      { ul: [
+        `**Survey and mapping on a budget:** the [Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se) at $5,700.`,
+        `**Crop health maps:** the [Phantom 4 Multispectral](/product/dji-phantom-4-multispectral) at $9,299.`,
+        `**Longer flights and lower weight for mapping:** the [Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049.`,
+        `**A lower-priced multispectral drone:** the [Mavic 3 Multispectral](/product/dji-mavic-3-multispectral) at $7,919.`,
+        `**A consumer camera drone:** see our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography).`
+      ] },
+      { h2: `Before you fly commercially` },
+      `At more than 1 kg the Phantom 4 RTK is well above 250 g, so check [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules) and the registration requirements before you fly. Commercial survey and agricultural work has extra requirements, including operator accreditation and certificates. Our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq) summarise the main points.`,
+      { h2: `Related equipment` },
+      `Browse every [DJI Phantom 4 product](/category/enterprise-drones/dji-phantom-4), plus [enterprise accessories](/category/enterprise-drones/enterprise-accessories) and [multispectral cameras](/category/cameras-sensors/multispectral-cameras).`,
+      { h2: `Get a free quote on a DJI Phantom 4` },
+      `Tell us whether you want the Pro RTK SE or a Multispectral, whether you need a base station and what you map or monitor, and we will confirm the package contents, availability and freight and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI Phantom 4 in Australia?`, a: `We list the Phantom 4 Pro RTK SE at $5,700, the Phantom 4 Multispectral at $9,299 and the Multispectral with the D-RTK 2 station at $14,299. Shipping is free.` },
+        { q: `How accurate is the Phantom 4 RTK?`, a: `DJI lists an RTK positioning accuracy of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically. Map accuracy also depends on the flight and processing.` },
+        { q: `How long does the Phantom 4 RTK fly?`, a: `DJI rates it at about 30 minutes. The Phantom 4 Multispectral is about 27 minutes.` },
+        { q: `Do you sell the Phantom 4 Pro?`, a: `We list the RTK SE and Multispectral versions. For a consumer camera drone, see our best camera drone guide.` },
+        { q: `Is there a newer drone than the Phantom 4 RTK?`, a: `The Mavic 3 Enterprise and Matrice 4E fly up to 45 and 49 minutes and weigh less. The Mavic 3 Multispectral replaces the Phantom 4 Multispectral at a lower price.` }
+      ] }
+    ],
+    targetKeywords: ['dji phantom 4', 'dji phantom 4 pro', 'phantom 4 rtk', 'dji phantom 4 pro rtk', 'dji phantom 4 rtk price', 'dji phantom 4 australia', 'dji d-rtk 2']
+  },
+  {
+    id: 'post-75',
+    slug: 'best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs',
+    intent: 'commercial',
+    title: `Best RTK Drone in Australia (2026): Mavic 3 Enterprise, Matrice 4E, Phantom 4 RTK and Zenmuse P1 Compared With Setup Costs`,
+    metaTitle: `Best RTK Drone Australia 2026: DJI Options Compared`,
+    metaDescription: `Best RTK drone in Australia? Compare the Phantom 4 RTK SE, Mavic 3 Enterprise, Matrice 4E and Zenmuse P1 on price, flight time and full setup cost with a base.`,
+    subtitle: `Five RTK drones compared on price, flight time, weight, accuracy and the full cost of a working RTK setup with a base station.`,
+    date: 'December 2026',
+    dateISO: '2026-12-22',
+    modifiedISO: '2026-12-22',
+    readTime: '10 min read',
+    author: 'Enterprise Systems Specialist',
+    tags: ['Enterprise Drones', 'Buying Guide', 'Mapping'],
+    excerpt: `The cheapest RTK mapping drone we list is the Phantom 4 Pro RTK SE at $5,700, but a Mavic 3 Enterprise with a base station comes to $8,829 before the RTK module. We compare five RTK drones on price, flight time and full setup cost.`,
+    image: '/images/blog-best-rtk-drone-guide.webp',
+    imageAlt: `DJI Mavic 3 Enterprise, DJI Matrice 4 Enterprise and DJI Phantom 4 Pro RTK SE RTK drones`,
+    relatedProducts: ['dji-mavic-3-enterprise', 'dji-matrice-4-enterprise', 'dji-phantom-4-pro-rtk-se', 'd-rtk-3-multifunctional-station'],
+    content: [
+      `The best RTK drone depends on the size of your sites and the accuracy you need. RTK stands for real-time kinematic positioning: the drone corrects its position with signals from a base station or a network, which DJI rates at about 1 cm horizontally and 1.5 cm vertically on its RTK aircraft. We list five RTK options in Australian dollars with free express shipping, and this guide compares them on price, flight time, weight and the full cost of a working setup.`,
+      `Figures come from DJI's published specifications as set out in our individual guides, and the sums we add are labelled calculated. These are quote-led purchases, so use the quote form for your package.`,
+      { h2: `Best RTK drones in Australia at a glance` },
+      { table: {
+        head: ['Aircraft', 'Price (AUD)', 'Flight time', 'Weight', 'RTK accuracy (DJI)'],
+        rows: [
+          ['[DJI Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se)', '$5,700', 'About 30 min', '1,391 g', '1 cm + 1 ppm horizontal, 1.5 cm + 1 ppm vertical'],
+          ['[DJI Mavic 3 Enterprise](/product/dji-mavic-3-enterprise)', '$6,049', 'Up to 45 min', '915 g', 'Same, with the RTK module'],
+          ['[DJI Matrice 4E](/product/dji-matrice-4-enterprise)', '$7,395', 'Up to 49 min', '1,219 g', 'Same'],
+          ['[DJI Mavic 3 Multispectral](/product/dji-mavic-3-multispectral)', '$7,919', 'Up to 43 min', '951 g', 'Built-in RTK'],
+          ['[Zenmuse P1 on a Matrice 400](/product/dji-zenmuse-p1)', '$11,400 plus $18,550', 'Up to 59 min (with an H30T payload)', '9,740 g with batteries', 'Same, with a full-frame 45 MP camera']
+        ]
+      } },
+      `Flight times are DJI's rated figures measured in test conditions. The patterns are clear. The Phantom 4 is the cheapest to buy but the shortest in the air. The Mavic 3 Enterprise is the lightest and the lowest-priced current aircraft. The Matrice 4E adds flight time and a faster photo interval. And the Zenmuse P1 on a Matrice 400 is the large-site, finest-detail option at a much higher price.`,
+      { h2: `Best low-cost RTK drone: DJI Phantom 4 Pro RTK SE` },
+      `At $5,700 the [Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se) is the lowest-priced RTK aircraft we list. DJI lists a 1-inch, 20 MP camera, about 30 minutes of flight and a first RTK fix in under 50 seconds. It is a proven design, but it weighs 1,391 g and flies for 15 minutes less than the Mavic 3 Enterprise (calculated). See our [Phantom 4 guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead).`,
+      { img: { src: '/images/blog-best-rtk-drone-guide-inline-3.webp', alt: `DJI Phantom 4 Pro RTK SE and DJI Mavic 3 Enterprise`, caption: `The Phantom 4 Pro RTK SE is the lower-priced option; the Mavic 3 Enterprise is lighter and flies longer.` } },
+      { h2: `Best RTK drone for small and medium sites: DJI Mavic 3 Enterprise` },
+      `The [Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049 has a 4/3, 20 MP camera with a mechanical shutter, flies up to 45 minutes and weighs 915 g. The RTK module weighs 24 g and gives the 1 cm + 1 ppm horizontal fix, so ask us about it when you quote. Read our [Mavic 3 Enterprise guide](/blog/buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m).`,
+      { h2: `Best all-round RTK drone: DJI Matrice 4E` },
+      `The [Matrice 4E](/product/dji-matrice-4-enterprise) at $7,395 has the same 4/3, 20 MP camera, up to 49 minutes of flight and a 0.5 second minimum photo interval, which lets it fly faster over a site. It costs $1,346 more than the Mavic 3 Enterprise (calculated). See our [Matrice guide](/blog/buy-dji-matrice-australia-matrice-4-30-400-compared-by-price).`,
+      { h2: `Best RTK drone for crop mapping: DJI Mavic 3 Multispectral` },
+      `The [Mavic 3 Multispectral](/product/dji-mavic-3-multispectral) at $7,919 carries four multispectral cameras and a 20 MP RGB camera with built-in RTK, flies up to 43 minutes and weighs 951 g. It costs $1,380 less than the Phantom 4 Multispectral (calculated). Our [multispectral drone guide](/blog/buy-multispectral-drone-camera-australia-mavic-3m-phantom-4-micasense-prices) explains the sensors.`,
+      { img: { src: '/images/blog-best-rtk-drone-guide-inline-1.webp', alt: `DJI Mavic 3 Multispectral and DJI Mavic 3 Enterprise battery kit`, caption: `The Mavic 3 Multispectral has built-in RTK; the Mavic 3 Enterprise battery kit is $990.` } },
+      { h2: `The full cost of an RTK setup` },
+      `An RTK drone needs a base station for the best results. The setups below add the D-RTK 3 station and a pole and tripod kit, which come to $2,780 together (calculated).`,
+      { table: {
+        head: ['Setup', 'What is in it', 'Total (AUD, calculated)'],
+        rows: [
+          ['Mavic 3 Enterprise with an RTK base', 'Aircraft $6,049 plus base and pole kit $2,780', '$8,829 before the RTK module'],
+          ['Matrice 4E with an RTK base', 'Aircraft $7,395 plus base and pole kit $2,780', '$10,175'],
+          ['Matrice 4E Plus Combo with an RTK base', 'Plus Combo $8,360 plus base and pole kit $2,780', '$11,140'],
+          ['Zenmuse P1 on a Matrice 400 with a base', 'P1 $11,400, Matrice 400 Plus Combo $18,550 and base $2,780', '$32,730']
+        ]
+      } },
+      `The base is the [D-RTK 3 Multifunctional Station at $2,320](/product/d-rtk-3-multifunctional-station) and the [pole and tripod kit at $460](/product/d-rtk-3-survey-pole-and-tripod-kit). The Phantom 4 uses its own base station choices, so confirm compatibility when you quote.`,
+      { img: { src: '/images/blog-best-rtk-drone-guide-inline-2.webp', alt: `DJI D-RTK 3 Multifunctional Station and survey pole and tripod kit`, caption: `The base station is $2,320 and the pole and tripod kit is $460.` } },
+      { h2: `What RTK does and does not guarantee` },
+      `RTK tells the aircraft where it is to about a centimetre, and that is the accuracy of the aircraft's position, not of the finished map. The map also depends on the camera, the flight height, the overlap between photos and the processing. DJI lists a tested absolute accuracy for the Zenmuse P1 of 3 cm horizontally and 5 cm vertically, at a 3 cm ground sample distance, a 15 m/s flight speed and 75% front and 55% side overlap. The lens matters as well, because a longer lens gives finer detail at the same height. At the 120 m CASA height limit, the ground sample distance for the P1 is:`,
+      { table: {
+        head: ['P1 lens', 'Ground sample distance at 120 m'],
+        rows: [
+          ['24 mm', '2.20 cm'],
+          ['35 mm', '1.51 cm'],
+          ['50 mm', '1.06 cm']
+        ]
+      } },
+      `A 50 mm lens gives roughly half the ground sample distance of a 24 mm lens at the same height (calculated), but each photo covers less ground, so the flight takes longer. Ask us which lens is in the package when you quote.`,
+      { h2: `Which RTK drone should you choose?` },
+      { ul: [
+        `**The lowest price:** the [Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se) at $5,700.`,
+        `**The lightest and lowest-priced current aircraft:** the [Mavic 3 Enterprise](/product/dji-mavic-3-enterprise) at $6,049.`,
+        `**More flight time and a faster photo interval:** the [Matrice 4E](/product/dji-matrice-4-enterprise) at $7,395.`,
+        `**Crop health maps:** the [Mavic 3 Multispectral](/product/dji-mavic-3-multispectral) at $7,919.`,
+        `**Large sites and the finest detail:** the [Zenmuse P1](/product/dji-zenmuse-p1) on a Matrice 400.`
+      ] },
+      { h2: `Before you fly commercially` },
+      `RTK aircraft are used for commercial survey, mapping and agricultural work, which has extra requirements beyond CASA's standard conditions. Check [CASA's drone safety rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), our [guide to registering a drone in Australia](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq), and plan training before the aircraft arrives. For the detailed survey set-ups, read our [survey drone guide](/blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices).`,
+      { h2: `Related equipment` },
+      `Browse every [enterprise accessory](/category/enterprise-drones/enterprise-accessories), [DJI Matrice aircraft](/category/enterprise-drones/dji-matrice), [Mavic 3 Enterprise aircraft](/category/enterprise-drones/dji-mavic-3-enterprise) and [Phantom 4 product](/category/enterprise-drones/dji-phantom-4).`,
+      { h2: `Get a free quote on an RTK drone setup` },
+      `Tell us what you map, the size of your sites and the accuracy you need, and we will recommend an aircraft, camera and base station and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars, and Western Australian addresses typically arrive in 2 to 4 business days. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. You can place an order through the [order form](/order), request a quote on the [quote page](/quote) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `What is the best RTK drone in Australia?`, a: `It depends on the site size. The Mavic 3 Enterprise at $6,049 suits small and medium sites, the Matrice 4E at $7,395 flies up to 49 minutes, and the Zenmuse P1 on a Matrice 400 suits large sites.` },
+        { q: `What is the cheapest RTK drone?`, a: `The Phantom 4 Pro RTK SE at $5,700 is the lowest-priced RTK aircraft we list. A Mavic 3 Enterprise with a base station and pole kit comes to $8,829 before the RTK module (calculated).` },
+        { q: `How accurate is an RTK drone?`, a: `DJI lists an RTK fix of 1 cm + 1 ppm horizontally and 1.5 cm + 1 ppm vertically on its RTK aircraft. The finished map's accuracy also depends on the camera, flight and processing.` },
+        { q: `Do I need a base station for RTK?`, a: `A base station or a correction network gives the best results. We list the D-RTK 3 station at $2,320 and a pole and tripod kit at $460.` },
+        { q: `Which RTK drone flies longest?`, a: `The Matrice 4E is rated at up to 49 minutes and the Mavic 3 Enterprise at up to 45 minutes. The Phantom 4 RTK is about 30 minutes.` }
+      ] }
+    ],
+    targetKeywords: ['rtk drone', 'best rtk drone', 'rtk drone australia', 'drone with rtk', 'rtk mapping drone', 'rtk survey drone australia']
   }
 ];
