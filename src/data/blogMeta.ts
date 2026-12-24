@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-76",
+    "slug": "buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds",
+    "intent": "transactional",
+    "title": "Buy the DJI Mini 5 Pro Fly More Combo in Australia: RC-N3 vs RC 2 vs Plus, Price and What Each One Adds",
+    "metaTitle": "DJI Mini 5 Pro Fly More Combo Price Australia",
+    "metaDescription": "DJI Mini 5 Pro Fly More Combo from $1,419 in Australia. Compare the RC-N3, RC 2 and Plus versions, battery sums and the 250 g rule before you order.",
+    "subtitle": "Three Fly More versions of the Mini 5 Pro, what each step up costs, how it compares with buying spares yourself and which one to order.",
+    "date": "December 2026",
+    "dateISO": "2026-12-24",
+    "modifiedISO": "2026-12-24",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "DJI Mini 5 Pro",
+      "Buying Guide",
+      "Camera Drones"
+    ],
+    "excerpt": "The DJI Mini 5 Pro Fly More Combo is $1,419 with the RC-N3, $1,699 with the RC 2 and $1,799 as the Plus version. We set out what each step up buys, how it compares with separate spares and when the Plus battery changes the rules.",
+    "image": "/images/blog-mini-5-pro-fly-more-guide.webp",
+    "imageAlt": "DJI Mini 5 Pro, the Mini 5 Pro Fly More Combo Plus and the two-way charging hub",
+    "relatedProducts": [
+      "dji-mini-5-pro-fly-more-combo-dji-rc-n3",
+      "dji-mini-5-pro-fly-more-combo-dji-rc-2",
+      "dji-mini-5-pro-fly-more-combo-plus-dji-rc-2",
+      "dji-mini-5-pro-dji-rc-n3"
+    ],
+    "targetKeywords": [
+      "dji mini 5 pro fly more combo",
+      "dji mini 5 pro fly more combo price",
+      "mini 5 pro fly more combo plus",
+      "dji mini 5 pro rc 2 combo",
+      "dji mini 5 pro combo australia",
+      "mini 5 pro fly more combo rc-n3"
+    ],
+    "wordCount": 1314,
+    "faq": [
+      {
+        "q": "How much is the DJI Mini 5 Pro Fly More Combo in Australia?",
+        "a": "$1,419 with the RC-N3, $1,699 with the DJI RC 2 and $1,799 as the Plus version with the RC 2. Shipping is free."
+      },
+      {
+        "q": "Is the Fly More Combo worth it?",
+        "a": "It adds $300 over the aircraft package. Two spare batteries and a hub bought separately come to $267 (calculated), so confirm the battery count in your quote before comparing."
+      },
+      {
+        "q": "What is the difference between the combo and the Plus combo?",
+        "a": "The Plus combo uses Plus batteries and costs $100 more than the RC 2 combo. With a Plus battery fitted the drone is heavier than 250 g."
+      },
+      {
+        "q": "Should I get the RC-N3 or the RC 2?",
+        "a": "The RC 2 has a built-in screen and costs $280 more inside the combo. The RC-N3 uses your phone as the screen."
+      },
+      {
+        "q": "Can I buy the Plus battery later?",
+        "a": "Yes. The Mini 5 Pro Plus battery is $149 on its own, and you can swap between it and the standard battery."
+      }
+    ]
+  },
+  {
+    "id": "post-77",
+    "slug": "longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price",
+    "intent": "commercial",
+    "title": "Long Range Drones in Australia (2026): Ten DJI Drones Compared by Video Link, Flight Time and Price",
+    "metaTitle": "Long Range Drone Australia 2026: 10 DJI Compared",
+    "metaDescription": "Which long range drone should you buy in Australia? Ten DJI drones compared by published video link range, flight time and price, plus the CASA sight rule.",
+    "subtitle": "Ten DJI camera drones compared on published video link range, rated flight time and price, and what a range figure really means when you must keep the drone in sight.",
+    "date": "December 2026",
+    "dateISO": "2026-12-24",
+    "modifiedISO": "2026-12-24",
+    "readTime": "10 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Camera Drones",
+      "Buying Guide",
+      "Best Drones"
+    ],
+    "excerpt": "The longest published video link on a DJI camera drone we list is 30 km on the Mavic 4 Pro, but Australian pilots must keep the drone in sight. We compare ten drones on range, flight time and price, and explain what the range figure is good for.",
+    "image": "/images/blog-long-range-drone-guide.webp",
+    "imageAlt": "DJI Mavic 4 Pro, DJI Air 3S and DJI Mini 5 Pro, three long range DJI drones",
+    "relatedProducts": [
+      "dji-mavic-4-pro-dji-rc-2",
+      "dji-air-3s-dji-rc-n3",
+      "dji-mini-5-pro-dji-rc-n3",
+      "dji-flip-dji-rc-n3"
+    ],
+    "targetKeywords": [
+      "long range drone",
+      "long range drone australia",
+      "longest range drone",
+      "drone with long range",
+      "long distance drone",
+      "drone flight range"
+    ],
+    "wordCount": 1304,
+    "faq": [
+      {
+        "q": "Which drone has the longest range in Australia?",
+        "a": "Of the DJI camera drones we list, the Mavic 4 Pro publishes the longest video link, up to 30 km FCC and 15 km CE. You must still keep it within visual line of sight."
+      },
+      {
+        "q": "How far can I legally fly my drone?",
+        "a": "Under CASA's standard operating conditions you must keep the drone within visual line of sight, so the practical limit is how far you can see it."
+      },
+      {
+        "q": "What is the cheapest long range drone?",
+        "a": "The DJI Mini 3 at $509 publishes 10 km FCC and 6 km CE with the RC-N1. The Flip at $559 publishes 13 km and 8 km."
+      },
+      {
+        "q": "Do I need a controller for long range?",
+        "a": "Yes. DJI lists the long distances with a controller. A Neo flown from a phone is listed at up to 50 m."
+      },
+      {
+        "q": "Is range or flight time more important?",
+        "a": "For most pilots flight time matters more, because you fly within sight. The Mavic 4 Pro leads at up to 51 minutes."
+      }
+    ]
+  },
+  {
     "id": "post-74",
     "slug": "buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead",
     "intent": "transactional",
@@ -157,7 +275,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s battery",
       "drone battery australia"
     ],
-    "wordCount": 1463,
+    "wordCount": 1478,
     "faq": [
       {
         "q": "How much is a DJI drone battery in Australia?",
@@ -216,7 +334,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji nd filters",
       "drone bag"
     ],
-    "wordCount": 1399,
+    "wordCount": 1414,
     "faq": [
       {
         "q": "What are the best drone accessories to buy first?",
@@ -275,7 +393,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji rc pro",
       "dji rc 2 vs rc n3"
     ],
-    "wordCount": 1437,
+    "wordCount": 1452,
     "faq": [
       {
         "q": "How much is the DJI RC 2 in Australia?",
@@ -393,7 +511,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 4 pro battery",
       "dji mavic 4 pro price australia"
     ],
-    "wordCount": 1502,
+    "wordCount": 1515,
     "faq": [
       {
         "q": "How much is the DJI Mavic 4 Pro in Australia?",
@@ -452,7 +570,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 5 pro vs mini 3",
       "dji mini series compared"
     ],
-    "wordCount": 1354,
+    "wordCount": 1369,
     "faq": [
       {
         "q": "Which DJI Mini should I buy?",
@@ -688,7 +806,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1472,
+    "wordCount": 1485,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -865,7 +983,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1866,
+    "wordCount": 1879,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -2986,7 +3104,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1780,
+    "wordCount": 1793,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -3159,7 +3277,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2086,
+    "wordCount": 2099,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -3332,7 +3450,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "miniature drone",
       "dji 5 mini pro"
     ],
-    "wordCount": 1780,
+    "wordCount": 1795,
     "faq": [
       {
         "q": "How much does the DJI Mini 5 Pro cost in Australia?",
