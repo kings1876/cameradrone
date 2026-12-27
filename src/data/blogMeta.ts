@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-78",
+    "slug": "buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise",
+    "intent": "transactional",
+    "title": "Buy the DJI Matrice 4E in Australia: Price, Plus Combo, RTK Setup Cost and What to Order",
+    "metaTitle": "DJI Matrice 4E Price Australia: Plus Combo and RTK",
+    "metaDescription": "DJI Matrice 4E price in Australia: $7,395, or $8,360 as the Plus Combo. See the RTK base setup cost, battery sums and how it compares. Free quotes.",
+    "subtitle": "What the Matrice 4E costs on its own, as a Plus Combo and with an RTK base station, plus the specifications that matter for survey and inspection work.",
+    "date": "December 2026",
+    "dateISO": "2026-12-27",
+    "modifiedISO": "2026-12-27",
+    "readTime": "9 min read",
+    "author": "Enterprise Systems Specialist",
+    "tags": [
+      "DJI Matrice 4E",
+      "Buying Guide",
+      "Enterprise Drones"
+    ],
+    "excerpt": "The DJI Matrice 4E is $7,395 and the Plus Combo is $8,360. We set out what an RTK base adds, what spare batteries cost and when the thermal 4T or the Mavic 3 Enterprise is the better order.",
+    "image": "/images/blog-matrice-4e-guide.webp",
+    "imageAlt": "DJI Matrice 4E, a Matrice 4 battery and a D-RTK 3 base station",
+    "relatedProducts": [
+      "dji-matrice-4-enterprise",
+      "dji-matrice-4e-plus-combo",
+      "d-rtk-3-multifunctional-station",
+      "dji-matrice-4-battery"
+    ],
+    "targetKeywords": [
+      "dji matrice 4e",
+      "dji matrice 4e price",
+      "matrice 4e australia",
+      "matrice 4e plus combo",
+      "matrice 4e rtk",
+      "matrice 4e vs mavic 3 enterprise"
+    ],
+    "wordCount": 1274,
+    "faq": [
+      {
+        "q": "How much is the DJI Matrice 4E in Australia?",
+        "a": "We list the Matrice 4E at $7,395 and the Matrice 4E Plus Combo at $8,360, both with free express shipping."
+      },
+      {
+        "q": "What is the difference between the Matrice 4E and 4T?",
+        "a": "The 4E is the mapping and inspection aircraft with a 4/3 wide camera. The 4T adds a thermal camera and is $10,159."
+      },
+      {
+        "q": "Do I need a base station with the Matrice 4E?",
+        "a": "For RTK accuracy you need a correction source, either a base such as the D-RTK 3 or a network service."
+      },
+      {
+        "q": "How long does the Matrice 4E fly?",
+        "a": "DJI rates up to 49 minutes with standard propellers, no payload and no wind. Real flights are shorter."
+      },
+      {
+        "q": "Is the Matrice 4E waterproof?",
+        "a": "No. DJI lists no ingress protection rating, so do not fly it in rain."
+      }
+    ]
+  },
+  {
+    "id": "post-79",
+    "slug": "best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget",
+    "intent": "commercial",
+    "title": "Fishing Drones in Australia: What They Can Do, the CASA Beach Rules and the DJI Picks by Budget",
+    "metaTitle": "Fishing Drone Australia: CASA Rules and DJI Picks",
+    "metaDescription": "Looking for a fishing drone in Australia? Compare DJI drones for scouting and filming, see the CASA beach rules and the truth on bait drops. Free quotes.",
+    "subtitle": "An honest guide for anglers: what a camera drone is good for on the water, what CASA rules apply at the beach, why we do not sell bait drop gear and which DJI drone to buy.",
+    "date": "December 2026",
+    "dateISO": "2026-12-27",
+    "modifiedISO": "2026-12-27",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Fishing Drones",
+      "Buying Guide",
+      "Camera Drones"
+    ],
+    "excerpt": "A camera drone can help anglers look over water, check access and film the day. It is not waterproof, and we do not sell bait release gear. Here are the CASA rules that apply and the DJI drones that suit the job, from $559.",
+    "image": "/images/blog-fishing-drone-guide.webp",
+    "imageAlt": "DJI Flip, DJI Mini 4 Pro and DJI Air 3S, camera drones for anglers",
+    "relatedProducts": [
+      "dji-mini-5-pro-dji-rc-n3",
+      "dji-air-3s-dji-rc-n3",
+      "dji-flip-dji-rc-n3",
+      "dji-mini-4-pro-rc-2"
+    ],
+    "targetKeywords": [
+      "fishing drone",
+      "fishing drones australia",
+      "drone fishing australia",
+      "drone for fishing",
+      "best fishing drone",
+      "fishing drone australia"
+    ],
+    "wordCount": 1378,
+    "faq": [
+      {
+        "q": "Can I use a drone to drop bait in Australia?",
+        "a": "CASA has separate rules for releasing objects from drones and penalties apply. Ask CASA how they apply before you try. We do not sell bait release gear."
+      },
+      {
+        "q": "Can I fly a drone at the beach?",
+        "a": "Not over a populous beach. Keep 30 m from people, never fly over anyone, stay below 120 m and keep the drone in sight."
+      },
+      {
+        "q": "Are DJI drones waterproof for fishing?",
+        "a": "The camera drones in this guide are not waterproof. Keep them away from rain and spray."
+      },
+      {
+        "q": "What is the best fishing drone for a beginner?",
+        "a": "The DJI Flip at $559 has propeller guards and is a sensible first drone for calm days."
+      },
+      {
+        "q": "Do I need to register a fishing drone?",
+        "a": "Not if you fly only for fun. If the flying is for work, you must register and hold accreditation or a licence."
+      }
+    ]
+  },
+  {
     "id": "post-76",
     "slug": "buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds",
     "intent": "transactional",
@@ -96,7 +214,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "long distance drone",
       "drone flight range"
     ],
-    "wordCount": 1304,
+    "wordCount": 1318,
     "faq": [
       {
         "q": "Which drone has the longest range in Australia?",
@@ -215,7 +333,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "rtk mapping drone",
       "rtk survey drone australia"
     ],
-    "wordCount": 1367,
+    "wordCount": 1380,
     "faq": [
       {
         "q": "What is the best RTK drone in Australia?",
@@ -806,7 +924,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1485,
+    "wordCount": 1499,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -1219,7 +1337,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "rtk survey drone",
       "survey drone price australia"
     ],
-    "wordCount": 1607,
+    "wordCount": 1620,
     "faq": [
       {
         "q": "How much does a survey drone cost in Australia?",
@@ -1692,7 +1810,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 4t thermal drone",
       "matrice 4t vs 4e"
     ],
-    "wordCount": 1765,
+    "wordCount": 1778,
     "faq": [
       {
         "q": "How much does a DJI Matrice 4T cost in Australia?",
@@ -3104,7 +3222,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1793,
+    "wordCount": 1807,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -3161,7 +3279,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji matrice 4",
       "matrice 30"
     ],
-    "wordCount": 1569,
+    "wordCount": 1582,
     "faq": [
       {
         "q": "How much does a DJI Matrice cost in Australia?",
@@ -3277,7 +3395,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2099,
+    "wordCount": 2113,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -3450,7 +3568,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "miniature drone",
       "dji 5 mini pro"
     ],
-    "wordCount": 1795,
+    "wordCount": 1809,
     "faq": [
       {
         "q": "How much does the DJI Mini 5 Pro cost in Australia?",
@@ -3831,7 +3949,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "waterproof drones",
       "water drone"
     ],
-    "wordCount": 1489,
+    "wordCount": 1503,
     "faq": [
       {
         "q": "Are DJI drones waterproof?",

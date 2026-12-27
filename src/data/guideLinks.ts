@@ -3,6 +3,8 @@
 import { BLOG_POSTS } from './content';
 
 const HOME = [
+  'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
+  'best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget',
   'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds',
   'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price',
   'buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead',
@@ -64,6 +66,7 @@ const HOME = [
 
 const BY_CATEGORY: Record<string, string[]> = {
   'camera-drones': [
+    'best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget',
     'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds',
     'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price',
     'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared',
@@ -94,6 +97,7 @@ const BY_CATEGORY: Record<string, string[]> = {
     'best-drone-for-sale-australia-2026-buyers-guide'
   ],
   'enterprise-drones': [
+    'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
     'buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead',
     'best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs',
     'buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m',
@@ -162,7 +166,8 @@ const BY_CATEGORY: Record<string, string[]> = {
 };
 
 const BY_SUBCATEGORY: Record<string, string[]> = {
-  'DJI Mini & Air': ['buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds', 'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price', 'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared', 'which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time', 'buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s', 'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography', 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip'],
+  'DJI Matrice': ['buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise', 'buy-dji-matrice-australia-matrice-4-30-400-compared-by-price'],
+  'DJI Mini & Air': ['best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget', 'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds', 'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price', 'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared', 'which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time', 'buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s', 'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography', 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip'],
   'DJI Inspire 3': ['buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro'],
   'Controllers & Goggles': ['buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings'],
   'Drone Batteries': ['buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums', 'best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs'],

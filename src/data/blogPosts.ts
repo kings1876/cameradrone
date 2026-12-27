@@ -327,7 +327,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['IP67', 'Dust tight', 'Immersion up to 1 m for 30 minutes', 'Can survive a temporary dip']
         ]
       } },
-      'The tests behind the numbers come from the international IEC 60529 standard. The IPX5 test uses a 6.3 mm nozzle at about 12.5 litres a minute, the IPX6 test uses a 12.5 mm nozzle at about 100 litres a minute, and IPX7 means immersion up to 1 m for 30 minutes. For dust, a 5 means limited dust that does not harm the equipment, and a 6 means none gets in.',
+      'The tests behind the numbers come from the international IEC 60529 standard. The IPX5 test uses a 6.3 mm nozzle at about 12.5 litres a minute, the IPX6 test uses a 12.5 mm nozzle at about 100 litres a minute, and IPX7 means immersion up to 1 m for 30 minutes. For dust, a 5 means limited dust that does not harm the equipment, and a 6 means none gets in. If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.',
       { h2: 'Water resistant drone and waterproof UAV options in our range' },
       'The most capable water resistant drone we supply, and the nearest thing to a waterproof UAV for inspection work, is the [DJI Matrice 30T](/product/dji-matrice-30t), rated IP55 with a radiometric thermal camera, a 12 MP wide camera and a 48 MP zoom camera. It is built for industrial and public-safety teams who cannot wait for perfect weather. The [FLIR Vue TZ20](/product/flir-vue-tz20) thermal payload has an IP44 rating, which handles splashes but not heavy rain. Browse the [DJI Matrice range](/category/enterprise-drones/dji-matrice) for other enterprise aircraft and check each product page for its rating. Our [DJI Matrice 30T price and setup guide](/blog/buy-dji-matrice-30t-australia-price-worry-free-combos-ip55-thermal-drone-setup-cost) sets out its IP55 rating, combos and kit cost.',
       { h2: 'Ingress ratings DJI publishes for enterprise equipment' },
@@ -1775,7 +1775,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a screen built in.`
       ] },
       { h2: `Four ways to buy the DJI Mini 5 Pro` },
-      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For what the RC 2 saves inside the Mini 5 Pro package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds).`,
+      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For what the RC 2 saves inside the Mini 5 Pro package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2043,7 +2043,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Sensing:** omnidirectional obstacle sensing with forward LiDAR.`
       ] },
       { h2: `Three ways to buy the DJI Air 3S` },
-      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). To see where it ranks against the other DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the Air 3 packages and prices, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For a starter accessory kit by drone, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price).`,
+      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). To see where it ranks against the other DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the Air 3 packages and prices, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For a starter accessory kit by drone, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2346,7 +2346,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a 5.5-inch screen built in.`
       ] },
       { h2: `Three ways to buy the DJI Flip` },
-      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones. For the RC 2 and what it saves in each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare it with the Neo 2, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price).`,
+      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones. For the RC 2 and what it saves in each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare it with the Neo 2, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2440,7 +2440,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Matrice 4 series: mapping and thermal in a 1.2 kg airframe` },
-      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage. To compare RTK drones side by side, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
+      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage. To compare RTK drones side by side, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
       `The thermal version, the [Matrice 4 Thermal](/product/dji-matrice-4-thermal) at $10,159, adds a 640×512 thermal camera with a sensitivity of 50 mK or better, plus a near-infrared auxiliary light for night work. It suits public safety, search and rescue and inspection crews who work day and night. The [Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo) at $11,248 adds Care Enterprise coverage and extra batteries.`,
       { h2: `DJI Matrice 30 series: the weather-resistant all-rounder` },
       `The [Matrice 30](/product/dji-matrice-30) at $10,989 is the aircraft to choose when the weather will not cooperate. It carries an IP55 rating, operates from -20°C to 50°C and folds into a backpack case, with a 12 MP wide camera, a 48 MP zoom camera (5–16× optical) and a laser rangefinder that reaches 1,200 m. Flight time is up to 41 minutes with hot-swappable batteries, and it takes off at about 3.77 kg with batteries. The [Matrice 30T](/product/dji-matrice-30t) at $14,917 adds a 640×512 radiometric thermal camera, which makes it a favourite for firefighting, police, power-line and solar inspection. Both are also sold as Worry-Free combos, covered below.`,
@@ -5000,7 +5000,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Photo format', 'JPEG (8-bit) and R-JPEG (16-bit)']
         ]
       } },
-      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 1280 × 1024 output is available with Super Resolution enabled, so plan inspection distances around the native figure. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains what resolution and sensitivity mean in practice, and our [thermal camera vs thermal drone guide](/blog/thermal-camera-vs-thermal-drone-infrared-inspections) covers the alternatives.`,
+      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 1280 × 1024 output is available with Super Resolution enabled, so plan inspection distances around the native figure. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains what resolution and sensitivity mean in practice, and our [thermal camera vs thermal drone guide](/blog/thermal-camera-vs-thermal-drone-infrared-inspections) covers the alternatives. For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
       { h2: `DJI Matrice 4T price: the aircraft, the Plus Combo and the kit around it` },
       `These are the listed prices of the aircraft and the equipment it uses.`,
       { table: {
@@ -6056,7 +6056,7 @@ export const BLOG_POSTS: BlogPost[] = [
       } },
       { img: { src: '/images/blog-survey-drone-guide-inline-1.webp', alt: `DJI Mavic 3E Worry-Free Plus Combo survey drone`, caption: `The Mavic 3 Enterprise is the lowest-cost route to an RTK mapping aircraft.` } },
       { h2: `Positioning accuracy is not map accuracy` },
-      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points. For the older Phantom 4 RTK, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare every RTK aircraft, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs).`,
+      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points. For the older Phantom 4 RTK, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare every RTK aircraft, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
       { h2: `Ground sample distance with the Zenmuse P1` },
       `Ground sample distance (GSD) is the size of one pixel on the ground. It equals pixel size times flight height divided by focal length. With the P1's 4.4 µm pixels, these are the GSDs for each lens (calculated).`,
       { table: {
@@ -6782,7 +6782,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 CMOS Hasselblad, 100 MP, plus two tele cameras', 'Up to 51 min', 'See our guide', 'From $3,099']
         ]
       } },
-      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). To budget for accessories, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price).`,
+      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). To budget for accessories, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
       { h2: `Best camera drone for a small budget: DJI Neo 2 and DJI Mini 3` },
       `If you want a camera drone for as little as possible, the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only) is the lowest-priced pick here. It weighs 151 g, shoots 4K at up to 60 frames a second and senses obstacles in every direction. The [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1) costs $100 more (calculated) and doubles the flight time to up to 38 minutes with a bigger 1/1.3-inch sensor, though it senses obstacles only downward. Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares every DJI drone under $600.`,
       { img: { src: '/images/blog-best-camera-drone-guide-inline-1.webp', alt: `DJI Neo 2 and DJI Flip, two of the best budget camera drones`, caption: `The Neo 2 and the Flip are the lowest-priced camera drones on this list.` } },
@@ -7781,7 +7781,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Zenmuse P1 on a Matrice 400](/product/dji-zenmuse-p1)', '$11,400 plus $18,550', 'Up to 59 min (with an H30T payload)', '9,740 g with batteries', 'Same, with a full-frame 45 MP camera']
         ]
       } },
-      `Flight times are DJI's rated figures measured in test conditions. The patterns are clear. The Phantom 4 is the cheapest to buy but the shortest in the air. The Mavic 3 Enterprise is the lightest and the lowest-priced current aircraft. The Matrice 4E adds flight time and a faster photo interval. And the Zenmuse P1 on a Matrice 400 is the large-site, finest-detail option at a much higher price.`,
+      `Flight times are DJI's rated figures measured in test conditions. The patterns are clear. The Phantom 4 is the cheapest to buy but the shortest in the air. The Mavic 3 Enterprise is the lightest and the lowest-priced current aircraft. The Matrice 4E adds flight time and a faster photo interval. And the Zenmuse P1 on a Matrice 400 is the large-site, finest-detail option at a much higher price. For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
       { h2: `Best low-cost RTK drone: DJI Phantom 4 Pro RTK SE` },
       `At $5,700 the [Phantom 4 Pro RTK SE](/product/dji-phantom-4-pro-rtk-se) is the lowest-priced RTK aircraft we list. DJI lists a 1-inch, 20 MP camera, about 30 minutes of flight and a first RTK fix in under 50 seconds. It is a proven design, but it weighs 1,391 g and flies for 15 minutes less than the Mavic 3 Enterprise (calculated). See our [Phantom 4 guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead).`,
       { img: { src: '/images/blog-best-rtk-drone-guide-inline-3.webp', alt: `DJI Phantom 4 Pro RTK SE and DJI Mavic 3 Enterprise`, caption: `The Phantom 4 Pro RTK SE is the lower-priced option; the Mavic 3 Enterprise is lighter and flies longer.` } },
@@ -7958,7 +7958,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The longest range drone among the DJI camera drones we list is the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), with a published video link of up to 30 km under FCC limits and 15 km under CE limits. Before you pay for range, know the rule: in Australia you must keep the drone within visual line of sight under the standard operating conditions, so you will fly a small fraction of those distances. Range still matters, because a stronger link holds a clear picture around trees, buildings and interference.`,
       `This guide compares ten DJI drones on published video link range, rated flight time and Australian price. Every range and flight time comes from DJI's specification pages or our individual guides built on them, and the sums we add are labelled calculated.`,
       { h2: `Ten DJI drones ranked by published range` },
-      `DJI's distances are for an unobstructed area free of interference, flying one way. FCC and CE are two radio standards, and DJI lists a figure for each. Plan on the lower CE figure.`,
+      `DJI's distances are for an unobstructed area free of interference, flying one way. FCC and CE are two radio standards, and DJI lists a figure for each. Plan on the lower CE figure. If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
       { table: {
         head: ['Drone', 'Video link (DJI)', 'Range FCC / CE', 'Rated flight time', 'Price (AUD)'],
         rows: [
@@ -8013,5 +8013,198 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['long range drone', 'long range drone australia', 'longest range drone', 'drone with long range', 'long distance drone', 'drone flight range']
+  },
+  {
+    id: 'post-78',
+    slug: 'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
+    intent: 'transactional',
+    title: `Buy the DJI Matrice 4E in Australia: Price, Plus Combo, RTK Setup Cost and What to Order`,
+    metaTitle: `DJI Matrice 4E Price Australia: Plus Combo and RTK`,
+    metaDescription: `DJI Matrice 4E price in Australia: $7,395, or $8,360 as the Plus Combo. See the RTK base setup cost, battery sums and how it compares. Free quotes.`,
+    subtitle: `What the Matrice 4E costs on its own, as a Plus Combo and with an RTK base station, plus the specifications that matter for survey and inspection work.`,
+    date: 'December 2026',
+    dateISO: '2026-12-27',
+    modifiedISO: '2026-12-27',
+    readTime: '9 min read',
+    author: 'Enterprise Systems Specialist',
+    tags: ['DJI Matrice 4E', 'Buying Guide', 'Enterprise Drones'],
+    excerpt: `The DJI Matrice 4E is $7,395 and the Plus Combo is $8,360. We set out what an RTK base adds, what spare batteries cost and when the thermal 4T or the Mavic 3 Enterprise is the better order.`,
+    image: '/images/blog-matrice-4e-guide.webp',
+    imageAlt: `DJI Matrice 4E, a Matrice 4 battery and a D-RTK 3 base station`,
+    relatedProducts: ['dji-matrice-4-enterprise', 'dji-matrice-4e-plus-combo', 'd-rtk-3-multifunctional-station', 'dji-matrice-4-battery'],
+    content: [
+      `The DJI Matrice 4E costs $7,395 in Australia, and the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) costs $8,360. The [standard package is listed as the Matrice 4 Enterprise](/product/dji-matrice-4-enterprise). Both prices are in Australian dollars with free express shipping, and you can add either to your cart or ask for a written quote.`,
+      `The 4E is the mapping and inspection aircraft of the Matrice 4 series. This guide covers what each order includes in price terms, what a base station and spare batteries add, and when another drone suits the job better. Specifications come from DJI's [Matrice 4 series specification page](https://enterprise.dji.com/matrice-4-series/specs). Sums are labelled calculated.`,
+      { h2: `Matrice 4E price and packages` },
+      { table: {
+        head: ['Order', 'Price (AUD)', 'What it is', 'Difference (calculated)'],
+        rows: [
+          ['[DJI Matrice 4E](/product/dji-matrice-4-enterprise)', '$7,395', 'The mapping and inspection aircraft package', 'Starting point'],
+          ['[Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo)', '$8,360', 'The 4E in a Plus bundle with Care coverage', '+$965'],
+          ['[Matrice 4T thermal](/product/dji-matrice-4-thermal)', '$10,159', 'Adds a thermal camera', '+$2,764'],
+          ['[Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo)', '$11,248', 'The thermal aircraft in a Plus bundle', '+$3,853']
+        ]
+      } },
+      `The Plus Combo step is $965, about 13 percent over the standard package (calculated). Our listing describes it as the Matrice 4E with Care coverage. Ask us to confirm the full contents, including how many batteries are in the box, when you request your quote.`,
+      { img: { src: '/images/blog-matrice-4e-guide-inline-1.webp', alt: `DJI Matrice 4E Plus Combo and Matrice 4T Plus Combo`, caption: `The 4E is the mapping aircraft and the 4T is the thermal one.` } },
+      { h2: `What you get for the money` },
+      `The 4E carries three cameras. The wide camera has a 4/3-inch, 20 MP sensor with an f/2.8 to f/11 aperture and a mechanical shutter. A 70 mm medium telephoto and a 168 mm telephoto each have 48 MP sensors. A laser rangefinder measures to 1,800 m on a 20 percent reflective target.`,
+      { table: {
+        head: ['Specification (DJI)', 'Matrice 4E'],
+        rows: [
+          ['Rated flight time, standard propellers', 'Up to 49 minutes'],
+          ['Rated hover time', 'Up to 42 minutes'],
+          ['Takeoff weight with propellers', '1,219 g'],
+          ['Wind resistance at takeoff and landing', '12 m/s'],
+          ['Operating temperature', '-10 to 40°C'],
+          ['Video link (O4 Enterprise)', '25 km FCC, 12 km CE'],
+          ['Fastest photo interval, JPEG, wide camera', '0.5 s'],
+          ['Ingress protection rating', 'None']
+        ]
+      } },
+      `Two points matter before you order. The video link figure is for open country with no interference, and Australian pilots must generally keep the drone in sight. The aircraft also has no ingress protection rating, so keep it out of rain. If you must work in wet weather, read our [waterproof drone guide](/blog/waterproof-drones-ip-ratings-explained) first.`,
+      `Flight time is measured with no payload, at a steady speed, in still air, until the battery is empty. Plan real missions with a healthy reserve. A working rule of thumb is to land with about a quarter of the battery left, which would leave around 37 of the 49 rated minutes (calculated), before wind is counted.`,
+      { h2: `RTK and base station: the real setup cost` },
+      `DJI lists RTK fixed accuracy of 1 cm plus 1 ppm horizontally and 1.5 cm plus 1 ppm vertically. To use RTK you need corrections from a base station or a network service. That is a separate purchase or subscription, so budget for it before you place the order.`,
+      { table: {
+        head: ['Setup', 'Items', 'Total (calculated)'],
+        rows: [
+          ['Aircraft only', '[Matrice 4E](/product/dji-matrice-4-enterprise)', '$7,395'],
+          ['With own base', 'Matrice 4E plus [D-RTK 3 station](/product/d-rtk-3-multifunctional-station) ($2,320)', '$9,715'],
+          ['Full field kit', 'Add the [D-RTK 3 pole and tripod kit](/product/d-rtk-3-survey-pole-and-tripod-kit) ($460)', '$10,175'],
+          ['Plus Combo with full base', '$8,360 + $2,320 + $460', '$11,140']
+        ]
+      } },
+      `Confirm base station compatibility and your correction source with us when you quote, especially if your surveyor already runs a network service. Our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs) compares the whole RTK range, and the [survey drone guide](/blog/buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices) covers photogrammetry.`,
+      { img: { src: '/images/blog-matrice-4e-guide-inline-2.webp', alt: `D-RTK 3 base station with the survey pole and tripod kit`, caption: `A base station and tripod add $2,780 to the aircraft price.` } },
+      { h2: `Spare batteries and charging` },
+      `The [Matrice 4 battery](/product/dji-matrice-4-battery) is $280. DJI rates it at 99.5 Wh with a weight of 401 g and a cycle count of 200. The [200 W charging hub](/product/dji-matrice-4-series-charging-hub-200w) is $140 and charges batteries in sequence.`,
+      { table: {
+        head: ['Spares', 'Cost (calculated)', 'Rated minutes added'],
+        rows: [
+          ['One battery', '$280', 'Up to 49'],
+          ['Two batteries and the hub', '$700', 'Up to 98'],
+          ['Three batteries and the hub', '$980', 'Up to 147']
+        ]
+      } },
+      `That is about $5.71 for each rated minute from a spare battery (calculated, $280 over 49 minutes). If you fly full days, order spares with the aircraft rather than waiting for a second delivery. More options are in the [batteries category](/category/batteries).`,
+      `Charging order matters on a long day. Because the hub charges one battery at a time, a flat set of three takes three charging cycles. Charge overnight and start each job with a full set. DJI lists a charging temperature of 5 to 40°C, so let a battery that has been in a hot vehicle cool before you charge it.`,
+      { h2: `Matrice 4E, 4T or Mavic 3 Enterprise?` },
+      `Choose the 4E when the deliverable is a map, a model or a visual inspection. Its 4/3 wide camera and mechanical shutter suit photogrammetry. Choose the [4T](/product/dji-matrice-4-thermal) when you need heat readings, such as solar panels, roofs or search work. The [Matrice 4T price guide](/blog/buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost) covers that order.`,
+      `Choose a Mavic 3 Enterprise when the budget is tighter and sites are small to medium. It is $6,049, which is $1,346 less than the 4E (calculated). The 4E's main advances are up to 49 minutes of rated flight and the three-camera set with laser ranging. To compare the wider Matrice family, see our [Matrice comparison guide](/blog/buy-dji-matrice-australia-matrice-4-30-400-compared-by-price).`,
+      `There is one optional extra to know about. The [obstacle sensing module](/product/dji-matrice-4-obstacle-sensing-module) is $2,380. The aircraft already has omnidirectional sensing, so ask us whether your missions need the module before you add it.`,
+      { img: { src: '/images/blog-matrice-4e-guide-inline-3.webp', alt: `DJI Matrice 4 battery and the 200 W charging hub`, caption: `Spare batteries and a hub decide how much of a day you can fly.` } },
+      { h2: `Before you place the order` },
+      { ul: [
+        `**Deliverable:** map, 3D model, visual inspection or thermal? Only the last one needs the 4T.`,
+        `**Corrections:** your own D-RTK 3 base, or a network service you already pay for?`,
+        `**Flying hours:** count the batteries you need for a full day, not one flight.`,
+        `**Controller and software:** confirm what is in the package and what your processing software needs.`,
+        `**Rules:** work flights need a registered drone and operator accreditation or a licence.`
+      ] },
+      `CASA requires you to register any drone used for work and to hold an operator accreditation or remote pilot licence. Read the [CASA drone rules](https://www.casa.gov.au/drones/drone-rules/drone-safety-rules), our [registration guide](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq). Browse all [enterprise drones](/category/enterprise-drones) to compare packages.`,
+      { h2: `Get a free Matrice 4E quote` },
+      `Tell us your work, site size and whether you need a base station, and we will confirm the package contents and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI Matrice 4E in Australia?`, a: `We list the Matrice 4E at $7,395 and the Matrice 4E Plus Combo at $8,360, both with free express shipping.` },
+        { q: `What is the difference between the Matrice 4E and 4T?`, a: `The 4E is the mapping and inspection aircraft with a 4/3 wide camera. The 4T adds a thermal camera and is $10,159.` },
+        { q: `Do I need a base station with the Matrice 4E?`, a: `For RTK accuracy you need a correction source, either a base such as the D-RTK 3 or a network service.` },
+        { q: `How long does the Matrice 4E fly?`, a: `DJI rates up to 49 minutes with standard propellers, no payload and no wind. Real flights are shorter.` },
+        { q: `Is the Matrice 4E waterproof?`, a: `No. DJI lists no ingress protection rating, so do not fly it in rain.` }
+      ] }
+    ],
+    targetKeywords: ['dji matrice 4e', 'dji matrice 4e price', 'matrice 4e australia', 'matrice 4e plus combo', 'matrice 4e rtk', 'matrice 4e vs mavic 3 enterprise']
+  },
+  {
+    id: 'post-79',
+    slug: 'best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget',
+    intent: 'commercial',
+    title: `Fishing Drones in Australia: What They Can Do, the CASA Beach Rules and the DJI Picks by Budget`,
+    metaTitle: `Fishing Drone Australia: CASA Rules and DJI Picks`,
+    metaDescription: `Looking for a fishing drone in Australia? Compare DJI drones for scouting and filming, see the CASA beach rules and the truth on bait drops. Free quotes.`,
+    subtitle: `An honest guide for anglers: what a camera drone is good for on the water, what CASA rules apply at the beach, why we do not sell bait drop gear and which DJI drone to buy.`,
+    date: 'December 2026',
+    dateISO: '2026-12-27',
+    modifiedISO: '2026-12-27',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Fishing Drones', 'Buying Guide', 'Camera Drones'],
+    excerpt: `A camera drone can help anglers look over water, check access and film the day. It is not waterproof, and we do not sell bait release gear. Here are the CASA rules that apply and the DJI drones that suit the job, from $559.`,
+    image: '/images/blog-fishing-drone-guide.webp',
+    imageAlt: `DJI Flip, DJI Mini 4 Pro and DJI Air 3S, camera drones for anglers`,
+    relatedProducts: ['dji-mini-5-pro-dji-rc-n3', 'dji-air-3s-dji-rc-n3', 'dji-flip-dji-rc-n3', 'dji-mini-4-pro-rc-2'],
+    content: [
+      `The best fishing drone for most anglers who want to scout and film is the [DJI Mini 5 Pro at $1,119](/product/dji-mini-5-pro-dji-rc-n3): it is small, rated for up to 36 minutes and handles winds up to 12 m/s. If you fish exposed coast and want more air time, the [Air 3S at $1,699](/product/dji-air-3s-dji-rc-n3) is rated for up to 45 minutes.`,
+      `Be clear about one thing first. The drones we sell are camera drones. None of the DJI models below is waterproof, and we do not stock bait release clips, bait drop payloads or underwater drones. If you want to carry line and bait out past the break, this is not the right shop, and you should check the rules before you buy that equipment anywhere.`,
+      { h2: `What a camera drone is good for when you fish` },
+      { ul: [
+        `**Looking before you walk:** check whether a track, rock shelf or bank is passable.`,
+        `**Reading the water from above:** gutters, sand bars, weed beds and reef edges are often easier to see from height in clear water and good light.`,
+        `**Watching conditions:** see the surface and the swell beyond what you can see from the sand.`,
+        `**Filming the trip:** shoot the boat, the launch or the catch without a second person.`
+      ] },
+      `What you see depends on water clarity, sun angle and glare. A drone will not find fish on demand, and it does not replace a sounder. Treat it as a second pair of eyes and a camera.`,
+      { h2: `CASA rules that matter at the beach` },
+      `These rules apply to recreational pilots everywhere in Australia, from CASA's [drone rules page](https://www.casa.gov.au/knowyourdrone/drone-rules):`,
+      { ul: [
+        `Do not fly higher than 120 m above ground level.`,
+        `Keep at least 30 m from other people and never fly over another person.`,
+        `Keep the drone within visual line of sight, meaning you can see it with your own eyes.`,
+        `Do not fly in a populous area, which includes beaches and parks when they are busy.`,
+        `Fly only in daylight, one drone at a time, and stay away from emergency operations.`
+      ] },
+      `In practice, a quiet stretch of coast at dawn can be fine while a patrolled beach on a summer afternoon is not. A drone over 250 g also cannot fly within 5.5 km of a controlled airport, and some coastal towns are near one. Check a CASA verified drone safety app before every flight.`,
+      `Line of sight also limits how far out you can work. A published video link of 10 km or more is signal margin, not permission to fly that far. You will lose sight of a small drone against the sky long before then.`,
+      `Wildlife rules add to this. CASA notes that New South Wales bans drones within 100 m of marine mammals and South Australia within 300 m, and that many national parks require a permit. See CASA's [wildlife and emergencies guidance](https://www.casa.gov.au/drones/drone-rules/flying-near-emergencies-and-wildlife) and check your state's rules.`,
+      `If you fish for a living, or are paid for the footage, the flight is work. You must then register the drone and hold operator accreditation or a remote pilot licence. Our [registration guide](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) explains the steps.`,
+      { img: { src: '/images/blog-fishing-drone-guide-inline-1.webp', alt: `DJI Mini 4 Pro and DJI Flip small camera drones`, caption: `Small drones are easy to carry down to a rock platform or a beach.` } },
+      { h2: `Why we do not sell bait drop gear` },
+      `CASA regulates releasing objects from aircraft, and its [page on dropping items](https://www.casa.gov.au/operations-safety-and-travel/aviation-safety-and-security-pilots/dropping-items-aircraft) says there are separate rules for drones and that penalties apply. Do not assume a release clip sold online is legal to use. Ask CASA how the rules apply to you before you attach anything.`,
+      `There is a practical reason too. Extra weight changes how a small drone flies and drains the battery faster. It can also push a drone built to sit under 250 g over that line, which changes the airport rule above. We would rather not sell you a setup we cannot stand behind.`,
+      { h2: `DJI drones for anglers compared` },
+      { table: {
+        head: ['Drone', 'Price (AUD)', 'Rated flight time', 'Wind resistance', 'Video link (CE)'],
+        rows: [
+          ['[DJI Flip](/product/dji-flip-dji-rc-n3)', '$559 with RC-N3', 'Up to 31 min', '10.7 m/s', '8 km'],
+          ['[DJI Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3)', '$1,119 with RC-N3', 'Up to 36 min', '12 m/s', '10 km'],
+          ['[DJI Mini 4 Pro](/product/dji-mini-4-pro-rc-2)', '$1,209 with RC 2', 'Up to 34 min', '10.7 m/s', '10 km'],
+          ['[DJI Air 3S](/product/dji-air-3s-dji-rc-n3)', '$1,699 with RC-N3', 'Up to 45 min', '12 m/s', '10 km'],
+          ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '$3,099 with RC 2', 'Up to 51 min', '12 m/s', '15 km']
+        ]
+      } },
+      `Flight times and range are DJI test figures in still, interference free conditions. Coastal wind shortens both. If the forecast is near a drone's wind limit, leave it in the bag: an offshore breeze can carry it out over water faster than it can fly home.`,
+      { h2: `Which one to choose by budget` },
+      `**Under $600:** the [Flip with the RC-N3](/product/dji-flip-dji-rc-n3) at $559. It has full propeller guards, which helps with hand launching, and suits calm days on rivers and lakes.`,
+      `**Around $1,100:** the Mini 5 Pro. It costs $560 more than the Flip (calculated) for more wind resistance and 5 more rated minutes. The [Mini 5 Pro Fly More guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds) covers spare batteries.`,
+      `**Around $1,200 with a built-in screen:** the [Mini 4 Pro with RC 2](/product/dji-mini-4-pro-rc-2). A controller with its own screen means your phone stays dry in your pocket. See our [RC 2 guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).`,
+      `**$1,700 and up:** the Air 3S or [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2) for longer flights and larger batteries. Both are over 250 g, so check the airport distance for your spot. To compare link ranges, see the [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price).`,
+      { img: { src: '/images/blog-fishing-drone-guide-inline-2.webp', alt: `DJI Mini 5 Pro and a DJI Air 3S battery`, caption: `A spare battery matters when you have walked a long way to the spot.` } },
+      { h2: `Flying over water without losing the drone` },
+      `Water is hard on a drone's sensors. DJI's Mini 5 Pro specification lists surfaces with discernible patterns and enough light among the conditions for its vision system, and open water is often plain and reflective. Fly higher over water, watch the battery and do not rely on automatic sensing.`,
+      { ul: [
+        `Set the return to home height above nearby cliffs and trees before takeoff.`,
+        `Start home early, while you still have a comfortable battery reserve.`,
+        `Fly out into the wind, so the trip back is the easy one.`,
+        `Launch and land on a towel or a mat, away from sand and spray.`,
+        `Never hand catch on a moving boat unless you have practised on land.`
+      ] },
+      `Salt is the other enemy. Wipe the drone down with a dry, soft cloth after a session and keep it in a sealed case away from spray. If it goes in the sea, do not power it up. Our [waterproof drone guide](/blog/waterproof-drones-ip-ratings-explained) explains IP ratings, and shows why only some enterprise aircraft, such as the IP55 Matrice 30T, carry one.`,
+      { img: { src: '/images/blog-fishing-drone-guide-inline-3.webp', alt: `DJI Mavic 4 Pro and its flight battery`, caption: `The largest batteries give the longest flights, but the drone still is not waterproof.` } },
+      `For spares, the [batteries category](/category/batteries) lists batteries, hubs and propellers, and every drone is in [camera drones](/category/camera-drones). Common questions are answered in the [FAQ](/faq).`,
+      { h2: `Get a free quote on a drone for fishing trips` },
+      `Tell us where you fish, how windy it gets and your budget, and we will recommend a drone and spares and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `Can I use a drone to drop bait in Australia?`, a: `CASA has separate rules for releasing objects from drones and penalties apply. Ask CASA how they apply before you try. We do not sell bait release gear.` },
+        { q: `Can I fly a drone at the beach?`, a: `Not over a populous beach. Keep 30 m from people, never fly over anyone, stay below 120 m and keep the drone in sight.` },
+        { q: `Are DJI drones waterproof for fishing?`, a: `The camera drones in this guide are not waterproof. Keep them away from rain and spray.` },
+        { q: `What is the best fishing drone for a beginner?`, a: `The DJI Flip at $559 has propeller guards and is a sensible first drone for calm days.` },
+        { q: `Do I need to register a fishing drone?`, a: `Not if you fly only for fun. If the flying is for work, you must register and hold accreditation or a licence.` }
+      ] }
+    ],
+    targetKeywords: ['fishing drone', 'fishing drones australia', 'drone fishing australia', 'drone for fishing', 'best fishing drone', 'fishing drone australia']
   }
 ];

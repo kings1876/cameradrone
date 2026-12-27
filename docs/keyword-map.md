@@ -1124,3 +1124,7 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 ## Mini 5 Pro Fly More Combo and long range drone guides (24 Dec 2026)
 - post-76 `buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds` (transactional). Primary: dji mini 5 pro fly more combo (3,600/mo, KD 0, OpenSEO 24 Dec 2026, previously unowned). Supporting: ...price, mini 5 pro fly more combo plus, dji mini 5 pro rc 2 combo, dji mini 5 pro combo australia, mini 5 pro fly more combo rc-n3. The Mini 5 Pro price guide keeps "dji mini pro 5" and links across. Battery count in the combo is not stated on our product page, so the post asks readers to confirm it in a quote.
 - post-77 `longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price` (commercial). Primary: long range drone (260/mo, KD 0). Supporting: long range drone australia, longest range drone, drone with long range, long distance drone, drone flight range. Ranges from DJI spec pages read 24 Dec (Air 3S, Mini 4 Pro, Flip, Mavic 3 Pro) and earlier reads; Neo 2 left out because its page did not load. The post states the CASA visual line of sight rule.
+
+## Matrice 4E and fishing drone guides (27 Dec 2026, OpenSEO AU volumes)
+- buy-dji-matrice-4e-australia-...: dji matrice 4e (390, KD 0), transactional.
+- best-fishing-drone-australia-...: fishing drone (8,100, KD 0), drone fishing australia (880), fishing drones australia (880), best fishing drone (320), commercial. No bait-release or underwater gear sold; the guide says so.
