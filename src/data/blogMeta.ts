@@ -37,7 +37,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 4e rtk",
       "matrice 4e vs mavic 3 enterprise"
     ],
-    "wordCount": 1274,
+    "wordCount": 1346,
     "faq": [
       {
         "q": "How much is the DJI Matrice 4E in Australia?",

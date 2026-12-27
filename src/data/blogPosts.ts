@@ -8064,6 +8064,7 @@ export const BLOG_POSTS: BlogPost[] = [
       } },
       `Two points matter before you order. The video link figure is for open country with no interference, and Australian pilots must generally keep the drone in sight. The aircraft also has no ingress protection rating, so keep it out of rain. If you must work in wet weather, read our [waterproof drone guide](/blog/waterproof-drones-ip-ratings-explained) first.`,
       `Flight time is measured with no payload, at a steady speed, in still air, until the battery is empty. Plan real missions with a healthy reserve. A working rule of thumb is to land with about a quarter of the battery left, which would leave around 37 of the 49 rated minutes (calculated), before wind is counted.`,
+      `Order memory cards with the aircraft too. DJI lists a U3, Class10 or V30 card or better, and its recommended list includes Lexar and Kingston microSD cards from 64 GB to 512 GB. The wide camera saves JPEG and DNG (RAW) photos, while the two telephoto cameras save JPEG. Video records in 4K at 30 frames a second. Ask us to confirm which card, if any, is in the package you choose.`,
       { h2: `RTK and base station: the real setup cost` },
       `DJI lists RTK fixed accuracy of 1 cm plus 1 ppm horizontally and 1.5 cm plus 1 ppm vertically. To use RTK you need corrections from a base station or a network service. That is a separate purchase or subscription, so budget for it before you place the order.`,
       { table: {
