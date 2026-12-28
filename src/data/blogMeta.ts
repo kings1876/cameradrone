@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-80",
+    "slug": "buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules",
+    "intent": "transactional",
+    "title": "Buy the DJI Matrice 400 in Australia: Price, Payload Setup Costs and What to Order",
+    "metaTitle": "DJI Matrice 400 Price Australia and Payload Costs",
+    "metaDescription": "DJI Matrice 400 Worry-Free Plus Combo is $18,550 in Australia. See H30T, L2 and P1 setup costs, DJI specs, the licence rules and get a free quote.",
+    "subtitle": "What the Matrice 400 costs, what each payload adds to the total, the specifications that matter and the licence you need before you fly it for work.",
+    "date": "December 2026",
+    "dateISO": "2026-12-28",
+    "modifiedISO": "2026-12-28",
+    "readTime": "9 min read",
+    "author": "Enterprise Systems Specialist",
+    "tags": [
+      "DJI Matrice 400",
+      "Buying Guide",
+      "Enterprise Drones"
+    ],
+    "excerpt": "The DJI Matrice 400 Worry-Free Plus Combo is $18,550. A working system also needs a payload, from $9,215 for the H30 to $27,410 for the Zenmuse L3. We set out the totals, the specifications and the CASA licence rules.",
+    "image": "/images/blog-matrice-400-guide.webp",
+    "imageAlt": "DJI Matrice 400 with the Zenmuse H30T and Zenmuse L2 payloads",
+    "relatedProducts": [
+      "dji-matrice-400-worry-free-plus-combo",
+      "dji-zenmuse-h30t",
+      "zenmuse-l2-worry-free-plus-combo",
+      "bs100-intelligent-battery-station"
+    ],
+    "targetKeywords": [
+      "dji matrice 400",
+      "dji matrice 400 price",
+      "matrice 400 australia",
+      "matrice 400 payload",
+      "matrice 400 h30t",
+      "matrice 400 lidar"
+    ],
+    "wordCount": 1396,
+    "faq": [
+      {
+        "q": "How much does the DJI Matrice 400 cost in Australia?",
+        "a": "The Matrice 400 Worry-Free Plus Combo is $18,550. A payload is bought separately."
+      },
+      {
+        "q": "What payload can the Matrice 400 carry?",
+        "a": "DJI lists a maximum of 6 kg, measured at the third gimbal connector at sea level."
+      },
+      {
+        "q": "How long does the Matrice 400 fly?",
+        "a": "DJI lists up to 59 minutes in still air carrying only the H30T. Real flights are shorter."
+      },
+      {
+        "q": "Do I need a licence to fly a Matrice 400 for work?",
+        "a": "For paid work you generally need a remote pilot licence and operator's certificate. The exception is unpaid work over your own land."
+      },
+      {
+        "q": "Is the Matrice 400 waterproof?",
+        "a": "It is rated IP55, which resists dust and water jets but is not for immersion."
+      }
+    ]
+  },
+  {
+    "id": "post-81",
+    "slug": "best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared",
+    "intent": "commercial",
+    "title": "Follow Me Drones in Australia: The DJI Drones That Follow You, Compared by Price and Tracking",
+    "metaTitle": "Follow Me Drone Australia: 5 DJI Picks Compared",
+    "metaDescription": "Want a drone that follows you? Compare DJI Neo, Neo 2, Flip, Mini 4 Pro and Air 3S subject tracking, price and flight time, plus the CASA rules.",
+    "subtitle": "Which DJI drones can track and film you, what the tracking can and cannot do around obstacles, what the CASA rules allow and which one to buy.",
+    "date": "December 2026",
+    "dateISO": "2026-12-28",
+    "modifiedISO": "2026-12-28",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Follow Me Drones",
+      "Buying Guide",
+      "Camera Drones"
+    ],
+    "excerpt": "A follow me drone films you without a camera operator. DJI's Neo from $249 has subject tracking, and the Mini 4 Pro and Air 3S add ActiveTrack 360°. We compare five drones and the limits that matter.",
+    "image": "/images/blog-follow-me-drone-guide.webp",
+    "imageAlt": "DJI Neo, DJI Flip and DJI Air 3S, drones with subject tracking",
+    "relatedProducts": [
+      "dji-neo-drone-only",
+      "dji-neo-2-drone-only",
+      "dji-flip-dji-rc-n3",
+      "dji-mini-4-pro-rc-2"
+    ],
+    "targetKeywords": [
+      "follow me drone",
+      "drone that follows you",
+      "best follow me drone",
+      "follow me drone australia",
+      "drone follow me",
+      "self following drone"
+    ],
+    "wordCount": 1413,
+    "faq": [
+      {
+        "q": "What is a follow me drone?",
+        "a": "It is a drone that uses subject tracking to keep you in frame and follow your movement while you do something else."
+      },
+      {
+        "q": "What is the cheapest drone that follows you in Australia?",
+        "a": "Of the drones we sell, the DJI Neo at $249 lists subject tracking."
+      },
+      {
+        "q": "Can a follow me drone avoid trees?",
+        "a": "Not reliably. DJI says the Flip's subject tracking does not support obstacle avoidance, and sensors on other models can miss thin branches and wires."
+      },
+      {
+        "q": "Is follow me legal in Australia?",
+        "a": "Yes, if you follow CASA's rules, including line of sight, 30 m from other people and no flying in populous areas."
+      },
+      {
+        "q": "Can a drone follow me on a bike?",
+        "a": "It can on open ground, but watch the speed. DJI warns that braking distance may be insufficient at follow speeds of 3 m/s or faster on the Flip."
+      }
+    ]
+  },
+  {
     "id": "post-78",
     "slug": "buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise",
     "intent": "transactional",
@@ -37,7 +155,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 4e rtk",
       "matrice 4e vs mavic 3 enterprise"
     ],
-    "wordCount": 1346,
+    "wordCount": 1357,
     "faq": [
       {
         "q": "How much is the DJI Matrice 4E in Australia?",
@@ -570,7 +688,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip vs neo",
       "neo 2 or flip"
     ],
-    "wordCount": 1476,
+    "wordCount": 1488,
     "faq": [
       {
         "q": "Is the DJI Flip better than the Neo 2?",
@@ -924,7 +1042,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "best dji drone",
       "best drone for photography australia"
     ],
-    "wordCount": 1499,
+    "wordCount": 1511,
     "faq": [
       {
         "q": "What is the best camera drone in Australia?",
@@ -983,7 +1101,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo vs neo 2",
       "dji neo australia"
     ],
-    "wordCount": 1353,
+    "wordCount": 1365,
     "faq": [
       {
         "q": "How much is the DJI Neo in Australia?",
@@ -1337,7 +1455,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "rtk survey drone",
       "survey drone price australia"
     ],
-    "wordCount": 1620,
+    "wordCount": 1631,
     "faq": [
       {
         "q": "How much does a survey drone cost in Australia?",
@@ -2518,7 +2636,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji zenmuse l2",
       "livox lidar"
     ],
-    "wordCount": 1821,
+    "wordCount": 1832,
     "faq": [
       {
         "q": "How much does a LiDAR drone cost in Australia?",
@@ -2813,7 +2931,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "thermal payload drone",
       "matrice 350 rtk payload"
     ],
-    "wordCount": 1519,
+    "wordCount": 1530,
     "faq": [
       {
         "q": "How much is the DJI Zenmuse H30T in Australia?",
@@ -3222,7 +3340,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip price",
       "dji flip drone"
     ],
-    "wordCount": 1807,
+    "wordCount": 1819,
     "faq": [
       {
         "q": "How much does the DJI Flip cost in Australia?",
@@ -3279,7 +3397,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji matrice 4",
       "matrice 30"
     ],
-    "wordCount": 1582,
+    "wordCount": 1593,
     "faq": [
       {
         "q": "How much does a DJI Matrice cost in Australia?",
@@ -3822,7 +3940,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo 2 digital transceiver",
       "dji neo 2 battery"
     ],
-    "wordCount": 1422,
+    "wordCount": 1434,
     "faq": [
       {
         "q": "Does the DJI Neo 2 come with a controller?",
@@ -4080,10 +4198,9 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "real estate drone video",
       "real estate drone photography pricing",
       "drone photography near me",
-      "drone follow me",
       "gps drone"
     ],
-    "wordCount": 1546,
+    "wordCount": 1558,
     "faq": [
       {
         "q": "What is the best drone for real estate photography?",

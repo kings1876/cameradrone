@@ -141,7 +141,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Operating temperature', '-10 to 40°C']
         ]
       } },
-      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600. Looking at the original? See our [DJI Neo price and Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the Neo 2 Motion kit against the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners). To compare it with the Flip, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared).',
+      'Both weights are under 250 g. At about 19 minutes per battery, a one-hour session needs four batteries, and four also covers the 17 minutes you get with the propeller guards. At 12 m/s in Sport mode against a 10.7 m/s wind limit, the Neo 2 has little speed to spare in a strong headwind, so choose calm days for your first flights. Comparing prices across the range? Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) ranks six DJI drones under $600. Looking at the original? See our [DJI Neo price and Fly More Combo guide](/blog/buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2). For the Neo 2 Motion kit against the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners). To compare it with the Flip, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).',
       { h2: 'Drone only: the simplest start' },
       'The drone-only kit gives you the aircraft and its battery, with no controller included. It is the cheapest way in and suits people who will fly with the app on their phone and only need short sessions. Be aware that one battery means a single 19-minute flight at most, so most owners add a spare [Neo 2 battery](/product/dji-neo-2-intelligent-flight-battery) soon after.',
       { h2: 'Neo 2 Fly More Combo (drone only)' },
@@ -571,7 +571,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 100 MP, 48 MP medium tele, 50 MP tele', '6K up to 60 fps', '12 m/s', '$3,099 with RC 2']
         ]
       } },
-      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want. New to camera drones? Our [guide to what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains tilt, roll and pan. For a full-frame production aircraft, see our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). For the 100 MP Mavic 4 Pro, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro).',
+      'All five weigh under 2 kg, from under 249 g for the Mini 4 Pro to about 1,063 g for the Mavic 4 Pro, and DJI lists -10 to 40°C as the operating range for each. The wind limit is worth a look before you book a shoot: 10.7 m/s is about 39 km/h and 12 m/s is about 43 km/h, and conditions at a hilltop or coastal property can be stronger than at your car. The Mavic 3 Pro is listed without a controller choice, so check the product page for the version you want. New to camera drones? Our [guide to what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one) explains tilt, roll and pan. For a full-frame production aircraft, see our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). For the 100 MP Mavic 4 Pro, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).',
       { h2: 'DJI Air 3S: the all-round choice' },
       'For most agents and photographers, the [DJI Air 3S](/product/dji-air-3s-dji-rc-n3) is the best balance. Its 1-inch 50 MP wide camera and 48 MP medium tele camera give you a standard view and a compressed, flattering view of the property, and up to 45 minutes of flight covers a full shoot. It also shoots 4K up to 120 fps for smooth slow-motion. Choose a [Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-n3) for extra batteries.',
       { h2: 'Mini 4 Pro and Mini 5 Pro: small and capable' },
@@ -621,7 +621,7 @@ export const BLOG_POSTS: BlogPost[] = [
         { q: 'How much does a real estate drone kit cost?', a: 'On our listed prices, Fly More Combos run from $1,419 for the Mini 5 Pro with RC-N3 to $4,039 for the Mavic 4 Pro with RC 2, with the Mini 4 Pro, Air 3S and Mavic 3 Pro between them.' }
       ] }
     ],
-    targetKeywords: ['best drone photography', 'real estate drone video', 'real estate drone photography pricing', 'drone photography near me', 'drone follow me', 'gps drone']
+    targetKeywords: ['best drone photography', 'real estate drone video', 'real estate drone photography pricing', 'drone photography near me', 'gps drone']
   },
   {
     id: 'post-16',
@@ -2346,7 +2346,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a 5.5-inch screen built in.`
       ] },
       { h2: `Three ways to buy the DJI Flip` },
-      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones. For the RC 2 and what it saves in each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare it with the Neo 2, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
+      `Every package uses the same aircraft and the same camera. The table shows what each includes and its price in Australian dollars. Want goggles for FPV flying? See [DJI Goggles 3 vs N3 prices in Australia](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares the Flip with the cheaper Neo, Mini and Lito drones. For the RC 2 and what it saves in each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare it with the Neo 2, read our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water. To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2440,7 +2440,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Matrice 4 series: mapping and thermal in a 1.2 kg airframe` },
-      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage. To compare RTK drones side by side, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
+      `The [Matrice 4 Enterprise](/product/dji-matrice-4-enterprise) at $7,395 is built around a 4/3 CMOS wide camera with a mechanical shutter, which matters for mapping because the shutter avoids the distortion that rolling-shutter cameras introduce on a fast pass. Two telephoto cameras and a laser rangefinder sit beside it, and the whole aircraft weighs about 1.2 kg and flies for up to 49 minutes. It is lighter and quicker to deploy than the Matrice 30 series, which makes it the natural choice for surveyors and for emergency teams who need to launch in minutes. If you want it with protection included, the [Matrice 4E Plus Combo](/product/dji-matrice-4e-plus-combo) at $8,360 adds Care Enterprise coverage. To compare RTK drones side by side, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise). For the heavy lift platform, see our [Matrice 400 price guide](/blog/buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules).`,
       `The thermal version, the [Matrice 4 Thermal](/product/dji-matrice-4-thermal) at $10,159, adds a 640×512 thermal camera with a sensitivity of 50 mK or better, plus a near-infrared auxiliary light for night work. It suits public safety, search and rescue and inspection crews who work day and night. The [Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo) at $11,248 adds Care Enterprise coverage and extra batteries.`,
       { h2: `DJI Matrice 30 series: the weather-resistant all-rounder` },
       `The [Matrice 30](/product/dji-matrice-30) at $10,989 is the aircraft to choose when the weather will not cooperate. It carries an IP55 rating, operates from -20°C to 50°C and folds into a backpack case, with a 12 MP wide camera, a 48 MP zoom camera (5–16× optical) and a laser rangefinder that reaches 1,200 m. Flight time is up to 41 minutes with hot-swappable batteries, and it takes off at about 3.77 kg with batteries. The [Matrice 30T](/product/dji-matrice-30t) at $14,917 adds a 640×512 radiometric thermal camera, which makes it a favourite for firefighting, police, power-line and solar inspection. Both are also sold as Worry-Free combos, covered below.`,
@@ -3143,7 +3143,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `Zenmuse H30T vs H30: what the thermal camera adds` },
-      `Both payloads carry a 48 MP wide camera, a 40 MP zoom camera with 34x optical zoom, a laser rangefinder measuring from 3 to 3,000 m and a near-infrared auxiliary light, and both weigh 920 g. The H30T adds one thing, and it is a big one: a thermal camera.`,
+      `Both payloads carry a 48 MP wide camera, a 40 MP zoom camera with 34x optical zoom, a laser rangefinder measuring from 3 to 3,000 m and a near-infrared auxiliary light, and both weigh 920 g. The H30T adds one thing, and it is a big one: a thermal camera. For the heavy lift platform, see our [Matrice 400 price guide](/blog/buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules).`,
       { table: {
         head: ['', 'DJI Zenmuse H30', 'DJI Zenmuse H30T'],
         rows: [
@@ -3503,7 +3503,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `Zenmuse L2 vs L3: how they compare` },
-      `Both are DJI LiDAR payloads for the Matrice series. The L3 is the newer one, and it is more capable and works with fewer aircraft. The figures below are DJI's published specifications. DJI measured them in laboratory conditions that differ between the two payloads, so use them to compare capability, not as promises for your site.`,
+      `Both are DJI LiDAR payloads for the Matrice series. The L3 is the newer one, and it is more capable and works with fewer aircraft. The figures below are DJI's published specifications. DJI measured them in laboratory conditions that differ between the two payloads, so use them to compare capability, not as promises for your site. For the heavy lift platform, see our [Matrice 400 price guide](/blog/buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules).`,
       { table: {
         head: ['', 'Zenmuse L2', 'Zenmuse L3'],
         rows: [
@@ -6056,7 +6056,7 @@ export const BLOG_POSTS: BlogPost[] = [
       } },
       { img: { src: '/images/blog-survey-drone-guide-inline-1.webp', alt: `DJI Mavic 3E Worry-Free Plus Combo survey drone`, caption: `The Mavic 3 Enterprise is the lowest-cost route to an RTK mapping aircraft.` } },
       { h2: `Positioning accuracy is not map accuracy` },
-      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points. For the older Phantom 4 RTK, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare every RTK aircraft, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
+      `RTK corrections tell the aircraft where it is to about 1 cm horizontally and 1.5 cm vertically, plus 1 ppm of distance from the base. That is the accuracy of the aircraft's position, not of the finished map. The map's accuracy also depends on the camera, the flight height, the overlap and the processing. DJI lists a tested absolute accuracy for the P1 of 3 cm horizontal and 5 cm vertical under the conditions stated in the table. For the Mavic 3 Enterprise and Matrice 4E, check DJI's mapping documentation, and for work that must hold a tight tolerance, use ground control points. For the older Phantom 4 RTK, see our [DJI Phantom 4 price guide](/blog/buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead). To compare every RTK aircraft, see our [best RTK drone guide](/blog/best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs). For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise). For the heavy lift platform, see our [Matrice 400 price guide](/blog/buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules).`,
       { h2: `Ground sample distance with the Zenmuse P1` },
       `Ground sample distance (GSD) is the size of one pixel on the ground. It equals pixel size times flight height divided by focal length. With the P1's 4.4 µm pixels, these are the GSDs for each lens (calculated).`,
       { table: {
@@ -6555,7 +6555,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI Neo is the palm-sized camera drone that takes off from your hand. We list it in three packages in Australian dollars with free express shipping: the [DJI Neo drone only at $249](/product/dji-neo-drone-only), the [DJI Neo Fly More Combo at $459](/product/dji-neo-fly-more-combo) and the [DJI Neo Motion Fly More Combo at $709](/product/dji-neo-motion-fly-more-combo). At about 135 g, it is the lightest and lowest-priced camera drone in our range.`,
       `This guide sets out the figures DJI publishes for the Neo, what each package includes, what a spare battery costs per minute of flying and how the Neo compares with the newer [DJI Neo 2](/product/dji-neo-2-drone-only). The sums we add are labelled calculated, and DJI's figures come from its Neo pages.`,
       { h2: `DJI Neo at a glance` },
-      `These are the figures DJI publishes for the Neo. Flight time is measured in test conditions, so real flights are shorter. To compare the Motion kits with the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums).`,
+      `These are the figures DJI publishes for the Neo. Flight time is measured in test conditions, so real flights are shorter. To compare the Motion kits with the Avata drones, see our [best FPV drone guide](/blog/best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).`,
       { table: {
         head: ['Specification', 'DJI figure'],
         rows: [
@@ -6782,7 +6782,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[DJI Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2)', '4/3 CMOS Hasselblad, 100 MP, plus two tele cameras', 'Up to 51 min', 'See our guide', 'From $3,099']
         ]
       } },
-      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). To budget for accessories, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
+      `Rated flight times are DJI's figures measured in test conditions, so real flights are shorter. Two patterns stand out. Sensor size steps up with price, from a 1/2-inch sensor on the Neo 2 to a four-thirds sensor on the Mavics, and the best flight times belong to the Air 3S and the two Mavics, at 45, 43 and 51 minutes. For the dual-camera Air 3, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the Mavic 4 Pro packages and spares, see our [DJI Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro). For a head-to-head of the Flip and Neo 2, see our [DJI Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared). To budget for accessories, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water. To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).`,
       { h2: `Best camera drone for a small budget: DJI Neo 2 and DJI Mini 3` },
       `If you want a camera drone for as little as possible, the [DJI Neo 2 at $409](/product/dji-neo-2-drone-only) is the lowest-priced pick here. It weighs 151 g, shoots 4K at up to 60 frames a second and senses obstacles in every direction. The [DJI Mini 3 at $509](/product/dji-mini-3-dji-rc-n1) costs $100 more (calculated) and doubles the flight time to up to 38 minutes with a bigger 1/1.3-inch sensor, though it senses obstacles only downward. Our [cheap drone with camera guide](/blog/buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip) compares every DJI drone under $600.`,
       { img: { src: '/images/blog-best-camera-drone-guide-inline-1.webp', alt: `DJI Neo 2 and DJI Flip, two of the best budget camera drones`, caption: `The Neo 2 and the Flip are the lowest-priced camera drones on this list.` } },
@@ -7374,7 +7374,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Propeller guards', 'Built in', 'Optional; flight time drops to about 17 min']
         ]
       } },
-      `Three differences decide most purchases. The Flip has the bigger sensor and the longer flight time. The Neo 2 is smaller, lighter and cheaper, and it senses obstacles in every direction. And the Flip carries its propeller guards as part of the design. For all 14 battery prices side by side, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums).`,
+      `Three differences decide most purchases. The Flip has the bigger sensor and the longer flight time. The Neo 2 is smaller, lighter and cheaper, and it senses obstacles in every direction. And the Flip carries its propeller guards as part of the design. For all 14 battery prices side by side, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). To film yourself on the move, see our [follow me drone guide](/blog/best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared).`,
       { h2: `Price: what each package costs` },
       { table: {
         head: ['Package', 'DJI Flip (AUD)', 'DJI Neo 2 (AUD)'],
@@ -8045,7 +8045,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['[Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo)', '$11,248', 'The thermal aircraft in a Plus bundle', '+$3,853']
         ]
       } },
-      `The Plus Combo step is $965, about 13 percent over the standard package (calculated). Our listing describes it as the Matrice 4E with Care coverage. Ask us to confirm the full contents, including how many batteries are in the box, when you request your quote.`,
+      `The Plus Combo step is $965, about 13 percent over the standard package (calculated). Our listing describes it as the Matrice 4E with Care coverage. Ask us to confirm the full contents, including how many batteries are in the box, when you request your quote. For the heavy lift platform, see our [Matrice 400 price guide](/blog/buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules).`,
       { img: { src: '/images/blog-matrice-4e-guide-inline-1.webp', alt: `DJI Matrice 4E Plus Combo and Matrice 4T Plus Combo`, caption: `The 4E is the mapping aircraft and the 4T is the thermal one.` } },
       { h2: `What you get for the money` },
       `The 4E carries three cameras. The wide camera has a 4/3-inch, 20 MP sensor with an f/2.8 to f/11 aperture and a mechanical shutter. A 70 mm medium telephoto and a 168 mm telephoto each have 48 MP sensors. A laser rangefinder measures to 1,800 m on a 20 percent reflective target.`,
@@ -8207,5 +8207,191 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['fishing drone', 'fishing drones australia', 'drone fishing australia', 'drone for fishing', 'best fishing drone', 'fishing drone australia']
+  },
+  {
+    id: 'post-80',
+    slug: 'buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules',
+    intent: 'transactional',
+    title: `Buy the DJI Matrice 400 in Australia: Price, Payload Setup Costs and What to Order`,
+    metaTitle: `DJI Matrice 400 Price Australia and Payload Costs`,
+    metaDescription: `DJI Matrice 400 Worry-Free Plus Combo is $18,550 in Australia. See H30T, L2 and P1 setup costs, DJI specs, the licence rules and get a free quote.`,
+    subtitle: `What the Matrice 400 costs, what each payload adds to the total, the specifications that matter and the licence you need before you fly it for work.`,
+    date: 'December 2026',
+    dateISO: '2026-12-28',
+    modifiedISO: '2026-12-28',
+    readTime: '9 min read',
+    author: 'Enterprise Systems Specialist',
+    tags: ['DJI Matrice 400', 'Buying Guide', 'Enterprise Drones'],
+    excerpt: `The DJI Matrice 400 Worry-Free Plus Combo is $18,550. A working system also needs a payload, from $9,215 for the H30 to $27,410 for the Zenmuse L3. We set out the totals, the specifications and the CASA licence rules.`,
+    image: '/images/blog-matrice-400-guide.webp',
+    imageAlt: `DJI Matrice 400 with the Zenmuse H30T and Zenmuse L2 payloads`,
+    relatedProducts: ['dji-matrice-400-worry-free-plus-combo', 'dji-zenmuse-h30t', 'zenmuse-l2-worry-free-plus-combo', 'bs100-intelligent-battery-station'],
+    content: [
+      `The DJI Matrice 400 costs $18,550 in Australia as the [Matrice 400 Worry-Free Plus Combo](/product/dji-matrice-400-worry-free-plus-combo), with free express shipping. That price is for the aircraft package with Care coverage. It is not a complete working system, because the camera or sensor you hang under it is bought separately.`,
+      `This guide shows what each payload adds to the total, what DJI publishes about the aircraft and which licence you need before paid work. Specifications come from DJI's [Matrice 400 specification page](https://enterprise.dji.com/matrice-400/specs). Sums are labelled calculated.`,
+      { h2: `Matrice 400 setup cost by job` },
+      `Start with the job, then add the payload. These totals are the aircraft package plus one payload, before spare batteries, controller extras or software.`,
+      { table: {
+        head: ['Job', 'Payload', 'Payload price', 'Total (calculated)'],
+        rows: [
+          ['Inspection, no thermal', '[Zenmuse H30 Worry-Free Plus](/product/zenmuse-h30-worry-free-plus-combo)', '$9,215', '$27,765'],
+          ['Thermal inspection and search', '[Zenmuse H30T](/product/dji-zenmuse-h30t)', '$17,335', '$35,885'],
+          ['Full frame mapping', '[Zenmuse P1](/product/dji-zenmuse-p1)', '$11,400', '$29,950'],
+          ['LiDAR survey', '[Zenmuse L2 Worry-Free Plus](/product/zenmuse-l2-worry-free-plus-combo)', '$25,870', '$44,420'],
+          ['Newer LiDAR', '[Zenmuse L3 Worry-Free Plus](/product/zenmuse-l3-worry-free-plus-combo)', '$27,410', '$45,960']
+        ]
+      } },
+      `The payload is often the larger decision. An H30T costs almost as much as the aircraft package, and either LiDAR option costs more than it. Choose the deliverable first: a thermal report, a mapped site or a point cloud. Our [H30T price guide](/blog/buy-dji-zenmuse-h30t-thermal-payload-australia-h30t-vs-h30-prices) and [LiDAR drone guide](/blog/buy-lidar-drone-australia-zenmuse-l2-vs-l3-matrice-400-livox-prices) compare those choices in detail.`,
+      { img: { src: '/images/blog-matrice-400-guide-inline-1.webp', alt: `Zenmuse H30T thermal payload and Zenmuse P1 camera payload`, caption: `The H30T is for thermal work and the P1 is for mapping.` } },
+      { h2: `What DJI publishes about the Matrice 400` },
+      { table: {
+        head: ['Specification (DJI)', 'Matrice 400'],
+        rows: [
+          ['Maximum payload', '6 kg, at the third gimbal connector, at sea level'],
+          ['Maximum flight time', '59 minutes, carrying the H30T only'],
+          ['Maximum hover time', '53 minutes, carrying the H30T only'],
+          ['Takeoff weight with batteries', '9,740 g'],
+          ['Maximum takeoff weight', '15.8 kg'],
+          ['Ingress protection', 'IP55'],
+          ['Operating temperature', '-20 to 50°C without solar radiation'],
+          ['Wind resistance at takeoff and landing', '12 m/s'],
+          ['Video link (O4 Enterprise Enhanced)', '40 km FCC, 20 km CE'],
+          ['ADS-B In receiver', 'Standard, up to 20 km reception']
+        ]
+      } },
+      `Read the flight time with its test condition. It was measured flying forward at 10 m/s in still air, carrying only the H30T, until the battery forced a landing. A heavier payload, wind or a parachute shortens it: DJI gives about 53 minutes with the AP100 parachute. Payload capacity also falls as altitude rises.`,
+      `The IP55 rating helps on wet, dusty sites, but DJI notes it can decline with wear. It does not make the drone waterproof. Our [waterproof drone guide](/blog/waterproof-drones-ip-ratings-explained) explains what the two digits mean.`,
+      `Gimbal limits matter when you combine sensors. DJI rates a single gimbal connector at 1,400 g and each mount of the dual connector at 950 g, and warns that exceeding 950 g shortens damper life. Check the weights before you order a [dual](/product/dji-matrice-400-dual-gimbal-connector) or [third gimbal connector](/product/dji-matrice-400-third-gimbal-connector).`,
+      { h2: `Batteries and charging` },
+      `The Matrice 400 uses the TB100 battery, which DJI rates at 977 Wh, about 4.72 kg and 400 cycles. DJI lists charging from empty to full in 45 minutes in fast mode on 220 V. The [BS100 intelligent battery station](/product/bs100-intelligent-battery-station) is $2,100 and supports the TB100.`,
+      `We do not list the TB100 as a separate product online. Tell us how many flights a day you plan and we will quote spares with the aircraft. A full 977 Wh battery is a heavy item to move, so plan transport and storage as part of the job.`,
+      { img: { src: '/images/blog-matrice-400-guide-inline-2.webp', alt: `BS100 battery station and DJI Matrice 400 propeller`, caption: `Charging and spare parts keep a work day running.` } },
+      { h2: `Three example kits with totals` },
+      `These examples show how quickly a working system adds up. They use our list prices and leave out spare TB100 batteries, which we quote separately.`,
+      { table: { head: ['Kit', 'What is in it', 'Total (calculated)'], rows: [ ['Thermal inspection', 'Aircraft package, H30T and BS100 station', '$37,985'], ['Mapping', 'Aircraft package, P1 and D-RTK 3 station', '$32,270'], ['LiDAR survey', 'Aircraft package, L2 Worry-Free Plus and D-RTK 3', '$46,740'] ] } },
+      `Price a day of work as well as the kit. Count the flights your sites need, the batteries for those flights, the time to charge them and the hours to process the data. A second battery set often saves more time than a more expensive payload, and it is cheaper to order it with the aircraft than to wait for it.`,
+      { h2: `Transport and site setup` },
+      `DJI lists the Matrice 400 at 980 by 760 by 480 mm unfolded with landing gear, and 490 by 490 by 480 mm folded with landing gear and gimbal. The aircraft carrying case is 779 by 363 by 528 mm. Check that your vehicle takes the case, the batteries and the payload boxes before the first job.`,
+      `The aircraft can reach 25 m/s in still air and climb at up to 10 m/s. It flies on GPS, Galileo and BeiDou, adds GLONASS only with the RTK module enabled, and includes an ADS-B In receiver that alerts you to nearby crewed aircraft. It does not replace your own lookout or an airspace check.`,
+      `Plan the launch area too. A drone this size needs a clear, level space well away from people, vehicles and overhead wires. Agree the flight plan with the site owner, keep a spare set of propellers in the case and record each battery's cycle count. DJI rates the TB100 at 400 cycles, so a busy operation will replace batteries over time.`,
+      { h2: `The licence you need before paid work` },
+      `At 9.7 kg with batteries, the Matrice 400 falls in CASA's small category, above 2 kg and up to 25 kg. CASA says you can fly a drone in this class for work without a remote pilot licence or operator's certificate only over your own land and only if you accept no payment. See [CASA's weight categories](https://www.casa.gov.au/drones/operator-accreditation-certificate/drone-weight-categories-and-requirements).`,
+      `If you are paid, or you fly over other people's land for a service, plan on a remote pilot licence (RePL) and an operator's certificate (ReOC), or hire an operator who holds them. CASA explains the certificate on its [ReOC page](https://www.casa.gov.au/drones/remotely-piloted-aircraft-operators-certificate/get-your-reoc). Sort this out before you buy, not after delivery.`,
+      `Even under the landowner exception you need an operator accreditation, a registered drone and records. Our [registration guide](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules) and the [FAQ](/faq) cover the basics.`,
+      { h2: `Is the Matrice 400 the right aircraft?` },
+      `Buy it when you need interchangeable payloads, long flights or an IP rated platform. If your work is mapping or visual inspection on smaller sites, the [Matrice 4E](/product/dji-matrice-4-enterprise) at $7,395 is $11,155 less than the Matrice 400 package alone (calculated). See the [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise) and the [Matrice comparison guide](/blog/buy-dji-matrice-australia-matrice-4-30-400-compared-by-price).`,
+      `For survey accuracy, the Matrice 400 lists RTK fixed accuracy of 1 cm plus 1 ppm horizontally. You need a correction source, such as the [D-RTK 3 station](/product/d-rtk-3-multifunctional-station) at $2,320 or a network service.`,
+      { img: { src: '/images/blog-matrice-400-guide-inline-3.webp', alt: `DJI Matrice 400 and D-RTK 3 base station`, caption: `An RTK base station supplies the corrections for survey work.` } },
+      { h2: `Before you place the order` },
+      { ul: [
+        `**Payload:** which deliverable does the client pay for?`,
+        `**Weight:** does the combined payload stay within the gimbal and aircraft limits?`,
+        `**Licence:** do you or your operator hold a RePL and ReOC for this weight?`,
+        `**Power:** how many batteries and how much charging time do you need per day?`,
+        `**Contents:** ask us to confirm what is in the package, including controller and batteries.`
+      ] },
+      `Browse all [enterprise drones](/category/enterprise-drones) and [cameras and sensors](/category/cameras-sensors) to compare options.`,
+      { h2: `Get a free Matrice 400 quote` },
+      `Send us your job, payload and site conditions and we will confirm the package contents and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much does the DJI Matrice 400 cost in Australia?`, a: `The Matrice 400 Worry-Free Plus Combo is $18,550. A payload is bought separately.` },
+        { q: `What payload can the Matrice 400 carry?`, a: `DJI lists a maximum of 6 kg, measured at the third gimbal connector at sea level.` },
+        { q: `How long does the Matrice 400 fly?`, a: `DJI lists up to 59 minutes in still air carrying only the H30T. Real flights are shorter.` },
+        { q: `Do I need a licence to fly a Matrice 400 for work?`, a: `For paid work you generally need a remote pilot licence and operator's certificate. The exception is unpaid work over your own land.` },
+        { q: `Is the Matrice 400 waterproof?`, a: `It is rated IP55, which resists dust and water jets but is not for immersion.` }
+      ] }
+    ],
+    targetKeywords: ['dji matrice 400', 'dji matrice 400 price', 'matrice 400 australia', 'matrice 400 payload', 'matrice 400 h30t', 'matrice 400 lidar']
+  },
+  {
+    id: 'post-81',
+    slug: 'best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared',
+    intent: 'commercial',
+    title: `Follow Me Drones in Australia: The DJI Drones That Follow You, Compared by Price and Tracking`,
+    metaTitle: `Follow Me Drone Australia: 5 DJI Picks Compared`,
+    metaDescription: `Want a drone that follows you? Compare DJI Neo, Neo 2, Flip, Mini 4 Pro and Air 3S subject tracking, price and flight time, plus the CASA rules.`,
+    subtitle: `Which DJI drones can track and film you, what the tracking can and cannot do around obstacles, what the CASA rules allow and which one to buy.`,
+    date: 'December 2026',
+    dateISO: '2026-12-28',
+    modifiedISO: '2026-12-28',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['Follow Me Drones', 'Buying Guide', 'Camera Drones'],
+    excerpt: `A follow me drone films you without a camera operator. DJI's Neo from $249 has subject tracking, and the Mini 4 Pro and Air 3S add ActiveTrack 360°. We compare five drones and the limits that matter.`,
+    image: '/images/blog-follow-me-drone-guide.webp',
+    imageAlt: `DJI Neo, DJI Flip and DJI Air 3S, drones with subject tracking`,
+    relatedProducts: ['dji-neo-drone-only', 'dji-neo-2-drone-only', 'dji-flip-dji-rc-n3', 'dji-mini-4-pro-rc-2'],
+    content: [
+      `The best follow me drone for most people who run, ride or film themselves is the [DJI Flip at $559](/product/dji-flip-dji-rc-n3): it has subject tracking, built-in propeller guards and a weight under 249 g. The cheapest way in is the [DJI Neo at $249](/product/dji-neo-drone-only). If you want the drone to keep up with faster or more complex movement, the [Mini 4 Pro](/product/dji-mini-4-pro-rc-2) and [Air 3S](/product/dji-air-3s-dji-rc-n3) list ActiveTrack 360°.`,
+      `This guide compares those drones on tracking, flight time and price, and is honest about the limits. Tracking descriptions come from DJI's product pages. Sums are labelled calculated.`,
+      { h2: `The follow me drones compared` },
+      { table: {
+        head: ['Drone', 'Price (AUD)', 'Tracking DJI lists', 'Rated flight time'],
+        rows: [
+          ['[DJI Neo](/product/dji-neo-drone-only)', '$249 drone only', 'Subject tracking', 'About 18 min'],
+          ['[DJI Neo 2](/product/dji-neo-2-drone-only)', '$409 drone only', 'Follow me modes, see our Neo 2 guide', 'Ask us'],
+          ['[DJI Flip](/product/dji-flip-dji-rc-n3)', '$559 with RC-N3', 'Subject tracking', 'Up to 31 min'],
+          ['[DJI Mini 4 Pro](/product/dji-mini-4-pro-rc-2)', '$1,209 with RC 2', 'ActiveTrack 360°', 'Up to 34 min'],
+          ['[DJI Air 3S](/product/dji-air-3s-dji-rc-n3)', '$1,699 with RC-N3', 'ActiveTrack 360°', 'Up to 45 min']
+        ]
+      } },
+      `We also sell the Mini 5 Pro and Mavic 4 Pro, but we have not confirmed their tracking modes from DJI's pages for this guide, so they are not in the table. Ask us if you are considering either one.`,
+      { img: { src: '/images/blog-follow-me-drone-guide-inline-1.webp', alt: `DJI Neo and DJI Neo 2 palm sized drones`, caption: `The Neo and Neo 2 are small enough to carry in a jacket pocket.` } },
+      { h2: `What tracking can and cannot do` },
+      `Read this before you buy. DJI's notes for the Flip say its intelligent functions, including subject tracking, do not support obstacle avoidance. It can brake if it detects something within 1 m at follow speeds below 3 m/s, but at 3 m/s or faster the braking distance may not be enough. That is a jogging pace, so choose open ground.`,
+      `The Mini 4 Pro has omnidirectional obstacle sensing and the Air 3S adds forward-facing LiDAR. Sensors help, but they do not make follow me safe in a forest. Branches, thin wires and poor light can all defeat them.`,
+      { ul: [
+        `Pick an open area with no wires or overhanging trees.`,
+        `Set a return to home height above anything nearby.`,
+        `Start with a slow walk and a short follow before you try speed.`,
+        `Watch the battery and end the session early.`,
+        `Be ready to take over with the sticks at any moment.`
+      ] },
+      `Tracking also depends on the drone seeing you clearly. High contrast clothing, good light and a clean background help. Crowds, deep shade and water glare make it easier to lose the subject.`,
+      { h2: `Which drone suits which activity` },
+      `Match the drone to how fast you move and where you go. This is our practical view, not a DJI rating.`,
+      { table: { head: ['Activity', 'Sensible pick', 'Why'], rows: [ ['Walking, travel clips', 'Neo or Neo 2', 'Small, light and quick to launch'], ['Jogging on an open track', 'Flip', 'Longer flights and propeller guards'], ['Hiking with scenery', 'Mini 4 Pro', 'ActiveTrack 360° and more sensing'], ['Cycling on private open ground', 'Air 3S', 'Longest rated flight and forward LiDAR'] ] } },
+      `Water sports are the hardest case. A drone that follows you over water has little texture below it for positioning, and a failed landing ends the drone. We would not recommend follow me over the sea for a first drone.`,
+      { h2: `Your first follow shot, step by step` },
+      { ul: [ `Charge fully and update the drone and the DJI app at home.`, `Check a CASA verified drone safety app and pick an empty, open spot.`, `Take off, climb above head height and confirm the return to home point.`, `Select yourself as the subject on the screen and check the drone locks on.`, `Walk slowly for a minute, watching how it moves and where it goes.`, `Stop tracking, land and review the footage before you try a faster pace.` ] },
+      `Do the first few sessions at walking pace. You will learn how far behind the drone sits, how it turns when you turn and when it loses you. That is much cheaper to find out in a paddock than on a trail with trees.`,
+      { h2: `CASA rules still apply when the drone follows you` },
+      `Follow me does not change the rules. From CASA's [drone rules page](https://www.casa.gov.au/knowyourdrone/drone-rules):`,
+      { ul: [
+        `Keep the drone within visual line of sight, so do not ride away and forget it.`,
+        `Keep at least 30 m from other people and never fly over anyone.`,
+        `Do not fly higher than 120 m.`,
+        `Do not fly in a populous area, such as a busy beach, park or event.`,
+        `Fly in daylight only and fly one drone at a time.`
+      ] },
+      `That means a follow shot on an empty trail or a private paddock is realistic, while a fun run or a busy waterfront is not. If you are paid for the footage, the flight is work and you must register the drone and hold accreditation or a licence. See our [registration guide](/blog/do-i-need-to-register-a-drone-in-australia-casa-rules).`,
+      { h2: `Which one to buy` },
+      `**Under $300:** the [Neo](/product/dji-neo-drone-only) at $249. It weighs about 135 g, takes off from your palm and lets you set the follow angle and distance. Add a [spare battery](/product/dji-neo-intelligent-flight-battery) at $59, because the rated time is about 18 minutes.`,
+      `**Around $400:** the [Neo 2](/product/dji-neo-2-drone-only) at $409, which is $160 more than the Neo (calculated). Our [Neo 2 combo guide](/blog/dji-neo-2-fly-more-combo-guide) covers its kits.`,
+      `**Around $560:** the [Flip](/product/dji-flip-dji-rc-n3), with longer flights, guards around the propellers and a stronger camera. It is the pick for most people. Our [Flip vs Neo 2 guide](/blog/dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared) compares the two.`,
+      `**$1,200 and up:** the [Mini 4 Pro](/product/dji-mini-4-pro-rc-2) or [Air 3S](/product/dji-air-3s-dji-rc-n3) for ActiveTrack 360°, more sensing and longer flights. The Air 3S is over 250 g, so airport distance rules apply to it.`,
+      { img: { src: '/images/blog-follow-me-drone-guide-inline-2.webp', alt: `DJI Flip and DJI Mini 4 Pro`, caption: `The Flip and Mini 4 Pro both stay light while adding flight time.` } },
+      { h2: `Battery sums for a full session` },
+      `Flight time decides how much you can film. A second battery for the Neo at $59 roughly doubles its rated time to about 36 minutes (calculated). For the Flip, a [spare battery](/product/dji-flip-intelligent-flight-battery) at $99 takes the rated total to about 62 minutes (calculated). Real flights are shorter, and tracking and wind both use more power.`,
+      `Charging matters too. A [charging hub](/category/batteries) lets you top up spares while you fly. Browse [camera drones](/category/camera-drones) to see every model, or read our [beginner drone guide](/blog/best-drones-for-beginners-australia) if this is your first one.`,
+      { img: { src: '/images/blog-follow-me-drone-guide-inline-3.webp', alt: `DJI Air 3S and its spare battery`, caption: `Spare batteries decide how long you can keep filming.` } },
+      `Here is what a session with spare batteries costs. Totals are drone plus spares at our list prices, and flight times are DJI ratings, so real times are shorter.`,
+      { table: { head: ['Setup', 'Cost (calculated)', 'Rated minutes (calculated)'], rows: [ ['Neo plus two spare batteries', '$367', 'About 54'], ['Flip with RC-N3 plus two spares', '$757', 'Up to 93'], ['Mini 4 Pro RC 2 plus one spare', '$1,308', 'Up to 68'], ['Air 3S RC-N3 plus one spare', '$1,918', 'Up to 90'] ] } },
+      `Wind changes these numbers. DJI lists 10.7 m/s wind resistance for the Flip and Mini 4 Pro and 12 m/s for the Air 3S. Following into a headwind uses more power, and a gust can push a small drone off your line, so keep a generous reserve on breezy days. The [FAQ](/faq) answers common ordering questions.`,
+      { h2: `Get a free quote on a follow me drone` },
+      `Tell us what you do, how fast you move and your budget, and we will recommend a drone and spares and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `What is a follow me drone?`, a: `It is a drone that uses subject tracking to keep you in frame and follow your movement while you do something else.` },
+        { q: `What is the cheapest drone that follows you in Australia?`, a: `Of the drones we sell, the DJI Neo at $249 lists subject tracking.` },
+        { q: `Can a follow me drone avoid trees?`, a: `Not reliably. DJI says the Flip's subject tracking does not support obstacle avoidance, and sensors on other models can miss thin branches and wires.` },
+        { q: `Is follow me legal in Australia?`, a: `Yes, if you follow CASA's rules, including line of sight, 30 m from other people and no flying in populous areas.` },
+        { q: `Can a drone follow me on a bike?`, a: `It can on open ground, but watch the speed. DJI warns that braking distance may be insufficient at follow speeds of 3 m/s or faster on the Flip.` }
+      ] }
+    ],
+    targetKeywords: ['follow me drone', 'drone that follows you', 'best follow me drone', 'follow me drone australia', 'drone follow me', 'self following drone']
   }
 ];
