@@ -424,7 +424,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'DJI RC-N3: the phone-based controller' },
       'The [DJI RC-N3](/product/dji-rc-n3-remote-controller) is a compact controller that uses your smartphone as the screen. It is light and affordable, which makes it the default in many Fly More Combos, including the [Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3), [Air 3S](/product/dji-air-3s-dji-rc-n3) and [Flip](/product/dji-flip-dji-rc-n3). If you already own a phone you like flying with, this is the most cost-effective choice. Older owners will also see the RC-N1 and RC-N2 mentioned for earlier aircraft; check compatibility before you buy.',
       { h2: 'DJI RC 2: the built-in screen' },
-      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). The RC Plus for the Inspire 3 is covered in our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). The Air 3 is sold with an RC 2 option; see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the RC 2 price and what it saves inside each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings).',
+      'The [DJI RC 2](/product/dji-rc-2-remote-controller) has a 5.5-inch 1080p display with 700 nits of brightness, so you do not need a phone and the picture stays readable in sunlight. It suits pilots who fly often, want a tidy setup and prefer not to tie up their phone. It is offered with many aircraft, such as the [Mini 4 Pro RC 2](/product/dji-mini-4-pro-rc-2), the [Air 3S Fly More Combo](/product/dji-air-3s-fly-more-combo-dji-rc-2) and the [Mavic 4 Pro](/product/dji-mavic-4-pro-dji-rc-2), and is also sold on its own for compatible drones. Controllers also pair with goggles; see [DJI Goggles 3 vs N3](/blog/buy-fpv-goggles-australia-dji-goggles-3-vs-n3). The RC Plus for the Inspire 3 is covered in our [DJI Inspire 3 price guide](/blog/buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro). The Air 3 is sold with an RC 2 option; see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For the RC 2 price and what it saves inside each package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).',
       { h2: 'DJI RC and RC Pro: the Mavic 3 family' },
       'The original [DJI RC](/product/dji-rc-remote-controller) is a screen controller with long-range support, a good match for the Mavic 3 family. The [DJI RC Pro](/product/dji-rc-pro-remote-controller) is a high-bright professional controller that stays readable in strong sun and is designed for demanding shoots. See the [Mavic 3 Pro Fly More Combo with RC Pro](/product/dji-mavic-3-pro-fly-more-combo-dji-rc-pro).',
       { h2: 'RC Plus and enterprise controllers' },
@@ -955,7 +955,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { h2: 'Which thermal drone should you buy in Australia?' },
       'For most thermal drones Australia buyers compare, the [DJI Matrice 4 Thermal](/product/dji-matrice-4-thermal) is the best all-round choice for inspection and public-safety work. The [DJI Mavic 3 Thermal](/product/dji-mavic-3-thermal) is the most portable, and the [DJI Matrice 30T](/product/dji-matrice-30t) is the most rugged at IP55. If you already own a compatible aircraft, a [Zenmuse H30T](/product/dji-zenmuse-h30t) payload may be the cheaper route.',
       { h2: 'Thermal drone prices in Australia' },
-      'Prices depend on the aircraft, the care coverage and how many batteries come in the box. All prices are in Australian dollars.',
+      'Prices depend on the aircraft, the care coverage and how many batteries come in the box. All prices are in Australian dollars. If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).',
       { table: {
         head: ['Product', 'What it is', 'Price (AUD)'],
         rows: [
@@ -1775,7 +1775,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Controllers:** the DJI RC-N3, which uses your smartphone as the screen, or the DJI RC 2, which has a screen built in.`
       ] },
       { h2: `Four ways to buy the DJI Mini 5 Pro` },
-      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For what the RC 2 saves inside the Mini 5 Pro package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
+      `Every package uses the same aircraft and the same camera. What changes is the controller, the amount of battery power and the price. Here is how the four packages compare. To see where it ranks, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). To compare it with the Mini 4 Pro and Mini 3, read our guide to [which DJI Mini to buy](/blog/which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time). For what the RC 2 saves inside the Mini 5 Pro package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water. For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2043,7 +2043,7 @@ export const BLOG_POSTS: BlogPost[] = [
         `**Sensing:** omnidirectional obstacle sensing with forward LiDAR.`
       ] },
       { h2: `Three ways to buy the DJI Air 3S` },
-      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). To see where it ranks against the other DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the Air 3 packages and prices, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For a starter accessory kit by drone, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water.`,
+      `Every package uses the same aircraft and the same two cameras. What changes is the controller and how much battery power you receive. The table shows what each package includes and its price in Australian dollars. For how its three-axis gimbal works, see [what a drone gimbal is](/blog/what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one). To see where it ranks against the other DJI drones, read our [best camera drone guide](/blog/best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography). For the Air 3 packages and prices, see our [DJI Air 3 price guide](/blog/buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s). For a starter accessory kit by drone, see our [best drone accessories guide](/blog/best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). If you fish, read our [fishing drone guide](/blog/best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget) before you fly near the water. For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).`,
       { table: {
         head: ['Package', 'Controller', 'What is included', 'Price (AUD)'],
         rows: [
@@ -2905,7 +2905,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `DJI Mavic 3 Thermal: the portable choice from $8,249` },
-      `The [DJI Mavic 3 Thermal](/product/dji-mavic-3-thermal) is the lowest-priced thermal aircraft in our range. It adds a 640x512 uncooled thermal camera to a 48 MP wide camera and a 56x hybrid zoom camera, flies for up to 45 minutes and weighs 920 g. DJI positions it for roof, solar, fire and rescue work, and it is small enough to carry in one hand. The [Worry-Free Basic Combo](/product/dji-mavic-3t-worry-free-basic-combo) is listed at the same $8,249 and includes DJI Care Enterprise Basic. The [Plus Combo](/product/dji-mavic-3t-worry-free-plus-combo) at $10,679 includes DJI Care Enterprise Plus. Browse the full [Mavic 3 Enterprise range](/category/enterprise-drones/dji-mavic-3-enterprise).`,
+      `The [DJI Mavic 3 Thermal](/product/dji-mavic-3-thermal) is the lowest-priced thermal aircraft in our range. It adds a 640x512 uncooled thermal camera to a 48 MP wide camera and a 56x hybrid zoom camera, flies for up to 45 minutes and weighs 920 g. DJI positions it for roof, solar, fire and rescue work, and it is small enough to carry in one hand. The [Worry-Free Basic Combo](/product/dji-mavic-3t-worry-free-basic-combo) is listed at the same $8,249 and includes DJI Care Enterprise Basic. The [Plus Combo](/product/dji-mavic-3t-worry-free-plus-combo) at $10,679 includes DJI Care Enterprise Plus. Browse the full [Mavic 3 Enterprise range](/category/enterprise-drones/dji-mavic-3-enterprise). If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).`,
       { h2: `DJI Matrice 4 Thermal and 4T: the all-round day and night aircraft` },
       `The [DJI Matrice 4 Thermal](/product/dji-matrice-4-thermal) at $10,159 pairs a 640x512 thermal camera with 48 MP wide, medium tele and tele cameras, a laser rangefinder and a near-infrared auxiliary light. It flies for up to 49 minutes and weighs 1,219 g. DJI aims it at public safety, search and rescue, and inspection crews working day and night. The [Matrice 4T Plus Combo](/product/dji-matrice-4t-plus-combo) at $11,248 adds a Plus bundle with Care coverage and extra batteries. For most buyers comparing thermal drones this is the best balance of capability and price, and our [DJI Matrice buying guide](/blog/buy-dji-matrice-australia-matrice-4-30-400-compared-by-price) shows where it sits against the rest of the range.`,
       { h2: `DJI Matrice 30T: the weather-sealed workhorse` },
@@ -3818,7 +3818,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `Mavic 3T vs Matrice 4T vs Matrice 30T for search work` },
-      `This table uses the figures on DJI's own specification pages. Flight times are DJI's no-wind laboratory figures, so expect less in a real search.`,
+      `This table uses the figures on DJI's own specification pages. Flight times are DJI's no-wind laboratory figures, so expect less in a real search. If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).`,
       { table: {
         head: ['', 'Mavic 3T', 'Matrice 4T', 'Matrice 30T'],
         rows: [
@@ -4132,7 +4132,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ]
       } },
       { h2: `Mavic 3T vs Matrice 4T vs Matrice 30T for farm use` },
-      `This table uses the figures on DJI's own specification pages. Flight times are DJI's no-wind laboratory figures, so expect less on a windy day.`,
+      `This table uses the figures on DJI's own specification pages. Flight times are DJI's no-wind laboratory figures, so expect less on a windy day. If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).`,
       { table: {
         head: ['', 'Mavic 3T', 'Matrice 4T', 'Matrice 30T'],
         rows: [
@@ -5000,7 +5000,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Photo format', 'JPEG (8-bit) and R-JPEG (16-bit)']
         ]
       } },
-      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 1280 × 1024 output is available with Super Resolution enabled, so plan inspection distances around the native figure. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains what resolution and sensitivity mean in practice, and our [thermal camera vs thermal drone guide](/blog/thermal-camera-vs-thermal-drone-infrared-inspections) covers the alternatives. For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise).`,
+      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 1280 × 1024 output is available with Super Resolution enabled, so plan inspection distances around the native figure. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains what resolution and sensitivity mean in practice, and our [thermal camera vs thermal drone guide](/blog/thermal-camera-vs-thermal-drone-infrared-inspections) covers the alternatives. For the mapping aircraft on its own, see our [Matrice 4E price guide](/blog/buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise). If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).`,
       { h2: `DJI Matrice 4T price: the aircraft, the Plus Combo and the kit around it` },
       `These are the listed prices of the aircraft and the equipment it uses.`,
       { table: {
@@ -5407,7 +5407,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ['Palettes', 'Ten, including White Hot, Black Hot, Iron Red, Arctic and Rainbow']
         ]
       } },
-      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 61° diagonal view is wider than the Matrice 4T's 45°, so each frame covers more ground, but it spreads the same 640 × 512 pixels over it, so fly closer for fine detail. The zoom camera spans 113 to 405 mm equivalent, about 3.6 times optical zoom (calculated), which lets you confirm what the thermal camera has found. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains resolution and sensitivity in practice.`,
+      `Native resolution is 640 × 512, which is 327,680 pixels (calculated). The 61° diagonal view is wider than the Matrice 4T's 45°, so each frame covers more ground, but it spreads the same 640 × 512 pixels over it, so fly closer for fine detail. The zoom camera spans 113 to 405 mm equivalent, about 3.6 times optical zoom (calculated), which lets you confirm what the thermal camera has found. Our guide to [how a thermal imager works](/blog/how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained) explains resolution and sensitivity in practice. If the job runs after dark, read our [night vision drone guide](/blog/night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks).`,
       { img: { src: '/images/blog-matrice-30t-guide-inline-2.webp', alt: `Close view of the DJI Matrice 30T payload with thermal, zoom and wide cameras`, caption: `The payload carries the thermal, zoom, wide and laser modules in one housing.` } },
       { h2: `DJI Matrice 30T price: the aircraft and the combos` },
       `These are the listed prices of the Matrice 30T, the Matrice 30 and their Worry-Free combos.`,
@@ -6846,7 +6846,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI Air 3 is a dual-camera drone with a wide camera, a 70 mm medium tele camera and up to 46 minutes of rated flight. We list the [DJI Air 3 at $1,699](/product/dji-air-3), the [DJI Air 3 Fly More Combo at $2,049](/product/dji-air-3-fly-more-combo) and the [Fly More Combo with the RC 2 screen controller at $2,349](/product/dji-air-3-fly-more-combo-rc-2), all in Australian dollars with free express shipping to any Australian address.`,
       `This guide sets out the figures DJI publishes for the Air 3, what the Fly More Combo saves, what a spare battery costs per rated minute and how the Air 3 compares with the newer [DJI Air 3S](/product/dji-air-3s-dji-rc-n3). Where we add a sum, it is labelled calculated.`,
       { h2: `DJI Air 3 at a glance` },
-      `These are the figures DJI publishes on its [Air 3 support pages](https://www.dji.com/global/support/product/air-3) and in our [Air 3S vs Air 3 guide](/blog/buy-dji-air-3s-australia-combos-vs-air-3). Flight times are measured in test conditions, so real flights are shorter. For what the RC 2 saves in the Air 3 package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums).`,
+      `These are the figures DJI publishes on its [Air 3 support pages](https://www.dji.com/global/support/product/air-3) and in our [Air 3S vs Air 3 guide](/blog/buy-dji-air-3s-australia-combos-vs-air-3). Flight times are measured in test conditions, so real flights are shorter. For what the RC 2 saves in the Air 3 package, see our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). For every DJI battery compared, see our [DJI drone battery prices guide](/blog/buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums). For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).`,
       { table: {
         head: ['Specification', 'DJI figure'],
         rows: [
@@ -7037,7 +7037,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI Mavic 4 Pro is DJI's flagship folding camera drone, with a 100 MP four-thirds Hasselblad main camera, two tele cameras and up to 51 minutes of rated flight. We list the [DJI Mavic 4 Pro with the RC 2 at $3,099](/product/dji-mavic-4-pro-dji-rc-2) and the [Mavic 4 Pro Fly More Combo with the RC 2 at $4,039](/product/dji-mavic-4-pro-fly-more-combo-dji-rc-2), in Australian dollars with free express shipping to any Australian address.`,
       `This guide sets out the figures DJI publishes for the Mavic 4 Pro, what the spares we list cost, what the Fly More Combo adds and how it compares with the [Mavic 3 Pro](/product/dji-mavic-3-pro). Where we add a sum, it is labelled calculated.`,
       { h2: `DJI Mavic 4 Pro at a glance` },
-      `These are the figures DJI publishes on its [Mavic 4 Pro specification page](https://www.dji.com/global/mavic-4-pro/specs). Flight times are measured in test conditions, so real flights are shorter. The RC 2 is covered in our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price).`,
+      `These are the figures DJI publishes on its [Mavic 4 Pro specification page](https://www.dji.com/global/mavic-4-pro/specs). Flight times are measured in test conditions, so real flights are shorter. The RC 2 is covered in our [DJI RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings). To compare video link range across models, see our [long range drone guide](/blog/longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price). For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).`,
       { table: {
         head: ['Specification', 'DJI figure'],
         rows: [
@@ -7240,7 +7240,7 @@ export const BLOG_POSTS: BlogPost[] = [
       `The DJI RC 2 is the screen controller DJI sells with most of its newer camera drones. We list the [DJI RC 2 Remote Controller at $549](/product/dji-rc-2-remote-controller), alongside the [DJI RC-N3 at $165](/product/dji-rc-n3-remote-controller) that uses your phone and the [DJI RC Pro at $1,529](/product/dji-rc-pro-remote-controller) with a brighter screen. Prices are in Australian dollars with free express shipping to any Australian address.`,
       `The key point for buyers is that the RC 2 costs far less inside a drone package than on its own. This guide sets out what DJI publishes for the RC 2, which drones use it, how much each package saves against buying the RC 2 separately, and how it compares with the RC-N3 and the RC Pro. Where we add a sum, it is labelled calculated.`,
       { h2: `DJI RC 2 at a glance` },
-      `These are the figures DJI publishes for the RC 2, as set out in our [controllers guide](/blog/dji-controllers-explained-rc-n3-rc-2-rc-pro). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds).`,
+      `These are the figures DJI publishes for the RC 2, as set out in our [controllers guide](/blog/dji-controllers-explained-rc-n3-rc-2-rc-pro). To compare the three combo versions, see our [Mini 5 Pro Fly More Combo guide](/blog/buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds). For a brighter screen controller, see our [DJI RC Pro 2 price guide](/blog/buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3).`,
       { table: {
         head: ['Specification', 'DJI RC 2'],
         rows: [
@@ -8393,5 +8393,240 @@ export const BLOG_POSTS: BlogPost[] = [
       ] }
     ],
     targetKeywords: ['follow me drone', 'drone that follows you', 'best follow me drone', 'follow me drone australia', 'drone follow me', 'self following drone']
+  },
+  {
+    id: 'post-82',
+    slug: 'buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3',
+    intent: 'transactional',
+    title: `Buy the DJI RC Pro 2 in Australia: Price, Compatible Drones and Whether It Beats the RC 2`,
+    metaTitle: `DJI RC Pro 2 Price Australia: Compatible Drones`,
+    metaDescription: `DJI RC Pro 2 is $1,529 in Australia. See the five compatible drones, screen and battery figures, RC 2 comparison and package totals. Free quotes.`,
+    subtitle: `What the RC Pro 2 costs, which drones it works with, how it compares with the RC 2 and RC-N3, and when the extra money is worth it.`,
+    date: 'December 2026',
+    dateISO: '2026-12-30',
+    modifiedISO: '2026-12-30',
+    readTime: '9 min read',
+    author: 'Flight Operations Team',
+    tags: ['DJI RC Pro 2', 'Buying Guide', 'Controllers & Goggles'],
+    excerpt: `The DJI RC Pro 2 is $1,529. It has a 7.02-inch screen rated at 2,000 nits peak and works with the Mavic 4 Pro, Mini 5 Pro, Mini 4 Pro, Air 3S and Air 3. We compare it with the $549 RC 2 and show what it adds to a drone order.`,
+    image: '/images/blog-rc-pro-2-guide.webp',
+    imageAlt: `DJI RC Pro 2, DJI RC 2 and DJI RC-N3 controllers`,
+    relatedProducts: ['dji-rc-pro-2', 'dji-rc-2-remote-controller', 'dji-rc-n3-remote-controller', 'dji-mavic-4-pro-dji-rc-2'],
+    content: [
+      `The [DJI RC Pro 2](/product/dji-rc-pro-2) costs $1,529 in Australia, with free express shipping. It is a controller with its own bright screen, and you buy it on top of a drone package or as a replacement for the controller that came in one. You can add it to your cart or ask for a written quote.`,
+      `This guide covers which drones it works with, what the screen and battery figures mean, how it compares with the RC 2 and RC-N3 and what the total comes to with a drone. Figures come from DJI's [RC Pro 2 specification page](https://www.dji.com/uk/rc-pro-2/specs). Sums are labelled calculated.`,
+      { h2: `Which drones work with the RC Pro 2` },
+      `Check this first. DJI lists five supported aircraft, and it says to watch official updates for any future models. If your drone is not on the list, do not order the controller expecting it to work.`,
+      { table: {
+        head: ['Supported drone (DJI)', 'Our listing', 'Price (AUD)'],
+        rows: [
+          ['DJI Mavic 4 Pro', '[Mavic 4 Pro with RC 2](/product/dji-mavic-4-pro-dji-rc-2)', '$3,099'],
+          ['DJI Mini 5 Pro', '[Mini 5 Pro with RC-N3](/product/dji-mini-5-pro-dji-rc-n3)', '$1,119'],
+          ['DJI Mini 4 Pro', '[Mini 4 Pro with RC 2](/product/dji-mini-4-pro-rc-2)', '$1,209'],
+          ['DJI Air 3S', '[Air 3S with RC-N3](/product/dji-air-3s-dji-rc-n3)', '$1,699'],
+          ['DJI Air 3', '[Air 3 Fly More Combo with RC 2](/product/dji-air-3-fly-more-combo-rc-2)', '$2,349']
+        ]
+      } },
+      `The Mavic 3 series is not on the list. Owners of a Mavic 3 Pro should look at the [RC Pro](/product/dji-rc-pro-remote-controller), which we also list at $1,529, and confirm the model match before ordering. The Flip, Neo and Lito drones are not on the list either.`,
+      { img: { src: '/images/blog-rc-pro-2-guide-inline-1.webp', alt: `DJI RC Pro 2 and DJI Mavic 4 Pro`, caption: `The Mavic 4 Pro is the drone that uses the controller's own video link to the full.` } },
+      { h2: `What DJI publishes about the RC Pro 2` },
+      { table: {
+        head: ['Specification (DJI)', 'RC Pro 2'],
+        rows: [
+          ['Screen', '7.02 inches, 1920 x 1200, 60 fps'],
+          ['Brightness', '2,000 nits peak at 10% APL, 1,600 nits sustained'],
+          ['Operating time', '4 hours in DJI laboratory test'],
+          ['Charging', '1.5 hours with the DJI 65 W charger'],
+          ['Battery', '44.64 Wh'],
+          ['Weight', 'About 750 g'],
+          ['Storage', '128 GB internal, about 100 GB free, plus microSD'],
+          ['Video output', 'HDMI port'],
+          ['Operating temperature', '-10 to 40°C']
+        ]
+      } },
+      `Two footnotes matter. The four hours were measured at 25°C with a Mavic 4 Pro in normal flight, recording 1080p at 60 fps. Also, with drones other than the Mavic 4 Pro, the video link switches to that drone's own transmission system, so you do not gain range by changing controller.`,
+      { h2: `RC Pro 2 vs RC 2 vs RC-N3` },
+      { table: {
+        head: ['', 'RC-N3', 'RC 2', 'RC Pro 2'],
+        rows: [
+          ['Price (AUD)', '$165', '$549', '$1,529'],
+          ['Screen', 'Your phone', '5.5-inch, 700 nits', '7.02-inch, 2,000 nits peak'],
+          ['Operating time', 'See our RC guide', 'About 3 hours', '4 hours'],
+          ['Weight', 'Plus your phone', 'About 420 g', 'About 750 g']
+        ]
+      } },
+      `The RC Pro 2 costs $980 more than the RC 2 (calculated). For that you get a screen about 1.5 inches larger, far higher brightness, an extra hour of rated time, more storage and an HDMI output. The price is 330 g of extra weight in your hands (calculated from 750 g and 420 g).`,
+      `The [RC 2](/product/dji-rc-2-remote-controller) suits most pilots. The [RC-N3](/product/dji-rc-n3-remote-controller) suits people who are happy to use their phone. Our [RC 2 price guide](/blog/buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings) explains those two in detail.`,
+      { img: { src: '/images/blog-rc-pro-2-guide-inline-2.webp', alt: `DJI RC 2 and DJI RC-N3 controllers`, caption: `The RC 2 has a screen built in, while the RC-N3 holds your phone.` } },
+      { h2: `Who should pay for it` },
+      { ul: [
+        `**Outdoor shooters in hard sun:** the 1,600 nit sustained brightness is the main reason to upgrade.`,
+        `**Long days:** four rated hours means fewer controller top-ups.`,
+        `**Client monitoring:** the HDMI port feeds an external screen.`,
+        `**Frequent downloaders:** 128 GB of storage holds more screen recordings.`
+      ] },
+      `If you fly occasionally at dawn or in shade, the RC 2 does the job and the $980 is better spent on batteries. A [Mavic 4 Pro battery](/product/dji-mavic-4-pro-intelligent-flight-battery) is one place it could go.`,
+      { h2: `Total cost with a drone` },
+      `Most of our packages already include a controller. Adding an RC Pro 2 means you end up with two. That can be useful as a backup, but it is money you should plan for.`,
+      { table: {
+        head: ['Order', 'Total (calculated)'],
+        rows: [
+          ['Mavic 4 Pro with RC 2, plus RC Pro 2', '$4,628'],
+          ['Air 3S with RC-N3, plus RC Pro 2', '$3,228'],
+          ['Mini 5 Pro with RC-N3, plus RC Pro 2', '$2,648'],
+          ['Mini 4 Pro with RC 2, plus RC Pro 2', '$2,738']
+        ]
+      } },
+      `On the Mini drones the controller costs more than the aircraft package itself in the Mini 5 Pro case. Buy it for a Mini only if you need the screen for work. See the [Mavic 4 Pro price guide](/blog/buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro) for combo choices.`,
+      { img: { src: '/images/blog-rc-pro-2-guide-inline-3.webp', alt: `DJI Air 3S and DJI Mini 5 Pro, two drones the RC Pro 2 supports`, caption: `Check your drone is on DJI's supported list before ordering.` } },
+      { h2: `Connections, navigation and charging` },
+      `DJI describes the antennas as high-gain multibeam units in a 2T4R layout. The controller also has Wi-Fi up to 802.11ax and Bluetooth 5.2, so downloading updates does not depend on your phone. It receives GPS, BeiDou and Galileo positioning, and the screen reads 10 touch points at once.`,
+      `Charging uses the PD protocol at up to 65 W (20 V at 3.25 A). DJI's 1.5 hour figure assumes its own 65 W portable charger. A weaker phone charger will be slower, so carry a suitable one if you top up between jobs. Folded, the controller measures 182 x 139 x 61 mm, which matters if your drone bag has a tight controller slot.`,
+      { h2: `Storage temperatures for Australian conditions` },
+      `Heat in a vehicle is the common way to damage a controller battery. DJI publishes storage limits that tighten as the storage period gets longer.`,
+      { table: {
+        head: ['Stored for (DJI)', 'Temperature range'],
+        rows: [
+          ['Under one month', '-30 to 60°C'],
+          ['One to three months', '-30 to 45°C'],
+          ['Three to six months', '-30 to 35°C'],
+          ['Over six months', '-30 to 25°C']
+        ]
+      } },
+      `If the controller sits through summer between jobs, keep it indoors. Let it cool before charging, because charging is only rated from 5 to 40°C. The rated operating range tops out at 40°C, so shade it on very hot days.`,
+      { h2: `Questions to answer before you order` },
+      { ul: [
+        `**Is your drone on the list?** Mavic 4 Pro, Mini 5 Pro, Mini 4 Pro, Air 3S or Air 3.`,
+        `**Do you already own a controller?** If your package has an RC 2, the upgrade costs the full $1,529, not the $980 difference, unless you sell or keep the RC 2 as a spare.`,
+        `**Where do you fly?** Open sun favours the brighter screen.`,
+        `**Do you show clients live footage?** The HDMI output is the reason to choose it.`,
+        `**Can you carry the weight?** It is about 750 g, held for the whole flight.`
+      ] },
+      `A neck strap or a tripod mount can make long sessions more comfortable. Ask for what you want to add in your quote and we will confirm what fits this controller.`,
+      { h2: `Set up and care` },
+      `Activate and update the controller at home before the first flight, and check the drone's firmware is current too. Charge between 5°C and 40°C. DJI's storage limits get tighter the longer the controller sits unused, so keep it somewhere cool and dry, not in a parked car in summer.`,
+      `DJI recommends specific microSD cards, including Lexar and Kingston models from 64 GB to 512 GB, at UHS-I speed grade 3 or better. Browse [controllers and accessories](/category/batteries) and [camera drones](/category/camera-drones) if you are building a full kit, or read the [FAQ](/faq).`,
+      { h2: `Get a free RC Pro 2 quote` },
+      `Tell us which drone you own or plan to buy and we will confirm compatibility and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `How much is the DJI RC Pro 2 in Australia?`, a: `We list the DJI RC Pro 2 at $1,529 with free express shipping.` },
+        { q: `Which drones work with the RC Pro 2?`, a: `DJI lists the Mavic 4 Pro, Mini 5 Pro, Mini 4 Pro, Air 3S and Air 3.` },
+        { q: `Does the RC Pro 2 work with the Mavic 3 Pro?`, a: `The Mavic 3 Pro is not on DJI's supported list for this controller.` },
+        { q: `Is the RC Pro 2 better than the RC 2?`, a: `It has a larger, much brighter screen and a longer rated time, but costs $980 more.` },
+        { q: `Does the RC Pro 2 add range?`, a: `Not on drones other than the Mavic 4 Pro, because it uses that drone's own transmission system.` }
+      ] }
+    ],
+    targetKeywords: ['dji rc pro 2', 'dji rc pro 2 price', 'rc pro 2 compatibility', 'dji rc pro 2 vs rc 2', 'dji rc pro 2 australia', 'rc pro 2 controller']
+  },
+  {
+    id: 'post-83',
+    slug: 'night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks',
+    intent: 'commercial',
+    title: `Night Vision Drones in Australia: Thermal vs Low Light, the CASA Night Rules and What to Buy`,
+    metaTitle: `Night Vision Drone Australia: Rules and Picks`,
+    metaDescription: `Buying a night vision drone in Australia? Learn thermal vs low light, the CASA night flying rule and compare DJI Mavic 3T, Matrice 4T and 30T prices.`,
+    subtitle: `What people mean by a night vision drone, which DJI drones see in the dark, and the licence you need before you fly one after sunset.`,
+    date: 'December 2026',
+    dateISO: '2026-12-30',
+    modifiedISO: '2026-12-30',
+    readTime: '10 min read',
+    author: 'Enterprise Systems Specialist',
+    tags: ['Night Vision Drones', 'Buying Guide', 'Thermal Drones'],
+    excerpt: `A night vision drone is usually a thermal drone or a camera with strong low light performance. In Australia, night flying needs a ReOC and a remote pilot licence. We compare the options from $1,119 to $15,473.`,
+    image: '/images/blog-night-vision-drone-guide.webp',
+    imageAlt: `DJI Matrice 4T, DJI Mavic 3T and DJI Matrice 30T thermal drones`,
+    relatedProducts: ['dji-mavic-3t-worry-free-basic-combo', 'dji-matrice-4-thermal', 'matrice-30t-worry-free-basic-combo', 'dji-al1-spotlight'],
+    content: [
+      `In Australia you cannot fly a drone at night for fun. CASA says night flying needs a remotely piloted aircraft operator's certificate (ReOC) and a remote pilot licence (RePL), or a licensed pilot you employ, plus training, records and a risk assessment. Check this before you buy a night vision drone. The detail is on [CASA's flying at night page](https://www.casa.gov.au/drones/flight-authorisations/flying-night).`,
+      `With that settled, this guide explains the two kinds of night capable drone, compares the DJI models we sell and shows who each one suits. Figures for the Matrice 4 series come from DJI's [specification page](https://enterprise.dji.com/matrice-4-series/specs). Sums are labelled calculated.`,
+      { h2: `Thermal or low light: two different things` },
+      { table: {
+        head: ['', 'Thermal camera', 'Low light camera'],
+        rows: [
+          ['What it sees', 'Heat differences', 'Reflected light, however faint'],
+          ['Needs light?', 'No', 'Some light, or an infrared helper'],
+          ['Good for', 'Finding people, animals, hot equipment', 'Reading detail, colour, plates and labels'],
+          ['Also useful by day?', 'Yes, for roofs, solar and leaks', 'Yes, as a normal camera']
+        ]
+      } },
+      `Green tinted night vision goggles are a different technology again. Drones do not work that way. A thermal picture shows warm and cool shapes, and it will not let you read a number plate. A low light camera can show detail, but only if there is something to see by.`,
+      `That is why the better enterprise drones carry both. You find something with the thermal camera and then confirm what it is with a zoom camera.`,
+      { img: { src: '/images/blog-night-vision-drone-guide-inline-1.webp', alt: `DJI Matrice 4T thermal drone and DJI Mavic 3T`, caption: `Thermal drones carry visible cameras alongside the thermal sensor.` } },
+      { h2: `Night capable drones compared` },
+      { table: {
+        head: ['Drone', 'Price (AUD)', 'What helps after dark'],
+        rows: [
+          ['[DJI Mavic 3T](/product/dji-mavic-3t-worry-free-basic-combo)', '$8,249', 'Thermal camera in a compact airframe'],
+          ['[DJI Matrice 4T](/product/dji-matrice-4-thermal)', '$10,159', '640 x 512 thermal, night scene mode, infrared illumination, laser rangefinder'],
+          ['[DJI Matrice 30T](/product/matrice-30t-worry-free-basic-combo)', '$14,917', 'Thermal camera in an IP55 airframe'],
+          ['[Matrice 30T Worry-Free Plus](/product/matrice-30t-worry-free-plus-combo)', '$15,473', 'The 30T with Plus level Care']
+        ]
+      } },
+      `DJI lists the Matrice 4T thermal camera at 640 x 512, rising to 1280 x 1024 with super resolution. It also lists night scene ISO up to 409,600 on the wide camera and up to 819,200 on the tele camera, a near infrared illuminator and a laser rangefinder measuring to 1,800 m on a suitable target. These are maker figures, not a promise for your site.`,
+      `The Matrice 30T costs $4,758 more than the Matrice 4T (calculated) and adds an ingress protection rating for wet and dusty work. Our [Matrice 4T guide](/blog/buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost) and [Matrice 30T guide](/blog/buy-dji-matrice-30t-australia-price-worry-free-combos-ip55-thermal-drone-setup-cost) go further.`,
+      { h2: `Can a consumer drone do the job?` },
+      `Consumer drones have no thermal camera. Some have better sensors and obstacle sensing that help when the light is fading. The [Air 3S](/product/dji-air-3s-dji-rc-n3) at $1,699 lists forward facing LiDAR, and the [Mini 5 Pro](/product/dji-mini-5-pro-dji-rc-n3) at $1,119 lists LiDAR with a night-time measuring range of 0.5 to 25 m.`,
+      `That helps with obstacles, not with the law. Flying a consumer drone after dark still needs the same ReOC and licence. For recreational pilots, use these features for low light scenes in daylight hours only, as CASA's [recreational rules](https://www.casa.gov.au/knowyourdrone/drone-rules) require.`,
+      { img: { src: '/images/blog-night-vision-drone-guide-inline-2.webp', alt: `DJI Air 3S and DJI Mini 5 Pro camera drones`, caption: `Consumer drones can sense in dim light but do not see heat.` } },
+      { h2: `Who buys a night vision drone` },
+      { ul: [
+        `**Search and rescue teams:** thermal finds warm bodies in bush and water margins. See our [search and rescue guide](/blog/buy-search-and-rescue-drone-australia-thermal-drones-matrice-4t-m30t-mavic-3t-prices).`,
+        `**Security operators:** a zoom camera and thermal together cover a perimeter.`,
+        `**Utilities:** hot joints and panels show on thermal by day or night.`,
+        `**Graziers:** stock checks, subject to the licence rules. See the [livestock thermal guide](/blog/buy-thermal-drone-for-livestock-australia-cattle-sheep-counting-strays-prices).`
+      ] },
+      `If your work is in daylight, such as solar or roof inspection, you may not need a night approval at all. Thermal works in the day too, and daytime flying under an operator accreditation is simpler for small drones. Check the weight category that applies to your aircraft.`,
+      { h2: `What CASA asks you to have in place` },
+      `Holding the certificate and licence is only the start. CASA's page also asks the operator to train and test the remote pilot for night work, keep records of that training and testing, assess the risks of each operation and write down the practices and procedures. An operator can use CASA's sample operations manual with CASA Instrument 01/17 inserted, or apply for approval of its own procedures.`,
+      `If you do not hold these, you have two choices: hire a licensed operator who does, or work toward your own certificate before buying. We would rather you find that out before spending $8,249 or more.`,
+      { h2: `Planning a night job` },
+      { ul: [
+        `**Walk the site in daylight.** Note power lines, trees, masts and a landing area.`,
+        `**Light the take off and landing point** so you can see the aircraft return.`,
+        `**Set the return to home height** above the tallest obstacle you found.`,
+        `**Charge every battery and the controller** the night before.`,
+        `**Agree on who watches the drone** while the pilot watches the screen.`,
+        `**Write down the result**, including anything that went wrong, for your training records.`
+      ] },
+      `Cold nights and dew affect both batteries and lenses. Keep batteries warm before take off, wipe glass gently and let gear dry indoors before you pack it away.`,
+      { h2: `Price steps compared` },
+      { table: {
+        head: ['Step', 'Price (AUD)', 'More than the Mavic 3T (calculated)'],
+        rows: [
+          ['DJI Mavic 3T Worry-Free Basic', '$8,249', '$0'],
+          ['DJI Matrice 4T', '$10,159', '$1,910'],
+          ['DJI Matrice 30T Worry-Free Basic', '$14,917', '$6,668'],
+          ['DJI Matrice 30T Worry-Free Plus', '$15,473', '$7,224']
+        ]
+      } },
+      `Pay for the Matrice 4T if you want the infrared illuminator and rangefinder. Pay for the 30T if the work goes ahead in rain or dust. Choose the Mavic 3T if you need a small aircraft that is quick to carry and launch. Our [thermal drone comparison](/blog/buy-dji-thermal-drone-australia-mavic-3t-vs-matrice-4t-vs-matrice-30t-prices) sets the three side by side.`,
+      { h2: `Lights and accessories` },
+      `The [DJI AL1 Spotlight](/product/dji-al1-spotlight) is $460. It can help a visible camera see what thermal has found. Confirm it fits your aircraft before ordering. Add spare batteries too, since night jobs often run past one flight.`,
+      `A night kit worked through: the Matrice 4T at $10,159 plus the AL1 Spotlight at $460 comes to $10,619 (calculated), before spare batteries. Licence, training and insurance costs sit on top and vary by provider, so get those quotes separately.`,
+      { img: { src: '/images/blog-night-vision-drone-guide-inline-3.webp', alt: `DJI AL1 Spotlight and DJI Matrice 30T`, caption: `A spotlight helps the visible camera confirm what the thermal camera found.` } },
+      { h2: `What to settle before ordering` },
+      { ul: [
+        `**Licence:** who holds the ReOC and RePL?`,
+        `**Target:** do you need to find heat, read detail, or both?`,
+        `**Weather:** will you fly in rain or dust, which favours the 30T?`,
+        `**Flight plan:** how long is each job, and how many batteries?`,
+        `**Records:** how will you store footage and training logs?`
+      ] },
+      `Night work also raises privacy and site questions. Tell the people who own or manage the land, keep to your risk assessment and do not record people who have not agreed. Common questions are on the [FAQ](/faq), and every thermal option sits in [enterprise drones](/category/enterprise-drones) and [cameras and sensors](/category/cameras-sensors).`,
+      { h2: `Get a free quote on a night vision drone` },
+      `Tell us what you need to find, how often you fly and whether you hold a ReOC, and we will recommend a setup and send a written quote before you pay. Quotes are free. Use the [quote form](/quote), the buttons on each product above or the form below.`,
+      { h2: `How buying from Drones for Sale works` },
+      `Every order ships free to any Australian address by express courier, with signature on delivery and transit insurance. Prices are in Australian dollars. You can pay by cryptocurrency with a 10% discount, or by bank transfer, PayID or Osko. Order through the [order form](/order) or ask a question on the [contact page](/contact). Unopened hardware in its original packaging can be returned within 30 days of receipt, and Australian Consumer Law guarantees apply.`,
+      { faq: [
+        { q: `Can I fly a drone at night in Australia?`, a: `Not for fun. CASA requires a ReOC and a remote pilot licence, or a licensed pilot, plus training and a risk assessment.` },
+        { q: `Is a thermal drone the same as a night vision drone?`, a: `Not quite. Thermal sees heat without light. A low light camera needs some light.` },
+        { q: `What is the cheapest thermal drone you sell for night work?`, a: `Of those in this guide, the Mavic 3T Worry-Free Basic Combo at $8,249.` },
+        { q: `Do consumer DJI drones see heat?`, a: `No. The consumer camera drones in this guide have no thermal camera.` },
+        { q: `Can thermal drones be used in daylight?`, a: `Yes. Daytime roof, solar and leak inspections are common uses.` }
+      ] }
+    ],
+    targetKeywords: ['night vision drone', 'drone with night vision', 'night vision drone australia', 'drone that can see at night', 'night drone', 'thermal night vision drone']
   }
 ];

@@ -1132,3 +1132,7 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 ## Matrice 400 and follow me drone guides (28 Dec 2026, OpenSEO AU volumes)
 - buy-dji-matrice-400-australia-...: dji matrice 400 (390, KD 0), transactional.
 - best-follow-me-drone-australia-...: follow me drone (260), drone that follows you (260), commercial. "drone follow me" moved here from the real estate guide.
+
+## RC Pro 2 and night vision drone guides (30 Dec 2026, OpenSEO AU volumes)
+- buy-dji-rc-pro-2-australia-...: dji rc pro 2 (390, KD 0), transactional.
+- night-vision-drone-australia-...: drone with night vision (170, KD 0), commercial.

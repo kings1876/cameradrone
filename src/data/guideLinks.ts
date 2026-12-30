@@ -3,6 +3,8 @@
 import { BLOG_POSTS } from './content';
 
 const HOME = [
+  'buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3',
+  'night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks',
   'buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules',
   'best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared',
   'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
@@ -68,6 +70,7 @@ const HOME = [
 
 const BY_CATEGORY: Record<string, string[]> = {
   'camera-drones': [
+    'buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3',
     'best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared',
     'best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget',
     'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds',
@@ -100,6 +103,7 @@ const BY_CATEGORY: Record<string, string[]> = {
     'best-drone-for-sale-australia-2026-buyers-guide'
   ],
   'enterprise-drones': [
+    'night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks',
     'buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules',
     'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
     'buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead',
@@ -157,6 +161,7 @@ const BY_CATEGORY: Record<string, string[]> = {
     'agricultural-spraying-drones-australia-guide'
   ],
   batteries: [
+    'buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3',
     'buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums',
     'best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs',
     'buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings',
@@ -173,7 +178,7 @@ const BY_SUBCATEGORY: Record<string, string[]> = {
   'DJI Matrice': ['buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules', 'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise', 'buy-dji-matrice-australia-matrice-4-30-400-compared-by-price'],
   'DJI Mini & Air': ['best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget', 'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds', 'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price', 'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared', 'which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time', 'buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s', 'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography', 'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip'],
   'DJI Inspire 3': ['buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro'],
-  'Controllers & Goggles': ['buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings'],
+  'Controllers & Goggles': ['buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3', 'buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings'],
   'Drone Batteries': ['buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums', 'best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs'],
   'Charging Hubs': ['buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums'],
   'Propellers & Guards': ['best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs'],
@@ -186,7 +191,7 @@ const BY_SUBCATEGORY: Record<string, string[]> = {
   'DJI Mavic 4': ['longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price', 'buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro'],
   'DJI Mavic 3': ['what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one', 'buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro'],
   'DJI Mavic 3 Enterprise': ['best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs', 'buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m'],
-  'Thermal Cameras': ['buy-dji-matrice-30t-australia-price-worry-free-combos-ip55-thermal-drone-setup-cost', 'buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost', 'buy-dji-mavic-3t-australia-price-worry-free-combos-thermal-drone-setup-cost', 'buy-roof-and-building-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-prices', 'buy-power-line-inspection-drone-australia-thermal-zoom-drones-matrice-4-zenmuse-h30-prices', 'buy-drone-heat-camera-australia-thermal-drones-payloads', 'buy-solar-farm-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-h30t-prices', 'buy-thermal-drone-for-livestock-australia-cattle-sheep-counting-strays-prices', 'buy-search-and-rescue-drone-australia-thermal-drones-matrice-4t-m30t-mavic-3t-prices', 'how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained', 'buy-dji-zenmuse-h30t-thermal-payload-australia-h30t-vs-h30-prices', 'buy-dji-thermal-drone-australia-mavic-3t-vs-matrice-4t-vs-matrice-30t-prices', 'buy-thermal-imaging-camera-australia-flir-vs-dji-thermal-cameras', 'thermal-drones-australia-guide', 'thermal-camera-vs-thermal-drone-infrared-inspections'],
+  'Thermal Cameras': ['night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks', 'buy-dji-matrice-30t-australia-price-worry-free-combos-ip55-thermal-drone-setup-cost', 'buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost', 'buy-dji-mavic-3t-australia-price-worry-free-combos-thermal-drone-setup-cost', 'buy-roof-and-building-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-prices', 'buy-power-line-inspection-drone-australia-thermal-zoom-drones-matrice-4-zenmuse-h30-prices', 'buy-drone-heat-camera-australia-thermal-drones-payloads', 'buy-solar-farm-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-h30t-prices', 'buy-thermal-drone-for-livestock-australia-cattle-sheep-counting-strays-prices', 'buy-search-and-rescue-drone-australia-thermal-drones-matrice-4t-m30t-mavic-3t-prices', 'how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained', 'buy-dji-zenmuse-h30t-thermal-payload-australia-h30t-vs-h30-prices', 'buy-dji-thermal-drone-australia-mavic-3t-vs-matrice-4t-vs-matrice-30t-prices', 'buy-thermal-imaging-camera-australia-flir-vs-dji-thermal-cameras', 'thermal-drones-australia-guide', 'thermal-camera-vs-thermal-drone-infrared-inspections'],
   'LiDAR Sensors': ['buy-livox-lidar-australia-avia-2-vs-avia-tele-15-mid-70-mid-360s-prices', 'buy-lidar-drone-australia-zenmuse-l2-vs-l3-matrice-400-livox-prices', 'lidar-vs-photogrammetry-drone-mapping-australia', 'thermal-drones-australia-guide'],
   'DJI Dock': ['buy-dji-dock-3-vs-dock-2-australia-price-packages-drone-in-a-box', 'buy-dji-matrice-australia-matrice-4-30-400-compared-by-price', 'thermal-drones-australia-guide', 'enterprise-drones-matrice-mavic-3-enterprise-guide'],
   'DJI Zenmuse Cameras': ['buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules', 'buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices', 'buy-power-line-inspection-drone-australia-thermal-zoom-drones-matrice-4-zenmuse-h30-prices', 'buy-lidar-drone-australia-zenmuse-l2-vs-l3-matrice-400-livox-prices', 'buy-dji-zenmuse-h30t-thermal-payload-australia-h30t-vs-h30-prices', 'buy-dji-thermal-drone-australia-mavic-3t-vs-matrice-4t-vs-matrice-30t-prices', 'lidar-vs-photogrammetry-drone-mapping-australia'],

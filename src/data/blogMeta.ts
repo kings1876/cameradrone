@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-82",
+    "slug": "buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3",
+    "intent": "transactional",
+    "title": "Buy the DJI RC Pro 2 in Australia: Price, Compatible Drones and Whether It Beats the RC 2",
+    "metaTitle": "DJI RC Pro 2 Price Australia: Compatible Drones",
+    "metaDescription": "DJI RC Pro 2 is $1,529 in Australia. See the five compatible drones, screen and battery figures, RC 2 comparison and package totals. Free quotes.",
+    "subtitle": "What the RC Pro 2 costs, which drones it works with, how it compares with the RC 2 and RC-N3, and when the extra money is worth it.",
+    "date": "December 2026",
+    "dateISO": "2026-12-30",
+    "modifiedISO": "2026-12-30",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "DJI RC Pro 2",
+      "Buying Guide",
+      "Controllers & Goggles"
+    ],
+    "excerpt": "The DJI RC Pro 2 is $1,529. It has a 7.02-inch screen rated at 2,000 nits peak and works with the Mavic 4 Pro, Mini 5 Pro, Mini 4 Pro, Air 3S and Air 3. We compare it with the $549 RC 2 and show what it adds to a drone order.",
+    "image": "/images/blog-rc-pro-2-guide.webp",
+    "imageAlt": "DJI RC Pro 2, DJI RC 2 and DJI RC-N3 controllers",
+    "relatedProducts": [
+      "dji-rc-pro-2",
+      "dji-rc-2-remote-controller",
+      "dji-rc-n3-remote-controller",
+      "dji-mavic-4-pro-dji-rc-2"
+    ],
+    "targetKeywords": [
+      "dji rc pro 2",
+      "dji rc pro 2 price",
+      "rc pro 2 compatibility",
+      "dji rc pro 2 vs rc 2",
+      "dji rc pro 2 australia",
+      "rc pro 2 controller"
+    ],
+    "wordCount": 1407,
+    "faq": [
+      {
+        "q": "How much is the DJI RC Pro 2 in Australia?",
+        "a": "We list the DJI RC Pro 2 at $1,529 with free express shipping."
+      },
+      {
+        "q": "Which drones work with the RC Pro 2?",
+        "a": "DJI lists the Mavic 4 Pro, Mini 5 Pro, Mini 4 Pro, Air 3S and Air 3."
+      },
+      {
+        "q": "Does the RC Pro 2 work with the Mavic 3 Pro?",
+        "a": "The Mavic 3 Pro is not on DJI's supported list for this controller."
+      },
+      {
+        "q": "Is the RC Pro 2 better than the RC 2?",
+        "a": "It has a larger, much brighter screen and a longer rated time, but costs $980 more."
+      },
+      {
+        "q": "Does the RC Pro 2 add range?",
+        "a": "Not on drones other than the Mavic 4 Pro, because it uses that drone's own transmission system."
+      }
+    ]
+  },
+  {
+    "id": "post-83",
+    "slug": "night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks",
+    "intent": "commercial",
+    "title": "Night Vision Drones in Australia: Thermal vs Low Light, the CASA Night Rules and What to Buy",
+    "metaTitle": "Night Vision Drone Australia: Rules and Picks",
+    "metaDescription": "Buying a night vision drone in Australia? Learn thermal vs low light, the CASA night flying rule and compare DJI Mavic 3T, Matrice 4T and 30T prices.",
+    "subtitle": "What people mean by a night vision drone, which DJI drones see in the dark, and the licence you need before you fly one after sunset.",
+    "date": "December 2026",
+    "dateISO": "2026-12-30",
+    "modifiedISO": "2026-12-30",
+    "readTime": "10 min read",
+    "author": "Enterprise Systems Specialist",
+    "tags": [
+      "Night Vision Drones",
+      "Buying Guide",
+      "Thermal Drones"
+    ],
+    "excerpt": "A night vision drone is usually a thermal drone or a camera with strong low light performance. In Australia, night flying needs a ReOC and a remote pilot licence. We compare the options from $1,119 to $15,473.",
+    "image": "/images/blog-night-vision-drone-guide.webp",
+    "imageAlt": "DJI Matrice 4T, DJI Mavic 3T and DJI Matrice 30T thermal drones",
+    "relatedProducts": [
+      "dji-mavic-3t-worry-free-basic-combo",
+      "dji-matrice-4-thermal",
+      "matrice-30t-worry-free-basic-combo",
+      "dji-al1-spotlight"
+    ],
+    "targetKeywords": [
+      "night vision drone",
+      "drone with night vision",
+      "night vision drone australia",
+      "drone that can see at night",
+      "night drone",
+      "thermal night vision drone"
+    ],
+    "wordCount": 1334,
+    "faq": [
+      {
+        "q": "Can I fly a drone at night in Australia?",
+        "a": "Not for fun. CASA requires a ReOC and a remote pilot licence, or a licensed pilot, plus training and a risk assessment."
+      },
+      {
+        "q": "Is a thermal drone the same as a night vision drone?",
+        "a": "Not quite. Thermal sees heat without light. A low light camera needs some light."
+      },
+      {
+        "q": "What is the cheapest thermal drone you sell for night work?",
+        "a": "Of those in this guide, the Mavic 3T Worry-Free Basic Combo at $8,249."
+      },
+      {
+        "q": "Do consumer DJI drones see heat?",
+        "a": "No. The consumer camera drones in this guide have no thermal camera."
+      },
+      {
+        "q": "Can thermal drones be used in daylight?",
+        "a": "Yes. Daytime roof, solar and leak inspections are common uses."
+      }
+    ]
+  },
+  {
     "id": "post-80",
     "slug": "buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules",
     "intent": "transactional",
@@ -629,7 +747,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji rc pro",
       "dji rc 2 vs rc n3"
     ],
-    "wordCount": 1452,
+    "wordCount": 1465,
     "faq": [
       {
         "q": "How much is the DJI RC 2 in Australia?",
@@ -747,7 +865,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "mavic 4 pro battery",
       "dji mavic 4 pro price australia"
     ],
-    "wordCount": 1515,
+    "wordCount": 1528,
     "faq": [
       {
         "q": "How much is the DJI Mavic 4 Pro in Australia?",
@@ -865,7 +983,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3 vs air 3s",
       "dji air 3 australia"
     ],
-    "wordCount": 1341,
+    "wordCount": 1354,
     "faq": [
       {
         "q": "How much is the DJI Air 3 in Australia?",
@@ -1691,7 +1809,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 30t ip55",
       "matrice 30t vs 4t"
     ],
-    "wordCount": 1758,
+    "wordCount": 1770,
     "faq": [
       {
         "q": "How much does a DJI Matrice 30T cost in Australia?",
@@ -1928,7 +2046,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "matrice 4t thermal drone",
       "matrice 4t vs 4e"
     ],
-    "wordCount": 1778,
+    "wordCount": 1790,
     "faq": [
       {
         "q": "How much does a DJI Matrice 4T cost in Australia?",
@@ -2459,7 +2577,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "drone for finding lost sheep",
       "farm drone with thermal camera"
     ],
-    "wordCount": 1504,
+    "wordCount": 1516,
     "faq": [
       {
         "q": "What is the best drone for livestock in Australia?",
@@ -2577,7 +2695,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji matrice 4t price",
       "thermal drone night search"
     ],
-    "wordCount": 1619,
+    "wordCount": 1631,
     "faq": [
       {
         "q": "What is the best drone for search and rescue in Australia?",
@@ -3049,7 +3167,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "thermal drone price",
       "commercial drone with thermal camera"
     ],
-    "wordCount": 1579,
+    "wordCount": 1591,
     "faq": [
       {
         "q": "How much is a DJI thermal drone in Australia?",
@@ -3513,7 +3631,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s fly more combo",
       "dji air 3s price in australia"
     ],
-    "wordCount": 2113,
+    "wordCount": 2126,
     "faq": [
       {
         "q": "How much does the DJI Air 3S cost in Australia?",
@@ -3686,7 +3804,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "miniature drone",
       "dji 5 mini pro"
     ],
-    "wordCount": 1809,
+    "wordCount": 1822,
     "faq": [
       {
         "q": "How much does the DJI Mini 5 Pro cost in Australia?",
@@ -4130,7 +4248,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji fpv controller 3",
       "fpv controller"
     ],
-    "wordCount": 1743,
+    "wordCount": 1756,
     "faq": [
       {
         "q": "What is the difference between the DJI RC-N3 and the RC 2?",
@@ -4444,7 +4562,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "drone thermal imaging",
       "drone with thermal camera"
     ],
-    "wordCount": 2065,
+    "wordCount": 2077,
     "faq": [
       {
         "q": "What is the best thermal drone in Australia?",
