@@ -3,69 +3,14 @@
 import { BLOG_POSTS } from './content';
 
 const HOME = [
-  'buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3',
-  'night-vision-drone-australia-thermal-vs-low-light-casa-night-rules-and-dji-picks',
-  'buy-dji-matrice-400-australia-price-worry-free-plus-combo-payload-costs-h30t-l2-p1-and-licence-rules',
-  'best-follow-me-drone-australia-neo-flip-mini-4-pro-and-air-3s-subject-tracking-compared',
-  'buy-dji-matrice-4e-australia-price-plus-combo-d-rtk-3-setup-cost-vs-4t-vs-mavic-3-enterprise',
-  'best-fishing-drone-australia-what-a-drone-can-do-casa-beach-rules-and-dji-picks-by-budget',
-  'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds',
-  'longest-range-drone-australia-2026-ten-dji-drones-compared-by-video-link-flight-time-and-price',
-  'buy-dji-phantom-4-australia-pro-rtk-se-price-multispectral-versions-d-rtk-and-what-to-buy-instead',
-  'best-rtk-drone-australia-2026-mavic-3-enterprise-matrice-4e-phantom-4-rtk-zenmuse-p1-compared-with-setup-costs',
-  'buy-dji-drone-battery-australia-prices-every-model-cost-per-minute-hubs-and-combo-sums',
-  'best-drone-accessories-australia-what-to-buy-first-for-dji-mini-flip-neo-air-and-mavic-with-kit-costs',
-  'buy-dji-rc-2-australia-price-rc-2-vs-rc-n3-vs-rc-pro-compatible-drones-and-combo-savings',
-  'dji-flip-vs-neo-2-which-to-buy-price-flight-time-sensing-and-battery-cost-compared',
-  'buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro',
-  'which-dji-mini-to-buy-mini-5-pro-vs-mini-4-pro-vs-mini-3-compared-by-price-sensor-and-flight-time',
-  'best-fpv-drone-australia-2026-avata-2-avata-360-neo-motion-kits-compared-for-beginners',
-  'buy-dji-air-3-australia-price-fly-more-combo-rc-2-battery-sums-air-3-vs-air-3s',
-  'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography',
-  'buy-dji-inspire-3-australia-price-rc-plus-propeller-guard-inspire-3-vs-mavic-4-pro',
-  'buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2',
-  'what-is-a-drone-gimbal-1-axis-2-axis-3-axis-explained-which-dji-drones-have-one',
   'buy-cheap-drone-with-camera-australia-dji-drones-from-249-neo-neo-2-mini-4k-mini-3-lito-1-flip',
-  'buy-dji-mavic-3-pro-australia-price-fly-more-combos-cine-premium-vs-mavic-4-pro',
-  'buy-dji-mavic-3-enterprise-australia-price-worry-free-combos-rtk-mavic-3e-vs-3t-vs-3m',
-  'buy-dji-avata-2-australia-price-fly-smart-vs-fly-more-combo-goggles-n3-vs-goggles-3',
-  'buy-survey-drone-australia-photogrammetry-mavic-3-enterprise-matrice-4e-zenmuse-p1-prices',
-  'buy-dji-lito-x1-vs-lito-1-australia-price-fly-more-combos-rc-n3-rc-2-batteries',
-  'buy-dji-flycart-100-vs-flycart-30-australia-price-delivery-drone-payload-150-kg-limit',
+  'best-camera-drone-australia-2026-dji-picks-by-budget-video-travel-and-photography',
+  'buy-dji-neo-australia-price-fly-more-combo-motion-fly-more-combo-neo-vs-neo-2',
   'buy-dji-mini-3-fly-more-combo-australia-price-dji-rc-battery-sums-vs-mini-4-pro',
-  'buy-spray-drone-australia-how-to-choose-dji-agras-t25p-t50-t70p-t100-prices-and-setup-cost',
-  'buy-dji-agras-t100-australia-price-setup-cost-spray-drone-149-9-kg-limit-batteries-spreading',
-  'buy-dji-matrice-30t-australia-price-worry-free-combos-ip55-thermal-drone-setup-cost',
-  'buy-livox-lidar-australia-avia-2-vs-avia-tele-15-mid-70-mid-360s-prices',
-  'buy-dji-matrice-4t-australia-price-plus-combo-thermal-enterprise-drone-setup-cost',
-  'buy-dji-agras-t70p-australia-price-setup-cost-spray-drone-batteries-charger-spreading',
-  'buy-dji-mavic-3t-australia-price-worry-free-combos-thermal-drone-setup-cost',
-  'buy-dji-agras-t50-australia-price-setup-cost-spray-drone-batteries-spreading',
-  'buy-roof-and-building-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-prices',
-  'buy-power-line-inspection-drone-australia-thermal-zoom-drones-matrice-4-zenmuse-h30-prices',
-  'buy-dji-agras-t25p-australia-price-setup-cost-small-farm-spray-drone',
-  'buy-solar-farm-inspection-drone-australia-thermal-drones-mavic-3t-matrice-4t-h30t-prices',
-  'buy-orchard-spray-drone-australia-dji-agras-t25p-t50-t70p-t100-tree-crop-prices',
-  'buy-thermal-drone-for-livestock-australia-cattle-sheep-counting-strays-prices',
-  'buy-dji-agras-spreader-drone-australia-seeding-fertiliser-spreading-systems-compared',
-  'buy-search-and-rescue-drone-australia-thermal-drones-matrice-4t-m30t-mavic-3t-prices',
-  'buy-lidar-drone-australia-zenmuse-l2-vs-l3-matrice-400-livox-prices',
-  'buy-dji-dock-3-vs-dock-2-australia-price-packages-drone-in-a-box',
-  'buy-drone-for-weed-spraying-australia-dji-agras-weed-control-setup-cost',
-  'how-does-a-thermal-imager-work-thermal-drone-camera-resolution-sensitivity-explained',
-  'buy-multispectral-drone-camera-australia-mavic-3m-phantom-4-micasense-prices',
-  'buy-dji-zenmuse-h30t-thermal-payload-australia-h30t-vs-h30-prices',
-  'buy-dji-agras-batteries-chargers-power-supply-australia-t30-t40-t50-t100',
+  'buy-dji-mini-5-pro-fly-more-combo-australia-rc-n3-vs-rc-2-vs-plus-price-and-what-each-adds',
+  'buy-dji-mavic-4-pro-australia-price-fly-more-combo-battery-hub-sums-mavic-4-pro-vs-mavic-3-pro',
   'buy-dji-thermal-drone-australia-mavic-3t-vs-matrice-4t-vs-matrice-30t-prices',
-  'buy-dji-agras-spray-drone-australia-t25p-vs-t50-vs-t100-prices',
-  'black-friday-drone-sale-australia-how-to-buy-a-dji-drone-2026',
-  'best-drone-for-sale-australia-2026-buyers-guide',
-  'do-i-need-to-register-a-drone-in-australia-casa-rules',
-  'thermal-drones-australia-guide',
-  'agricultural-drones-weed-control-seeding-crop-monitoring',
-  'best-drones-for-beginners-australia',
-  'lidar-vs-photogrammetry-drone-mapping-australia',
-  'agricultural-spraying-drones-australia-guide'
+  'buy-spray-drone-australia-how-to-choose-dji-agras-t25p-t50-t70p-t100-prices-and-setup-cost'
 ];
 
 const BY_CATEGORY: Record<string, string[]> = {
@@ -205,11 +150,14 @@ export interface GuideLink {
   title: string;
 }
 
+/** The most guides a page lists; the rest are reached through /blog. */
+const MAX_GUIDES = 8;
+
 /** Guides for a page: subcategory picks first, then the category's, de-duplicated; the home list when neither is known. */
 export function guidesFor(categoryId?: string, sub?: string): GuideLink[] {
   const slugs = [...(sub ? BY_SUBCATEGORY[sub] ?? [] : []), ...(categoryId ? BY_CATEGORY[categoryId] ?? [] : [])];
   const unique = [...new Set(slugs.length ? slugs : HOME)];
-  return unique.flatMap(slug => {
+  return unique.slice(0, MAX_GUIDES).flatMap(slug => {
     const post = BLOG_POSTS.find(p => p.slug === slug);
     return post ? [{ slug, title: post.title }] : [];
   });

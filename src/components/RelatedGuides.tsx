@@ -28,6 +28,11 @@ export const RelatedGuides: React.FC<RelatedGuidesProps> = ({ categoryId, sub, h
           </li>
         ))}
       </ul>
+      <p className="mt-2 text-xs sm:text-sm">
+        <Link to="/blog" className="font-semibold text-amber-400 underline underline-offset-2 hover:text-amber-300">
+          See all buying guides
+        </Link>
+      </p>
     </nav>
   );
 };

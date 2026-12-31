@@ -72,7 +72,7 @@ function bodyFor(pathname: string, h1: string, description: string): string {
       `<h1>Premier Camera Drones For Sale in Australia</h1><p>${esc(description)}</p><p>${esc(PAGE_COPY.home)}</p><p>${esc(PAGE_EXTRA.home)}</p>` +
         `<h2>Shop every range</h2>${allRanges().map(g => `<h3>${link(g.category.path, g.category.label)}</h3><ul>${g.subs.map(s => `<li>${link(s.path, s.label)}</li>`).join('')}</ul>`).join('')}` +
         `<h2>Featured drones and equipment</h2>${productList(featured)}` +
-        `<h2>Buying guides</h2><ul>${BLOG_POSTS.map(b => `<li>${link(`/blog/${b.slug}`, b.title)}</li>`).join('')}</ul>`
+        `<h2>Popular buying guides</h2><ul>${guidesFor().map(g => `<li>${link('/blog/' + g.slug, g.title)}</li>`).join('')}</ul><p>${link('/blog', 'See all buying guides')}</p>`
     );
   }
 
@@ -88,7 +88,7 @@ function bodyFor(pathname: string, h1: string, description: string): string {
     const subs = cat && !sub ? `<h2>${esc(cat.name)} subcategories</h2><ul>${cat.subcategories.map(s => `<li>${link(categoryPath(cat.id, s), s)}</li>`).join('')}</ul>` : '';
     return main(
       `${crumbList(crumbs)}<h1>${esc(h1)}</h1><p>${esc(intro ? `${intro.lead} ${intro.why}` : description)}</p>${(cat ? seoParagraphs(cat.id, sub) : [PAGE_COPY.shop]).map(t => `<p>${esc(t)}</p>`).join('')}` +
-        `<h2>Buying guides for this range</h2><ul>${guidesFor(cat?.id, sub).map(g => `<li>${link('/blog/' + g.slug, g.title)}</li>`).join('')}</ul>` +
+        `<h2>Buying guides for this range</h2><ul>${guidesFor(cat?.id, sub).map(g => `<li>${link('/blog/' + g.slug, g.title)}</li>`).join('')}</ul><p>${link('/blog', 'See all buying guides')}</p>` +
         subs + `<h2>${esc(String(items.length))} products</h2>${productList(items)}`
     );
   }
