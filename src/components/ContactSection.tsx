@@ -75,7 +75,6 @@ export const ContactSection: React.FC<{ asH1?: boolean }> = ({ asH1 = false }) =
                 <div>
                   <p className="font-bold text-white uppercase tracking-wider text-[11px]">Business Details</p>
                   <p className="text-slate-300 mt-0.5">{BUSINESS.name}</p>
-                  <p className="text-slate-400 text-[10px] mt-0.5">{BUSINESS.abnDisplay}</p>
                 </div>
               </div>
 

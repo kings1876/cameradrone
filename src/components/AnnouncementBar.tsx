@@ -33,16 +33,8 @@ export const AnnouncementBar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 h-8 flex items-center justify-center gap-2 text-[11px] sm:text-sm">
         <ShieldCheck aria-hidden="true" className="w-4 h-4 shrink-0 text-amber-400" />
         <span className="font-semibold text-slate-200 truncate">
-          {BUSINESS.name} ({BUSINESS.tradingName}) <span aria-hidden="true" className="text-slate-500">·</span> {BUSINESS.abnDisplay}
+          {BUSINESS.name} ({BUSINESS.tradingName})
         </span>
-        <a
-          href={BUSINESS.abrUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="shrink-0 font-semibold text-amber-400 underline underline-offset-2 hover:text-amber-300"
-        >
-          Verify on ABR
-        </a>
       </div>
     </div>
     <div

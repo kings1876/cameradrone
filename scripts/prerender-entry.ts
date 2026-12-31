@@ -40,7 +40,7 @@ const NAV_LINKS: [string, string][] = [
 
 function header(): string {
   return (
-    `<header><p>${esc(BUSINESS.name)} · ${esc(BUSINESS.abnDisplay)} · <a href="mailto:${esc(BUSINESS.email)}">${esc(BUSINESS.email)}</a></p>` +
+    `<header><p>${esc(BUSINESS.name)} · <a href="mailto:${esc(BUSINESS.email)}">${esc(BUSINESS.email)}</a></p>` +
     `<form role="search" action="/shop" method="get"><label for="q">Search drones and accessories</label><input id="q" type="search" name="q"><button type="submit">Search</button></form><nav aria-label="Main"><ul>${NAV_LINKS.map(([h, t]) => `<li>${link(h, t)}</li>`).join('')}</ul></nav>` +
     `<nav aria-label="Categories"><ul>${CATEGORIES.map(c => `<li>${link(categoryPath(c.id), c.name)}</li>`).join('')}</ul></nav></header>`
   );
@@ -51,7 +51,7 @@ function footer(): string {
     `<footer><nav aria-label="Footer"><ul>` +
     [['/all-products', 'All Products A–Z'], ['/shipping', 'Shipping Policy'], ['/refund', 'Refund Policy'], ['/privacy', 'Privacy Notice'], ['/terms', 'Terms of Service']]
       .map(([h, t]) => `<li>${link(h, t)}</li>`).join('') +
-    `</ul></nav><p>${esc(BUSINESS.name)} · ${esc(BUSINESS.abnDisplay)} · Australia · <a href="mailto:${esc(BUSINESS.email)}">${esc(BUSINESS.email)}</a></p></footer>`
+    `</ul></nav><p>${esc(BUSINESS.name)} · Australia · <a href="mailto:${esc(BUSINESS.email)}">${esc(BUSINESS.email)}</a></p></footer>`
   );
 }
 
@@ -301,7 +301,7 @@ export function llmsTxt(): string {
   const top = PRODUCTS.filter(p => p.isFeatured).slice(0, 12).map(p => `- [${p.name}](${abs('/product/' + p.slug)}): ${money(p.price)} AUD`).join('\n');
   return `# ${SITE_NAME}
 
-> Australian supplier of DJI camera drones, enterprise and thermal drones, agricultural spraying drones, cameras and sensors, batteries and accessories. Prices are in AUD with free shipping Australia-wide. ${BUSINESS.abnDisplay}.
+> Australian supplier of DJI camera drones, enterprise and thermal drones, agricultural spraying drones, cameras and sensors, batteries and accessories. Prices are in AUD with free shipping Australia-wide.
 
 ${SITE_NAME} sells ${PRODUCTS.length} products across five categories. Enterprise, sensor and spraying products are quoted, and consumer drones and accessories can be bought online.
 

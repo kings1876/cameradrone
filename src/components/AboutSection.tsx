@@ -102,7 +102,7 @@ export const AboutSection: React.FC<{ asH1?: boolean }> = ({ asH1 = false }) => 
 
               <div className="pt-2 text-[11px] text-slate-400 flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-                <span>Operating Nationally Across Australia · {BUSINESS.name} · {BUSINESS.abnDisplay}</span>
+                <span>Operating Nationally Across Australia · {BUSINESS.name}</span>
               </div>
             </div>
           </div>

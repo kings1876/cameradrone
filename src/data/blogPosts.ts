@@ -2822,7 +2822,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { ul: [
         `**Read exactly what is in the box.** The same drone is sold as drone only, with a basic controller, with a screen controller or as a Fly More Combo. A low headline price is often the drone-only listing.`,
         `**Confirm the controller.** If the listing does not name one, ask. A drone without a controller cannot fly.`,
-        `**Check the seller.** An Australian business with an ABN, a contact page and clear returns terms is easier to deal with than an anonymous listing. Drones for Sale trades under ABN 91 658 710 173.`,
+        `**Check the seller.** An Australian business with a contact page and clear returns terms is easier to deal with than an anonymous listing.`,
         `**Read the returns and warranty terms before you pay,** not after. Australian Consumer Law guarantees apply to goods bought here.`,
         `**Ignore false urgency.** A countdown timer is not a reason to skip the checks above. A good price on the right package is still good tomorrow.`
       ] },

@@ -3344,7 +3344,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "black friday sales drones",
       "drone sale black friday"
     ],
-    "wordCount": 1508,
+    "wordCount": 1496,
     "faq": [
       {
         "q": "When is Black Friday 2026 in Australia?",
