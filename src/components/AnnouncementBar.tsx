@@ -35,6 +35,14 @@ export const AnnouncementBar: React.FC = () => {
         <span className="font-semibold text-slate-200 truncate">
           {BUSINESS.name} ({BUSINESS.tradingName})
         </span>
+        <a
+          href={BUSINESS.abrUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="shrink-0 font-semibold text-amber-400 underline underline-offset-2 hover:text-amber-300"
+        >
+          Verify on ABR
+        </a>
       </div>
     </div>
     <div
