@@ -3,6 +3,124 @@ import { BlogSummary } from '../types';
 
 export const BLOG_SUMMARIES: BlogSummary[] = [
   {
+    "id": "post-84",
+    "slug": "buy-dji-avata-360-australia-price-rc-2-fly-more-combo-batteries-and-goggles",
+    "intent": "transactional",
+    "title": "Buy the DJI Avata 360 in Australia: Price, RC 2 Kits, Fly More Combo and What to Add",
+    "metaTitle": "DJI Avata 360 Price Australia: Kits From $799",
+    "metaDescription": "DJI Avata 360 starts at $799 in Australia. Compare the drone only, RC 2 and Fly More kits, battery and goggles costs and DJI specs. Free quotes.",
+    "subtitle": "Three Avata 360 packages compared, with the sums on controllers, spare batteries and goggles, and DJI's published figures.",
+    "date": "January 2027",
+    "dateISO": "2027-01-02",
+    "modifiedISO": "2027-01-02",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "DJI Avata 360",
+      "Buying Guide",
+      "FPV Drones"
+    ],
+    "excerpt": "The DJI Avata 360 is $799 drone only, $1,159 with the RC 2 and $1,619 as a Fly More Combo. We show which package saves money, what a spare battery costs per minute and what goggles add.",
+    "image": "/images/blog-avata-360-guide.webp",
+    "imageAlt": "DJI Avata 360, DJI RC 2 controller and DJI Goggles N3",
+    "relatedProducts": [
+      "dji-avata-360-drone-only",
+      "dji-avata-360-dji-rc-2",
+      "dji-avata-360-fly-more-combo-dji-rc-2",
+      "dji-avata-360-intelligent-flight-battery"
+    ],
+    "targetKeywords": [
+      "dji avata 360",
+      "dji avata 360 price",
+      "dji avata 360 australia",
+      "avata 360 fly more combo",
+      "dji avata 360 battery",
+      "avata 360 goggles"
+    ],
+    "wordCount": 1398,
+    "faq": [
+      {
+        "q": "How much is the DJI Avata 360 in Australia?",
+        "a": "We list it at $799 drone only, $1,159 with the DJI RC 2 and $1,619 as a Fly More Combo with the RC 2."
+      },
+      {
+        "q": "Does the drone only kit include a controller?",
+        "a": "No. You need a compatible controller before it will fly."
+      },
+      {
+        "q": "How long does the Avata 360 fly?",
+        "a": "DJI rates it at about 23 minutes per battery in wind-free testing."
+      },
+      {
+        "q": "Do I need goggles for the Avata 360?",
+        "a": "No, the RC 2 kit has a screen. Goggles are needed for a first-person view and some single lens modes."
+      },
+      {
+        "q": "How heavy is the Avata 360?",
+        "a": "DJI lists about 455 g, so it is well over 250 g."
+      }
+    ]
+  },
+  {
+    "id": "post-85",
+    "slug": "best-mini-drone-australia-small-dji-drones-compared-by-weight-flight-time-and-price",
+    "intent": "commercial",
+    "title": "Best Mini Drone in Australia (2027): Small DJI Drones Compared by Weight, Flight Time and Price",
+    "metaTitle": "Best Mini Drone Australia 2027: Small DJI Picks",
+    "metaDescription": "Looking for a mini drone in Australia? Compare small DJI drones from $249 by weight, flight time, sensing and spare battery cost. Free quotes.",
+    "subtitle": "Nine small DJI camera drones from $249 to $1,119, sorted by what matters when you want something light to carry.",
+    "date": "January 2027",
+    "dateISO": "2027-01-02",
+    "modifiedISO": "2027-01-02",
+    "readTime": "9 min read",
+    "author": "Flight Operations Team",
+    "tags": [
+      "Mini Drones",
+      "Buying Guide",
+      "Camera Drones"
+    ],
+    "excerpt": "The smallest mini drone we sell is the 135 g DJI Neo at $249. The longest flying small drone is the DJI Mini 3, rated at up to 38 minutes. We compare the small DJI range and give a pick for each buyer.",
+    "image": "/images/blog-mini-drone-guide.webp",
+    "imageAlt": "DJI Neo, DJI Neo 2 and DJI Mini 3 small drones",
+    "relatedProducts": [
+      "dji-neo-drone-only",
+      "dji-neo-2-drone-only",
+      "dji-mini-3-dji-rc",
+      "dji-mini-4-pro"
+    ],
+    "targetKeywords": [
+      "mini drone",
+      "small drone",
+      "best mini drone",
+      "mini drone australia",
+      "mini drone with camera",
+      "small drone with camera"
+    ],
+    "wordCount": 1383,
+    "faq": [
+      {
+        "q": "What is the best mini drone in Australia?",
+        "a": "For most buyers, the DJI Mini 3 at $509, for its rated 38 minutes and three-axis gimbal."
+      },
+      {
+        "q": "What is the smallest drone you sell with a camera in this guide?",
+        "a": "The DJI Neo, at about 135 g and $249."
+      },
+      {
+        "q": "Which small drone has obstacle sensing?",
+        "a": "The Neo 2, Lito 1, Mini 4 Pro and Mini 5 Pro sense in every direction. The Flip senses forward and down."
+      },
+      {
+        "q": "Is a mini drone under 250 g?",
+        "a": "The models in our weight table are listed at 249.9 g or less in standard form. Plus batteries add weight."
+      },
+      {
+        "q": "How long do mini drones fly?",
+        "a": "Rated times in this guide run from about 18 minutes for the Neo to up to 38 minutes for the Mini 3."
+      }
+    ]
+  },
+  {
     "id": "post-82",
     "slug": "buy-dji-rc-pro-2-australia-price-compatible-drones-and-rc-pro-2-vs-rc-2-vs-rc-n3",
     "intent": "transactional",
@@ -629,7 +747,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji air 3s battery",
       "drone battery australia"
     ],
-    "wordCount": 1478,
+    "wordCount": 1491,
     "faq": [
       {
         "q": "How much is a DJI drone battery in Australia?",
@@ -747,7 +865,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji rc pro",
       "dji rc 2 vs rc n3"
     ],
-    "wordCount": 1465,
+    "wordCount": 1478,
     "faq": [
       {
         "q": "How much is the DJI RC 2 in Australia?",
@@ -806,7 +924,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji flip vs neo",
       "neo 2 or flip"
     ],
-    "wordCount": 1488,
+    "wordCount": 1500,
     "faq": [
       {
         "q": "Is the DJI Flip better than the Neo 2?",
@@ -924,7 +1042,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 5 pro vs mini 3",
       "dji mini series compared"
     ],
-    "wordCount": 1369,
+    "wordCount": 1381,
     "faq": [
       {
         "q": "Which DJI Mini should I buy?",
@@ -1042,7 +1160,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "fpv drone for beginners",
       "best beginner fpv drone"
     ],
-    "wordCount": 1314,
+    "wordCount": 1327,
     "faq": [
       {
         "q": "What is the best FPV drone in Australia?",
@@ -1219,7 +1337,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji neo vs neo 2",
       "dji neo australia"
     ],
-    "wordCount": 1365,
+    "wordCount": 1377,
     "faq": [
       {
         "q": "How much is the DJI Neo in Australia?",
@@ -1337,7 +1455,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "cheap drone with camera australia",
       "best cheap drone"
     ],
-    "wordCount": 1879,
+    "wordCount": 1891,
     "faq": [
       {
         "q": "What is the cheapest drone with a camera in Australia?",
@@ -3688,7 +3806,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji mini 3 review",
       "dj1 mini 4k drone"
     ],
-    "wordCount": 2124,
+    "wordCount": 2136,
     "faq": [
       {
         "q": "How much does the DJI Mini 4K cost in Australia?",
@@ -3747,7 +3865,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji goggles 3",
       "dji goggles"
     ],
-    "wordCount": 1837,
+    "wordCount": 1850,
     "faq": [
       {
         "q": "How much do DJI FPV goggles cost in Australia?",
@@ -4248,7 +4366,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji fpv controller 3",
       "fpv controller"
     ],
-    "wordCount": 1756,
+    "wordCount": 1769,
     "faq": [
       {
         "q": "What is the difference between the DJI RC-N3 and the RC 2?",
@@ -4440,7 +4558,7 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "affordable drones",
       "beginner drone with camera"
     ],
-    "wordCount": 1548,
+    "wordCount": 1560,
     "faq": [
       {
         "q": "What is the best drone for a complete beginner in Australia?",
@@ -4630,10 +4748,10 @@ export const BLOG_SUMMARIES: BlogSummary[] = [
       "dji-avata-360-fly-more-combo-dji-rc-2"
     ],
     "targetKeywords": [
-      "dji avata 360",
+      "avata 360 vs avata 2",
       "fpv drone kit"
     ],
-    "wordCount": 1477,
+    "wordCount": 1490,
     "faq": [
       {
         "q": "Is the DJI Avata 360 better than the DJI Avata 2?",

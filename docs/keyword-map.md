@@ -1136,3 +1136,7 @@ Two transactional guides chosen from OpenSEO volumes (Australia, 28 Nov 2026), b
 ## RC Pro 2 and night vision drone guides (30 Dec 2026, OpenSEO AU volumes)
 - buy-dji-rc-pro-2-australia-...: dji rc pro 2 (390, KD 0), transactional.
 - night-vision-drone-australia-...: drone with night vision (170, KD 0), commercial.
+
+## DJI Avata 360 and mini drone guides (2 Jan 2027, OpenSEO AU volumes)
+- buy-dji-avata-360-australia-...: dji avata 360 (2,900, KD 0), transactional. "dji avata 360" moved here from the Avata 360 vs Avata 2 guide.
+- best-mini-drone-australia-...: mini drone (1,300, KD 0), small drone (480), commercial.
